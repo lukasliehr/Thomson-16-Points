@@ -17,6 +17,56 @@ The long account is `STRATEGY.md`; its Section 10 covers the top of the proof. W
 they mean the original server: Section 5 maps that name to yours. Where they say "the owner", read "the person
 directing the work now" (Section 9).
 
+## 0. For the agent that takes over
+
+The person who gives you this file (or a link to it) also tells you about their server. Nothing more is needed: this
+file says the rest, and you ask that person about anything it leaves open. The work needs an agent that can run shell
+commands, on the server itself or by ssh (for example Claude Code).
+
+**Your task:** set the server up, resume the computation, and direct it until the computer-assisted proof is complete,
+keeping the records as you go.
+
+- **The repository** is `https://github.com/lukasliehr/Thomson-16-Points` (private). Its release
+  `n16-data-2026-12-05` holds the large data. `gh` must be logged in with an account that may read it: on the server
+  for Section 5, and also on your own machine if you work from there.
+- **The person who gave you this file directs the work now.** Where the documents say "the owner", ask this person.
+  Only (LOC) must come from the repository's owner (Section 9).
+- **The server.** Find out for yourself what you can:
+  - cores (`nproc`), memory (`free -g`) and free disk in the home directory (`df -h ~`);
+  - the software of Section 4;
+  - what else runs on the machine (`ps aux`, `uptime`);
+  - whether `gh` is logged in (`gh auth status`).
+
+  Two things only the person can tell you. If they did not, ask before you start anything heavy:
+  1. how you reach the server: by ssh (host and account), or you run on it;
+  2. how much of it this project may use (memory and cores), and whether other work runs on the same account.
+
+**The order of work:**
+1. Read this file completely, then the documents listed above, in that order.
+2. Set the server up by Section 5.
+3. Choose the memory and core settings by Section 6. Record each change in `PROOF-STATUS.md`.
+4. **Report, then wait.** Before the first heavy start, tell the person:
+   - what `make-env.sh` and `restore-data.sh` printed;
+   - what `srccheck.sh` and `topstatus.py` printed;
+   - the settings you chose.
+
+   Then wait for their go-ahead, unless they told you to go ahead right away.
+5. Resume by Section 7. From then on, direct the work by Section 8 until the proof is complete:
+   - the enumeration through level 16, with an audit after every level;
+   - the exact certificates of every exclusion (`certall.py`, `resolve.py`);
+   - the 12 open cells of the top, and any cells that level 16 adds;
+   - the final pass of every checker.
+
+   Wait for events with the watchers of Section 7 in the background; do not poll.
+
+**Rules** (Sections 9 and 10 give the reasons):
+- Stop and ask in the cases of Section 9. Never edit `src/` or the `COMMON` line of `levels.conf`.
+- "Certified" means only what Section 1 says. Say only what was checked, and report failures as failures.
+- Start heavy work only through the project's scripts. Stop processes by their numbers, never by a pattern.
+- Never type a password or a token. If a login is needed (`gh auth login`, an ssh key), ask the person to do it.
+- Keep the records by Section 11: a dated line in `PROOF-STATUS.md` for every action, and the "Now" block of
+  `STATE.md`. Commit and push them regularly.
+
 ## 1. The goal and the parts of the proof
 
 The goal is a computer-assisted proof that the tetrahedral configuration `X*` is the only minimizer of the Coulomb
@@ -161,7 +211,8 @@ The `ship/` folder holds the packing's own output.
 
 Do all of this on the server, as the account that will run the jobs.
 
-1. **Get the repository.** If `gh` is not logged in yet, run `gh auth login` first. Then:
+1. **Get the repository.** `gh auth status` must show a login with an account that may read this repository. If it
+   does not, the person runs `gh auth login` on the server; an agent does not handle the token. Then:
 
        git clone https://github.com/lukasliehr/Thomson-16-Points.git ~/Extrapolation/N16 && cd ~/Extrapolation/N16
 
