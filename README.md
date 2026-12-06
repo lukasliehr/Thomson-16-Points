@@ -1,3 +1,6 @@
+> **Continuing this project? Start with [`HANDOFF.md`](HANDOFF.md)** (6 December 2026): the state, how to set up a
+> server, restore the data and resume. This README describes the programs as of 1 December 2026.
+
 # N = 16 on S² (Thomson problem): strategy study of 27 and 28 November 2026, and the enumeration measured on 28 and 29 November
 
 Everything computed here is floating point. Nothing in this folder is a certificate or a proof.

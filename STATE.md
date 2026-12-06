@@ -11,7 +11,13 @@ up to 115 GB, at nice 19; see the first update below). Nothing was written outsi
 `STRATEGY.md` (route, lemmas, pilots, cost, risks, first steps), `README.md` (programs). Everything is floating point;
 nothing is a proof.
 
-## Now — kept current by the directing session (Opus 5.5, by `HANDOVER.md`); last update 5 December 2026, 11:00
+## Now — kept current by the directing session (Opus 5.5, by `HANDOVER.md`); last update 6 December 2026, 11:45
+
+**HANDED OFF on 6 December 2026** to a colleague of the owner, who continues on another server: read `HANDOFF.md` of
+the repository `lukasliehr/Thomson-16-Points` (its release `n16-data-2026-12-05` has the large data). The copy on
+worldstream stays paused at the snapshot below and is not resumed there. The steps "To resume" below are for the
+original server; on another server follow Section 7 of `HANDOFF.md`.
+
 
 **PAUSED since 5 Dec 10:55 at the owner's request** (about 10:54: "Make a clean pause so that worldstream is idle. I
 need to use it for other things in the mean time").
