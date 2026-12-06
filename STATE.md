@@ -11,7 +11,7 @@ up to 115 GB, at nice 19; see the first update below). Nothing was written outsi
 `STRATEGY.md` (route, lemmas, pilots, cost, risks, first steps), `README.md` (programs). Everything is floating point;
 nothing is a proof.
 
-## Now — kept current by the directing session (Opus 5.5, by `HANDOVER.md`); last update 6 December 2026, 11:45
+## Now — kept current by the directing session (Opus 5.5, by `HANDOVER.md`); last update 6 December 2026, 11:35
 
 **HANDED OFF on 6 December 2026** to a colleague of the owner, who continues on another server: read `HANDOFF.md` of
 the repository `lukasliehr/Thomson-16-Points` (its release `n16-data-2026-12-05` has the large data). The copy on

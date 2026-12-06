@@ -32,11 +32,13 @@ Marks: **exact** = checked in exact or interval arithmetic by a program; *float*
 
 ## What changed, newest first
 
-* 6 Dec, 11:45 — **HANDED OFF at the owner's request** ("I want to ship this project to a colleague of mine who will
+* 6 Dec, 11:35 — **HANDED OFF at the owner's request** ("I want to ship this project to a colleague of mine who will
   continue the certificate creation and the complete CAP of the N=16 Thomson case").
   - *Where it is now:* the private repository `lukasliehr/Thomson-16-Points` holds the code, documents and records as
     of the pause (5 Dec 11:03; documents from the local folder, code and records from the server). Its release
-    `n16-data-2026-12-05` holds the large data: 26 tar parts, 44 GiB, 87,065 files, each with a checksum (`data/`).
+    `n16-data-2026-12-05` holds the large data: 26 tar parts, 44 GiB, 87,065 files, each with a checksum (`data/`). GitHub's SHA-256 of
+    every part matches `data/SHA256SUMS`; the release was published at 11:35, and a fresh clone has all 43 pinned
+    programs unchanged. The temporary parts on the server were deleted after that check.
   - *How to continue:* `HANDOFF.md` there says how to set up another server (`setup/make-env.sh`,
     `setup/restore-data.sh`), what to adapt to its memory and cores, and how to resume.
   - *Also copied:* the owner's `cases/N16` of `lukasliehr/Thomson-Problem` (commit `510f134`, for (U) and (SEP)), in
