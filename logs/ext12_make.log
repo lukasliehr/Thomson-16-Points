@@ -1,0 +1,41 @@
+parent: K = 12, labelled [2, 5, 6, 9, 10, 12, 15, 3, 8, 14, 11, 0], closed [2, 5, 6, 9, 10], current point 12, open [12, 15, 3, 8, 14, 11, 0]; 64 extensions, 40 taken; realized by X*: [[0, 11, 12, 15]]
+  ext12-000  |S| = 1    least energy found - E* = +0.05049
+  ext12-001  |S| = 2    least energy found - E* = +0.01895
+  ext12-002  |S| = 2    least energy found - E* = +0.60482
+  ext12-003  |S| = 2    least energy found - E* = no configuration found
+  ext12-004  |S| = 2    least energy found - E* = +0.22977
+  ext12-005  |S| = 2    least energy found - E* = +0.02272
+  ext12-006  |S| = 3    least energy found - E* = +1.28634
+  ext12-007  |S| = 3    least energy found - E* = +0.00185
+  ext12-008  |S| = 3    least energy found - E* = +0.05499
+  ext12-009  |S| = 3    least energy found - E* = +0.00185
+  ext12-010  |S| = 3    least energy found - E* = no configuration found
+  ext12-011  |S| = 3    least energy found - E* = no configuration found
+  ext12-012  |S| = 3    least energy found - E* = no configuration found
+  ext12-013  |S| = 3    least energy found - E* = +0.35688
+  ext12-014  |S| = 3    least energy found - E* = +0.00185
+  ext12-015  |S| = 4    least energy found - E* = no configuration found
+  ext12-016  |S| = 4    least energy found - E* = +0.48046
+  ext12-017  |S| = 4    least energy found - E* = no configuration found
+  ext12-018  |S| = 4    least energy found - E* = no configuration found
+  ext12-019  |S| = 4  (realized by X*)  least energy found - E* = +0.00000
+  ext12-020  |S| = 4    least energy found - E* = +0.29724
+  ext12-021  |S| = 4    least energy found - E* = no configuration found
+  ext12-022  |S| = 4    least energy found - E* = no configuration found
+  ext12-023  |S| = 4    least energy found - E* = +0.29724
+  ext12-024  |S| = 4    least energy found - E* = no configuration found
+  ext12-025  |S| = 4    least energy found - E* = no configuration found
+  ext12-026  |S| = 4    least energy found - E* = no configuration found
+  ext12-027  |S| = 5    least energy found - E* = no configuration found
+  ext12-028  |S| = 5    least energy found - E* = no configuration found
+  ext12-029  |S| = 5    least energy found - E* = +0.48960
+  ext12-030  |S| = 5    least energy found - E* = no configuration found
+  ext12-031  |S| = 5    least energy found - E* = no configuration found
+  ext12-032  |S| = 5    least energy found - E* = +0.48960
+  ext12-033  |S| = 5    least energy found - E* = no configuration found
+  ext12-034  |S| = 5    least energy found - E* = no configuration found
+  ext12-035  |S| = 5    least energy found - E* = no configuration found
+  ext12-036  |S| = 6    least energy found - E* = no configuration found
+  ext12-037  |S| = 6    least energy found - E* = no configuration found
+  ext12-038  |S| = 6    least energy found - E* = no configuration found
+  ext12-039  |S| = 6    least energy found - E* = no configuration found

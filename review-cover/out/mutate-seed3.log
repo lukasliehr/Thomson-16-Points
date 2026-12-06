@@ -1,0 +1,200 @@
+trial 0: shrink onion-th3_10-b15_20-p0_1-hi.json pair (4, 11) side lo by 1/100 -> covercheck: not verified; truth: covered
+trial 1: shrink onion-th3_10-torn0-p0_1-q7_9-r0.03.json pair (1, 11) side hi by 1/100 -> covercheck: not verified; truth: covered
+trial 2: shrink onion-th3_10-b15_20-p0_8-hi.json pair (11, 13) side hi by 1/10; shrink near-r-30-d120-b120-D6-c0030.json pair (9, 12) side lo by 1/5000; shrink onion-th3_10-torn0-p0_7-q5_10-r0.03.json pair (5, 10) side hi by 1/1000 -> covercheck: not verified; truth: NOT covered
+trial 3: shrink onion-th3_10-b15_20-p0_4-lo.json pair (1, 6) side hi by 1/10000; onion-th3_10-b30_W-p0_8-lo.json replaced by its image under the transposition (9 6); drop onion-th3_10-b25_30-p0_2-lo.json -> covercheck: not verified; truth: NOT covered
+trial 4: drop onion-th3_10-b25_30-p0_10-lo.json -> covercheck: not verified; truth: NOT covered
+trial 5: shrink onion-th3_10-torn0-p0_7-q0_6-r0.03.json pair (6, 9) side lo by 1/10 -> covercheck: not verified; truth: NOT covered
+trial 6: drop onion-th3_10-torn0-p0_7-q7_8-r0.03.json -> covercheck: not verified; truth: NOT covered
+trial 7: shrink near-r-30-d120-b120-D6-c0030.json pair (9, 12) side hi by 1/5000; shrink near-r-30-d120-b120-D6-c0030.json pair (4, 12) side lo by 1/5000; shrink onion-th3_10-torn0-p0_1-q6_12-r0.03.json pair (6, 12) side hi by 1/10000 -> covercheck: not verified; truth: NOT covered
+trial 8: shrink onion-th3_10-torn0-p0_7-q12_13-r0.03.json pair (12, 13) side hi by 1/100 -> covercheck: not verified; truth: NOT covered
+trial 9: shrink onion-th3_10-torn0-p0_1-q1_6-r0.03.json pair (0, 1) side lo by 1/1000 -> covercheck: not verified; truth: NOT covered
+trial 10: shrink onion-th3_10-torn0-p0_1-q10_15-r0.03.json pair (3, 5) side hi by 1/5000 -> covercheck: not verified; truth: NOT covered
+trial 11: shrink onion-th3_10-torn0-p0_1-q5_15-r0.03.json pair (5, 15) side lo by 1/100 -> covercheck: not verified; truth: NOT covered
+trial 12: shrink onion-th3_10-b15_20-p0_10-hi.json pair (3, 6) side hi by 1/100; drop onion-th3_10-b25_30-p0_3-hi.json; drop onion-th3_10-b25_30-p0_2-hi.json -> covercheck: not verified; truth: NOT covered
+trial 13: onion-th3_10-torn0-p0_1-q0_6-r0.03.json replaced by its image under the transposition (10 7); drop onion-th3_10-b25_30-p0_5-hi.json; shrink onion-th3_10-torn0-p0_7-q11_13-r0.03.json pair (0, 7) side lo by 1/5000 -> covercheck: not verified; truth: NOT covered
+trial 14: drop onion-th3_10-torn0-p0_1-q1_6-r0.03.json -> covercheck: not verified; truth: NOT covered
+trial 15: shrink onion-th3_10-b25_30-p0_8-hi.json pair (5, 8) side hi by 1/5000; shrink onion-th3_10-torn0-p0_1-q10_13-r0.03.json pair (7, 11) side lo by 1/5000; shrink onion-th3_10-b20_25-p0_8-hi.json pair (10, 15) side hi by 1/10 -> covercheck: not verified; truth: NOT covered
+trial 16: shrink near-r-30-d120-b120-D6-c0030.json pair (7, 10) side lo by 1/1000 -> covercheck: not verified; truth: NOT covered
+trial 17: shrink near-r-30-d120-b120-D6-c0030.json pair (9, 12) side hi by 1/5000 -> covercheck: not verified; truth: NOT covered
+trial 18: grow onion-th3_10-torn0-p0_1-q0_6-r0.03.json pair (2, 14) side lo by 1/5000 -> covercheck: VERIFIED; truth: covered
+trial 19: shrink onion-th3_10-torn0-p0_7-q0_1-r0.03.json pair (3, 6) side lo by 1/1000 -> covercheck: not verified; truth: NOT covered
+trial 20: shrink onion-th3_10-b20_25-p0_8-hi.json pair (5, 14) side hi by 1/1000 -> covercheck: not verified; truth: covered
+trial 21: shrink onion-th3_10-b25_30-p0_10-lo.json pair (6, 13) side hi by 1/100; shrink onion-th3_10-torn0-p0_7-q11_12-r0.03.json pair (11, 12) side hi by 1/100; shrink onion-th3_10-b15_20-p0_4-hi.json pair (2, 10) side lo by 1/10000 -> covercheck: not verified; truth: NOT covered
+trial 22: grow near-r-30-d120-b120-D6-c0030.json pair (12, 13) side hi by 1/100 -> covercheck: not verified; truth: covered
+trial 23: shrink near-r-30-d120-b120-D6-c0030.json pair (5, 15) side lo by 1/10 -> covercheck: not verified; truth: NOT covered
+trial 24: shrink onion-th3_10-b25_30-p0_10-lo.json pair (6, 10) side lo by 1/5000 -> covercheck: not verified; truth: covered
+trial 25: shrink onion-th3_10-b30_W-p2_3-hi.json pair (2, 3) side lo by 1/100 -> covercheck: not verified; truth: NOT covered
+trial 26: shrink onion-th3_10-b20_25-p2_3-lo.json pair (0, 1) side hi by 1/10 -> covercheck: not verified; truth: NOT covered
+trial 27: shrink onion-th3_10-torn0-p0_1-q0_6-r0.03.json pair (0, 6) side lo by 1/1000; shrink onion-th3_10-b12_15-p0_1-hi.json pair (0, 6) side lo by 1/10000; shrink near-r-30-d120-b120-D6-c0030.json pair (0, 12) side hi by 1/5000 -> covercheck: not verified; truth: NOT covered
+trial 28: shrink onion-th3_10-b25_30-p0_8-lo.json pair (6, 7) side hi by 1/5000 -> covercheck: not verified; truth: covered
+trial 29: shrink onion-th3_10-b20_25-p0_13-lo.json pair (8, 9) side lo by 1/10 -> covercheck: not verified; truth: NOT covered
+trial 30: shrink onion-th3_10-torn0-p0_1-q8_9-r0.03.json pair (8, 9) side hi by 1/10; shrink onion-th3_10-torn0-p0_1-q9_12-r0.03.json pair (9, 12) side hi by 1/1000 -> covercheck: not verified; truth: NOT covered
+trial 31: shrink onion-th3_10-b20_25-p0_1-hi.json pair (7, 12) side lo by 1/1000; shrink onion-th3_10-b15_20-p0_1-hi.json pair (3, 9) side hi by 1/10000 -> covercheck: not verified; truth: covered
+trial 32: onion-th3_10-torn0-p0_7-q5_10-r0.03.json replaced by its image under the transposition (12 10); shrink near-r-30-d120-b120-D6-c0030.json pair (0, 14) side lo by 1/1000 -> covercheck: not verified; truth: NOT covered
+trial 33: shrink onion-th3_10-b25_30-p0_2-lo.json pair (5, 13) side lo by 1/10 -> covercheck: not verified; truth: NOT covered
+trial 34: shrink onion-th3_10-b12_15-p0_8-hi.json pair (1, 2) side lo by 1/10000; shrink onion-th3_10-torn0-p0_7-q5_10-r0.03.json pair (9, 13) side lo by 1/10000 -> covercheck: not verified; truth: NOT covered
+trial 35: shrink onion-th3_10-b15_20-p0_10-hi.json pair (0, 13) side lo by 1/100; shrink onion-th3_10-b15_20-p0_2-hi.json pair (1, 13) side lo by 1/1000; shrink onion-th3_10-torn0-p0_7-q12_13-r0.03.json pair (12, 13) side hi by 1/100 -> covercheck: not verified; truth: NOT covered
+trial 36: grow onion-th3_10-torn0-p0_1-q5_15-r0.03.json pair (5, 15) side lo by 1/1000; drop onion-th3_10-torn0-p0_7-q12_13-r0.03.json -> covercheck: not verified; truth: NOT covered
+trial 37: onion-th3_10-torn0-p0_1-q10_15-r0.03.json replaced by its image under the transposition (12 14); shrink onion-th3_10-torn0-p0_1-q11_12-r0.03.json pair (11, 12) side hi by 1/100; shrink onion-th3_10-torn0-p0_1-q11_12-r0.03.json pair (0, 1) side lo by 1/100 -> covercheck: not verified; truth: NOT covered
+trial 38: grow onion-th3_10-b15_20-p0_4-hi.json pair (2, 11) side hi by 1/100; shrink onion-th3_10-torn0-p0_1-q8_9-r0.03.json pair (2, 13) side lo by 1/5000; shrink onion-th3_10-b25_30-p0_2-hi.json pair (5, 7) side lo by 1/5000 -> covercheck: not verified; truth: NOT covered
+trial 39: shrink onion-th3_10-torn0-p0_1-q10_15-r0.03.json pair (4, 12) side lo by 1/1000; shrink onion-th3_10-b12_15-p0_8-hi.json pair (0, 10) side hi by 1/10 -> covercheck: not verified; truth: NOT covered
+trial 40: shrink onion-th3_10-b15_20-p0_4-hi.json pair (9, 10) side lo by 1/10000 -> covercheck: not verified; truth: covered
+trial 41: shrink onion-th3_10-b15_20-p0_2-lo.json pair (9, 12) side lo by 1/5000 -> covercheck: not verified; truth: covered
+trial 42: shrink onion-th3_10-torn0-p0_1-q5_10-r0.03.json pair (0, 1) side lo by 1/10000 -> covercheck: VERIFIED; truth: covered
+trial 43: shrink onion-th3_10-torn0-p0_1-q1_6-r0.03.json pair (1, 6) side lo by 1/10000 -> covercheck: not verified; truth: covered
+trial 44: shrink onion-th3_10-b25_30-p0_2-hi.json pair (9, 15) side hi by 1/1000 -> covercheck: not verified; truth: NOT covered
+trial 45: shrink onion-th3_10-b12_15-p0_3-lo.json pair (4, 6) side lo by 1/1000 -> covercheck: not verified; truth: NOT covered
+trial 46: grow onion-th3_10-torn0-p0_1-q10_13-r0.03.json pair (3, 9) side hi by 1/1000; shrink onion-th3_10-b20_25-p0_5-hi.json pair (3, 5) side lo by 1/10; shrink onion-th3_10-b25_30-p0_5-hi.json pair (7, 10) side lo by 1/10 -> covercheck: not verified; truth: NOT covered
+trial 47: shrink onion-th3_10-b30_W-p0_2-hi.json pair (0, 2) side hi by 1/10 -> covercheck: not verified; truth: NOT covered
+trial 48: onion-th3_10-b20_25-p0_2-lo.json replaced by its image under the transposition (5 7); shrink onion-th3_10-b15_20-p0_1-lo.json pair (1, 13) side hi by 1/5000; shrink near-r-30-d120-b120-D6-c0030.json pair (1, 5) side lo by 1/1000 -> covercheck: not verified; truth: NOT covered
+trial 49: shrink onion-th3_10-b30_W-p0_13-lo.json pair (3, 13) side hi by 1/100; shrink onion-th3_10-torn0-p0_1-q0_7-r0.03.json pair (0, 1) side lo by 1/5000; drop onion-th3_10-b12_15-p0_10-hi.json -> covercheck: not verified; truth: NOT covered
+trial 50: drop onion-th3_10-b15_20-p0_2-lo.json -> covercheck: not verified; truth: NOT covered
+trial 51: shrink onion-th3_10-torn0-p0_1-q5_15-r0.03.json pair (1, 5) side hi by 1/10000; drop onion-th3_10-b15_20-p2_3-lo.json -> covercheck: not verified; truth: NOT covered
+trial 52: shrink onion-th3_10-b20_25-p0_8-lo.json pair (0, 4) side hi by 1/1000 -> covercheck: not verified; truth: NOT covered
+trial 53: onion-th3_10-b20_25-p2_3-hi.json replaced by its image under the transposition (15 8); onion-th3_10-torn0-p0_1-q1_6-r0.03.json replaced by its image under the transposition (15 0) -> covercheck: not verified; truth: NOT covered
+trial 54: shrink onion-th3_10-b12_15-p0_1-hi.json pair (7, 8) side lo by 1/1000; shrink onion-th3_10-b30_W-p0_2-hi.json pair (0, 2) side lo by 1/100; shrink onion-th3_10-torn0-p0_1-q7_8-r0.03.json pair (7, 8) side lo by 1/10000 -> covercheck: not verified; truth: NOT covered
+trial 55: shrink onion-th3_10-torn0-p0_1-q9_12-r0.03.json pair (0, 1) side lo by 1/1000; shrink onion-th3_10-b25_30-p0_1-hi.json pair (4, 14) side lo by 1/10000 -> covercheck: not verified; truth: NOT covered
+trial 56: shrink onion-th3_10-torn0-p0_1-q0_6-r0.03.json pair (3, 5) side lo by 1/10000; shrink onion-th3_10-torn0-p0_1-q6_12-r0.03.json pair (0, 1) side lo by 1/1000; shrink near-r-30-d120-b120-D6-c0030.json pair (3, 12) side hi by 1/1000 -> covercheck: not verified; truth: NOT covered
+trial 57: shrink onion-th3_10-b25_30-p0_13-lo.json pair (2, 12) side lo by 1/1000 -> covercheck: not verified; truth: NOT covered
+trial 58: shrink onion-th3_10-torn0-p0_1-q5_15-r0.03.json pair (0, 1) side hi by 1/5000; grow onion-th3_10-torn0-p0_1-q7_8-r0.03.json pair (7, 8) side lo by 1/10000 -> covercheck: not verified; truth: NOT covered
+trial 59: shrink onion-th3_10-b25_30-p0_1-lo.json pair (5, 9) side lo by 1/10000 -> covercheck: not verified; truth: covered
+trial 60: shrink near-r-30-d120-b120-D6-c0030.json pair (1, 6) side lo by 1/10000 -> covercheck: not verified; truth: covered
+trial 61: shrink onion-th3_10-torn0-p0_1-q7_8-r0.03.json pair (0, 1) side hi by 1/1000 -> covercheck: not verified; truth: NOT covered
+trial 62: shrink onion-th3_10-b12_15-p0_1-lo.json pair (3, 12) side hi by 1/10000 -> covercheck: not verified; truth: covered
+trial 63: shrink onion-th3_10-b25_30-p0_2-lo.json pair (4, 9) side lo by 1/5000 -> covercheck: not verified; truth: NOT covered
+trial 64: shrink onion-th3_10-b20_25-p0_2-hi.json pair (4, 10) side hi by 1/1000 -> covercheck: not verified; truth: NOT covered
+trial 65: shrink onion-th3_10-b12_15-p0_8-hi.json pair (3, 6) side hi by 1/10000 -> covercheck: not verified; truth: covered
+trial 66: drop onion-th3_10-torn0-p0_1-q0_7-r0.03.json -> covercheck: not verified; truth: NOT covered
+trial 67: shrink near-r-30-d120-b120-D6-c0030.json pair (0, 3) side lo by 1/100; shrink near-r-30-d120-b120-D6-c0030.json pair (8, 9) side hi by 1/10000; shrink onion-th3_10-torn0-p0_7-q12_13-r0.03.json pair (12, 13) side hi by 1/10 -> covercheck: not verified; truth: NOT covered
+trial 68: shrink onion-th3_10-b25_30-p2_3-lo.json pair (1, 10) side hi by 1/10000 -> covercheck: not verified; truth: covered
+trial 69: grow onion-th3_10-b20_25-p0_13-lo.json pair (13, 15) side hi by 1/10000; shrink onion-th3_10-torn0-p0_7-q5_15-r0.03.json pair (5, 11) side hi by 1/10000; shrink onion-th3_10-b25_30-p0_3-hi.json pair (11, 14) side hi by 1/5000 -> covercheck: not verified; truth: NOT covered
+trial 70: drop onion-th3_10-torn0-p0_1-q8_10-r0.03.json -> covercheck: not verified; truth: NOT covered
+trial 71: shrink onion-th3_10-torn0-p0_1-q0_6-r0.03.json pair (0, 1) side hi by 1/10000; onion-th3_10-torn0-p0_7-q0_6-r0.03.json replaced by its image under the transposition (3 5) -> covercheck: not verified; truth: NOT covered
+trial 72: onion-th3_10-torn0-p0_7-q1_6-r0.03.json replaced by its image under the transposition (1 14) -> covercheck: not verified; truth: NOT covered
+trial 73: shrink onion-th3_10-torn0-p0_1-q7_8-r0.03.json pair (8, 10) side hi by 1/5000; shrink near-r-30-d120-b120-D6-c0030.json pair (0, 15) side hi by 1/100; shrink onion-th3_10-b30_W-p0_5-hi.json pair (1, 13) side lo by 1/10 -> covercheck: not verified; truth: NOT covered
+trial 74: shrink onion-th3_10-torn0-p0_7-q0_1-r0.03.json pair (0, 2) side lo by 1/10000 -> covercheck: not verified; truth: covered
+trial 75: grow onion-th3_10-torn0-p0_1-q12_13-r0.03.json pair (4, 15) side hi by 1/100 -> covercheck: VERIFIED; truth: covered
+trial 76: shrink onion-th3_10-b12_15-p0_10-lo.json pair (0, 15) side lo by 1/10000 -> covercheck: not verified; truth: covered
+trial 77: shrink onion-th3_10-torn0-p0_1-q1_11-r0.03.json pair (1, 11) side lo by 1/10 -> covercheck: not verified; truth: NOT covered
+trial 78: shrink near-r-30-d120-b120-D6-c0030.json pair (11, 13) side hi by 1/1000; shrink onion-th3_10-torn0-p0_1-q7_8-r0.03.json pair (7, 8) side hi by 1/10000; shrink near-r-30-d120-b120-D6-c0030.json pair (12, 13) side lo by 1/5000 -> covercheck: not verified; truth: NOT covered
+trial 79: grow onion-th3_10-b12_15-p2_3-hi.json pair (3, 8) side hi by 1/10 -> covercheck: VERIFIED; truth: covered
+trial 80: shrink onion-th3_10-torn0-p0_1-q11_13-r0.03.json pair (0, 1) side hi by 1/10000 -> covercheck: not verified; truth: covered
+trial 81: shrink onion-th3_10-b20_25-p0_8-lo.json pair (14, 15) side lo by 1/10; grow onion-th3_10-b30_W-p0_1-lo.json pair (3, 9) side lo by 1/100 -> covercheck: not verified; truth: NOT covered
+trial 82: shrink onion-th3_10-b25_30-p0_10-lo.json pair (13, 14) side lo by 1/5000; shrink onion-th3_10-torn0-p0_1-q0_15-r0.03.json pair (0, 4) side lo by 1/5000 -> covercheck: not verified; truth: NOT covered
+trial 83: shrink onion-th3_10-b30_W-p0_2-lo.json pair (0, 2) side hi by 1/1000; shrink onion-th3_10-b25_30-p0_8-lo.json pair (8, 12) side hi by 1/10000; shrink near-r-30-d120-b120-D6-c0030.json pair (4, 7) side lo by 1/10000 -> covercheck: not verified; truth: NOT covered
+trial 84: shrink onion-th3_10-b20_25-p0_1-lo.json pair (11, 14) side hi by 1/10000 -> covercheck: not verified; truth: covered
+trial 85: shrink onion-th3_10-b30_W-p0_1-lo.json pair (5, 10) side lo by 1/5000; shrink onion-th3_10-torn0-p0_1-q1_6-r0.03.json pair (1, 6) side hi by 1/5000 -> covercheck: not verified; truth: NOT covered
+trial 86: shrink onion-th3_10-torn0-p0_1-q8_10-r0.03.json pair (0, 1) side lo by 1/10000 -> covercheck: VERIFIED; truth: covered
+trial 87: shrink near-r-30-d120-b120-D6-c0030.json pair (6, 12) side lo by 1/1000 -> covercheck: not verified; truth: NOT covered
+trial 88: shrink onion-th3_10-b20_25-p2_3-lo.json pair (10, 12) side lo by 1/100 -> covercheck: not verified; truth: covered
+trial 89: shrink onion-th3_10-torn0-p0_1-q7_8-r0.03.json pair (7, 8) side hi by 1/10; shrink onion-th3_10-b12_15-p2_3-lo.json pair (6, 12) side lo by 1/100; shrink onion-th3_10-b15_20-p0_4-lo.json pair (10, 12) side hi by 1/100 -> covercheck: not verified; truth: NOT covered
+trial 90: shrink onion-th3_10-b15_20-p2_3-lo.json pair (9, 15) side lo by 1/1000 -> covercheck: not verified; truth: covered
+trial 91: shrink onion-th3_10-b30_W-p0_13-lo.json pair (0, 13) side hi by 1/10000; shrink near-r-30-d120-b120-D6-c0030.json pair (5, 11) side lo by 1/1000 -> covercheck: not verified; truth: NOT covered
+trial 92: shrink onion-th3_10-b20_25-p2_3-lo.json pair (7, 12) side lo by 1/100 -> covercheck: not verified; truth: covered
+trial 93: shrink near-r-30-d120-b120-D6-c0030.json pair (5, 10) side hi by 1/100 -> covercheck: not verified; truth: NOT covered
+trial 94: drop onion-th3_10-b20_25-p0_10-lo.json; shrink onion-th3_10-b12_15-p0_10-hi.json pair (9, 11) side hi by 1/10000; shrink onion-th3_10-b12_15-p2_3-hi.json pair (4, 13) side hi by 1/10000 -> covercheck: not verified; truth: NOT covered
+trial 95: onion-th3_10-torn0-p0_1-q11_12-r0.03.json replaced by its image under the transposition (12 13) -> covercheck: not verified; truth: NOT covered
+trial 96: shrink onion-th3_10-b20_25-p0_8-hi.json pair (2, 14) side hi by 1/100; shrink onion-th3_10-b20_25-p0_1-lo.json pair (3, 4) side hi by 1/10000 -> covercheck: not verified; truth: covered
+trial 97: shrink onion-th3_10-b15_20-p2_3-hi.json pair (0, 15) side lo by 1/10; shrink onion-th3_10-torn0-p0_7-q7_8-r0.03.json pair (7, 12) side lo by 1/1000 -> covercheck: not verified; truth: NOT covered
+trial 98: shrink onion-th3_10-torn0-p0_1-q7_8-r0.03.json pair (0, 1) side lo by 1/10000 -> covercheck: VERIFIED; truth: covered
+trial 99: shrink onion-th3_10-torn0-p0_1-q10_15-r0.03.json pair (1, 9) side hi by 1/10; shrink onion-th3_10-b12_15-p0_8-lo.json pair (1, 10) side lo by 1/5000 -> covercheck: not verified; truth: NOT covered
+trial 100: shrink onion-th3_10-torn0-p0_1-q10_15-r0.03.json pair (0, 1) side lo by 1/1000 -> covercheck: not verified; truth: NOT covered
+trial 101: shrink onion-th3_10-b15_20-p0_2-hi.json pair (1, 6) side lo by 1/10000 -> covercheck: not verified; truth: covered
+trial 102: shrink near-r-30-d120-b120-D6-c0030.json pair (6, 9) side lo by 1/10000 -> covercheck: not verified; truth: covered
+trial 103: shrink onion-th3_10-torn0-p0_1-q10_15-r0.03.json pair (10, 15) side hi by 1/10000 -> covercheck: VERIFIED; truth: covered
+trial 104: grow onion-th3_10-b25_30-p0_8-lo.json pair (9, 11) side hi by 1/100 -> covercheck: VERIFIED; truth: covered
+trial 105: shrink onion-th3_10-b20_25-p2_3-hi.json pair (6, 10) side hi by 1/10000; shrink onion-th3_10-torn0-p0_1-q1_6-r0.03.json pair (0, 1) side hi by 1/5000 -> covercheck: not verified; truth: NOT covered
+trial 106: shrink near-r-30-d120-b120-D6-c0030.json pair (3, 14) side lo by 1/10000 -> covercheck: not verified; truth: covered
+trial 107: shrink near-r-30-d120-b120-D6-c0030.json pair (5, 13) side hi by 1/100; shrink onion-th3_10-torn0-p0_1-q1_11-r0.03.json pair (1, 11) side hi by 1/10000; shrink onion-th3_10-b15_20-p0_3-hi.json pair (8, 10) side hi by 1/10 -> covercheck: not verified; truth: NOT covered
+trial 108: shrink onion-th3_10-b25_30-p0_8-lo.json pair (3, 15) side hi by 1/10000 -> covercheck: not verified; truth: covered
+trial 109: shrink onion-th3_10-torn0-p0_1-q12_13-r0.03.json pair (2, 5) side hi by 1/1000 -> covercheck: not verified; truth: NOT covered
+trial 110: shrink onion-th3_10-b30_W-p2_3-hi.json pair (11, 13) side lo by 1/100 -> covercheck: not verified; truth: covered
+trial 111: shrink onion-th3_10-b12_15-p0_1-lo.json pair (5, 11) side hi by 1/10000; shrink onion-th3_10-b25_30-p0_2-hi.json pair (0, 11) side hi by 1/100; shrink onion-th3_10-b30_W-p2_3-lo.json pair (2, 3) side hi by 1/10000 -> covercheck: not verified; truth: covered
+trial 112: shrink onion-th3_10-b25_30-p0_1-lo.json pair (10, 11) side lo by 1/100 -> covercheck: not verified; truth: NOT covered
+trial 113: shrink near-r-30-d120-b120-D6-c0030.json pair (0, 7) side lo by 1/10000; shrink onion-th3_10-torn0-p0_1-q11_13-r0.03.json pair (0, 1) side lo by 1/10000 -> covercheck: not verified; truth: covered
+trial 114: grow onion-th3_10-torn0-p0_1-q5_10-r0.03.json pair (5, 10) side lo by 1/1000; grow onion-th3_10-b12_15-p0_3-lo.json pair (3, 10) side lo by 1/1000; shrink near-r-30-d120-b120-D6-c0030.json pair (1, 11) side lo by 1/10000 -> covercheck: not verified; truth: covered
+trial 115: shrink onion-th3_10-torn0-p0_1-q6_12-r0.03.json pair (3, 10) side lo by 1/1000; shrink onion-th3_10-torn0-p0_1-q11_12-r0.03.json pair (11, 12) side lo by 1/100; onion-th3_10-torn0-p0_1-q8_9-r0.03.json replaced by its image under the transposition (9 6) -> covercheck: not verified; truth: NOT covered
+trial 116: shrink near-r-30-d120-b120-D6-c0030.json pair (12, 13) side hi by 1/10000 -> covercheck: not verified; truth: covered
+trial 117: onion-th3_10-b25_30-p0_13-lo.json replaced by its image under the transposition (3 13) -> covercheck: not verified; truth: NOT covered
+trial 118: drop onion-th3_10-torn0-p0_7-q7_8-r0.03.json -> covercheck: not verified; truth: NOT covered
+trial 119: onion-th3_10-torn0-p0_1-q11_13-r0.03.json replaced by its image under the transposition (12 1) -> covercheck: not verified; truth: NOT covered
+trial 120: grow onion-th3_10-torn0-p0_1-q0_15-r0.03.json pair (5, 14) side lo by 1/10000 -> covercheck: VERIFIED; truth: covered
+trial 121: grow onion-th3_10-torn0-p0_7-q5_10-r0.03.json pair (5, 10) side hi by 1/10 -> covercheck: VERIFIED; truth: covered
+trial 122: shrink onion-th3_10-b20_25-p0_2-lo.json pair (1, 4) side hi by 1/100; drop onion-th3_10-b20_25-p0_10-lo.json; grow onion-th3_10-torn0-p0_7-q11_13-r0.03.json pair (0, 7) side hi by 1/5000 -> covercheck: not verified; truth: NOT covered
+trial 123: shrink onion-th3_10-b15_20-p0_3-hi.json pair (4, 9) side lo by 1/100 -> covercheck: not verified; truth: covered
+trial 124: shrink onion-th3_10-torn0-p0_1-q5_10-r0.03.json pair (2, 15) side hi by 1/10000; shrink onion-th3_10-b12_15-p0_2-hi.json pair (3, 11) side lo by 1/10000 -> covercheck: not verified; truth: covered
+trial 125: shrink onion-th3_10-b20_25-p0_5-hi.json pair (3, 5) side lo by 1/10000 -> covercheck: not verified; truth: NOT covered
+trial 126: drop onion-th3_10-b15_20-p0_1-lo.json -> covercheck: not verified; truth: NOT covered
+trial 127: shrink onion-th3_10-b15_20-p0_10-lo.json pair (3, 8) side lo by 1/10000 -> covercheck: not verified; truth: covered
+trial 128: drop onion-th3_10-b25_30-p0_13-lo.json; shrink onion-th3_10-b20_25-p0_2-lo.json pair (0, 12) side hi by 1/1000; shrink near-r-30-d120-b120-D6-c0030.json pair (7, 9) side hi by 1/10000 -> covercheck: not verified; truth: NOT covered
+trial 129: shrink onion-th3_10-torn0-p0_1-q7_9-r0.03.json pair (7, 9) side lo by 1/10000; shrink onion-th3_10-torn0-p0_1-q5_10-r0.03.json pair (0, 14) side hi by 1/100 -> covercheck: not verified; truth: NOT covered
+trial 130: onion-th3_10-torn0-p0_1-q7_9-r0.03.json replaced by its image under the transposition (4 13) -> covercheck: not verified; truth: NOT covered
+trial 131: drop onion-th3_10-b12_15-p2_3-lo.json; drop onion-th3_10-b15_20-p2_3-hi.json -> covercheck: not verified; truth: NOT covered
+trial 132: drop onion-th3_10-torn0-p0_1-q8_13-r0.03.json -> covercheck: not verified; truth: NOT covered
+trial 133: grow onion-th3_10-b20_25-p0_1-lo.json pair (5, 13) side hi by 1/10000 -> covercheck: VERIFIED; truth: covered
+trial 134: shrink onion-th3_10-torn0-p0_7-q11_13-r0.03.json pair (11, 13) side lo by 1/10000; drop onion-th3_10-b15_20-p0_2-lo.json -> covercheck: not verified; truth: NOT covered
+trial 135: grow onion-th3_10-torn0-p0_1-q5_10-r0.03.json pair (5, 10) side lo by 1/100; shrink onion-th3_10-b15_20-p2_3-hi.json pair (3, 8) side lo by 1/10 -> covercheck: not verified; truth: NOT covered
+trial 136: shrink onion-th3_10-torn0-p0_7-q11_12-r0.03.json pair (0, 7) side lo by 1/10000 -> covercheck: not verified; truth: covered
+trial 137: grow onion-th3_10-b25_30-p0_2-lo.json pair (3, 12) side hi by 1/10000; shrink onion-th3_10-b20_25-p0_10-lo.json pair (1, 2) side lo by 1/10000; shrink onion-th3_10-b30_W-p0_8-lo.json pair (0, 8) side hi by 1/100 -> covercheck: not verified; truth: NOT covered
+trial 138: shrink onion-th3_10-torn0-p0_7-q0_6-r0.03.json pair (0, 7) side hi by 1/10; shrink onion-th3_10-b12_15-p0_13-lo.json pair (1, 4) side lo by 1/10000; shrink onion-th3_10-torn0-p0_1-q5_10-r0.03.json pair (0, 1) side lo by 1/10000 -> covercheck: not verified; truth: NOT covered
+trial 139: shrink onion-th3_10-b30_W-p0_13-lo.json pair (0, 13) side hi by 1/100; shrink onion-th3_10-b25_30-p0_13-lo.json pair (7, 14) side hi by 1/100 -> covercheck: not verified; truth: NOT covered
+trial 140: shrink onion-th3_10-b12_15-p0_5-hi.json pair (0, 1) side lo by 1/10000; onion-th3_10-b15_20-p0_10-lo.json replaced by its image under the transposition (11 4) -> covercheck: not verified; truth: NOT covered
+trial 141: shrink onion-th3_10-torn0-p0_1-q8_9-r0.03.json pair (0, 1) side lo by 1/10 -> covercheck: not verified; truth: NOT covered
+trial 142: shrink onion-th3_10-b20_25-p0_1-lo.json pair (4, 10) side lo by 1/5000 -> covercheck: not verified; truth: covered
+trial 143: shrink near-r-30-d120-b120-D6-c0030.json pair (1, 4) side lo by 1/10000 -> covercheck: not verified; truth: covered
+trial 144: shrink onion-th3_10-torn0-p0_1-q8_10-r0.03.json pair (5, 11) side hi by 1/5000 -> covercheck: not verified; truth: covered
+trial 145: shrink onion-th3_10-torn0-p0_1-q0_15-r0.03.json pair (0, 15) side lo by 1/10000 -> covercheck: VERIFIED; truth: covered
+trial 146: shrink onion-th3_10-b20_25-p0_3-hi.json pair (2, 7) side hi by 1/10000 -> covercheck: not verified; truth: covered
+trial 147: onion-th3_10-b20_25-p0_3-hi.json replaced by its image under the transposition (7 15); shrink onion-th3_10-b12_15-p0_1-hi.json pair (1, 7) side hi by 1/1000; shrink near-r-30-d120-b120-D6-c0030.json pair (0, 15) side lo by 1/5000 -> covercheck: not verified; truth: NOT covered
+trial 148: shrink near-r-30-d120-b120-D6-c0030.json pair (1, 15) side lo by 1/1000 -> covercheck: not verified; truth: NOT covered
+trial 149: onion-th3_10-b25_30-p0_2-hi.json replaced by its image under the transposition (6 8); shrink onion-th3_10-b20_25-p2_3-hi.json pair (6, 9) side lo by 1/5000; drop onion-th3_10-torn0-p0_1-q8_9-r0.03.json -> covercheck: not verified; truth: NOT covered
+trial 150: shrink onion-th3_10-b15_20-p0_1-hi.json pair (1, 8) side lo by 1/5000 -> covercheck: not verified; truth: covered
+trial 151: shrink onion-th3_10-torn0-p0_1-q10_13-r0.03.json pair (10, 13) side lo by 1/10; shrink onion-th3_10-torn0-p0_1-q6_12-r0.03.json pair (6, 12) side lo by 1/10000; shrink onion-th3_10-torn0-p0_7-q5_15-r0.03.json pair (0, 7) side hi by 1/10 -> covercheck: not verified; truth: NOT covered
+trial 152: shrink onion-th3_10-b30_W-p0_2-lo.json pair (0, 2) side lo by 1/5000 -> covercheck: not verified; truth: NOT covered
+trial 153: shrink near-r-30-d120-b120-D6-c0030.json pair (11, 12) side lo by 1/10000; shrink near-r-30-d120-b120-D6-c0030.json pair (8, 15) side lo by 1/10; grow onion-th3_10-b20_25-p0_2-lo.json pair (5, 6) side lo by 1/1000 -> covercheck: not verified; truth: NOT covered
+trial 154: shrink onion-th3_10-b30_W-p2_3-lo.json pair (2, 3) side hi by 1/1000 -> covercheck: not verified; truth: NOT covered
+trial 155: shrink onion-th3_10-b12_15-p0_8-hi.json pair (8, 11) side hi by 1/1000; shrink onion-th3_10-torn0-p0_1-q11_13-r0.03.json pair (11, 13) side hi by 1/1000 -> covercheck: not verified; truth: NOT covered
+trial 156: shrink onion-th3_10-torn0-p0_7-q11_13-r0.03.json pair (7, 8) side lo by 1/100; shrink near-r-30-d120-b120-D6-c0030.json pair (1, 6) side hi by 1/10000 -> covercheck: not verified; truth: covered
+trial 157: shrink onion-th3_10-torn0-p0_1-q7_8-r0.03.json pair (7, 8) side hi by 1/1000 -> covercheck: not verified; truth: NOT covered
+trial 158: shrink onion-th3_10-torn0-p0_1-q5_11-r0.03.json pair (5, 11) side hi by 1/100 -> covercheck: not verified; truth: NOT covered
+trial 159: shrink onion-th3_10-torn0-p0_1-q5_15-r0.03.json pair (5, 15) side lo by 1/1000 -> covercheck: not verified; truth: NOT covered
+trial 160: grow near-r-30-d120-b120-D6-c0030.json pair (13, 14) side lo by 1/10000; shrink onion-th3_10-b12_15-p0_4-hi.json pair (5, 6) side lo by 1/10000 -> covercheck: not verified; truth: covered
+trial 161: grow onion-th3_10-b20_25-p0_2-hi.json pair (12, 15) side hi by 1/1000 -> covercheck: VERIFIED; truth: covered
+trial 162: shrink onion-th3_10-b25_30-p0_13-lo.json pair (6, 8) side lo by 1/5000 -> covercheck: not verified; truth: covered
+trial 163: shrink near-r-30-d120-b120-D6-c0030.json pair (7, 8) side lo by 1/10000; shrink onion-th3_10-b12_15-p0_10-lo.json pair (2, 5) side lo by 1/5000; shrink onion-th3_10-b12_15-p0_3-hi.json pair (9, 10) side lo by 1/100 -> covercheck: not verified; truth: covered
+trial 164: shrink onion-th3_10-b25_30-p2_3-lo.json pair (2, 12) side lo by 1/10000 -> covercheck: not verified; truth: NOT covered
+trial 165: shrink onion-th3_10-torn0-p0_1-q0_7-r0.03.json pair (0, 7) side lo by 1/5000 -> covercheck: not verified; truth: NOT covered
+trial 166: grow onion-th3_10-torn0-p0_7-q0_1-r0.03.json pair (4, 9) side hi by 1/5000 -> covercheck: VERIFIED; truth: covered
+trial 167: shrink onion-th3_10-b25_30-p2_3-lo.json pair (10, 12) side lo by 1/1000 -> covercheck: not verified; truth: covered
+trial 168: shrink onion-th3_10-b12_15-p0_3-hi.json pair (8, 15) side hi by 1/10 -> covercheck: not verified; truth: NOT covered
+trial 169: drop onion-th3_10-torn0-p0_7-q12_13-r0.03.json -> covercheck: not verified; truth: NOT covered
+trial 170: drop onion-th3_10-b12_15-p0_3-lo.json -> covercheck: not verified; truth: NOT covered
+trial 171: shrink near-r-30-d120-b120-D6-c0030.json pair (3, 6) side lo by 1/10000; shrink onion-th3_10-b12_15-p0_10-hi.json pair (0, 9) side hi by 1/5000; shrink onion-th3_10-b12_15-p0_4-lo.json pair (7, 14) side hi by 1/10000 -> covercheck: not verified; truth: covered
+trial 172: shrink near-r-30-d120-b120-D6-c0030.json pair (8, 9) side hi by 1/1000; shrink onion-th3_10-torn0-p0_1-q11_13-r0.03.json pair (11, 13) side hi by 1/10 -> covercheck: not verified; truth: NOT covered
+trial 173: shrink onion-th3_10-torn0-p0_1-q5_10-r0.03.json pair (5, 9) side hi by 1/10000 -> covercheck: not verified; truth: NOT covered
+trial 174: shrink near-r-30-d120-b120-D6-c0030.json pair (8, 13) side lo by 1/10; shrink onion-th3_10-torn0-p0_1-q11_12-r0.03.json pair (11, 12) side lo by 1/10000 -> covercheck: not verified; truth: NOT covered
+trial 175: shrink onion-th3_10-torn0-p0_1-q9_12-r0.03.json pair (1, 8) side lo by 1/10 -> covercheck: not verified; truth: NOT covered
+trial 176: shrink onion-th3_10-b30_W-p0_10-lo.json pair (7, 10) side hi by 1/10; shrink onion-th3_10-b12_15-p0_10-lo.json pair (0, 12) side lo by 1/10000; shrink onion-th3_10-torn0-p0_1-q1_11-r0.03.json pair (0, 4) side lo by 1/10000 -> covercheck: not verified; truth: covered
+trial 177: grow near-r-30-d120-b120-D6-c0030.json pair (8, 9) side lo by 1/5000; drop onion-th3_10-torn0-p0_7-q11_13-r0.03.json -> covercheck: not verified; truth: NOT covered
+trial 178: shrink onion-th3_10-torn0-p0_7-q11_12-r0.03.json pair (7, 13) side lo by 1/10000 -> covercheck: not verified; truth: covered
+trial 179: shrink onion-th3_10-b25_30-p0_8-lo.json pair (3, 14) side hi by 1/10000; shrink onion-th3_10-torn0-p0_7-q1_6-r0.03.json pair (2, 10) side lo by 1/10000; shrink onion-th3_10-torn0-p0_1-q8_13-r0.03.json pair (8, 13) side lo by 1/100 -> covercheck: not verified; truth: NOT covered
+trial 180: shrink onion-th3_10-b25_30-p0_1-hi.json pair (9, 10) side lo by 1/5000; shrink onion-th3_10-b15_20-p0_2-hi.json pair (6, 8) side hi by 1/1000; shrink onion-th3_10-torn0-p0_1-q8_10-r0.03.json pair (13, 14) side lo by 1/10 -> covercheck: not verified; truth: NOT covered
+trial 181: shrink near-r-30-d120-b120-D6-c0030.json pair (0, 6) side hi by 1/100 -> covercheck: not verified; truth: NOT covered
+trial 182: grow onion-th3_10-b30_W-p2_3-lo.json pair (4, 13) side lo by 1/5000; shrink near-r-30-d120-b120-D6-c0030.json pair (9, 11) side hi by 1/1000; shrink onion-th3_10-torn0-p0_1-q11_13-r0.03.json pair (5, 12) side hi by 1/10000 -> covercheck: not verified; truth: NOT covered
+trial 183: shrink onion-th3_10-torn0-p0_7-q0_1-r0.03.json pair (0, 1) side hi by 1/5000 -> covercheck: not verified; truth: NOT covered
+trial 184: shrink onion-th3_10-torn0-p0_7-q0_6-r0.03.json pair (0, 7) side hi by 1/1000 -> covercheck: not verified; truth: NOT covered
+trial 185: shrink near-r-30-d120-b120-D6-c0030.json pair (5, 15) side lo by 1/10; shrink onion-th3_10-b30_W-p2_3-lo.json pair (5, 7) side hi by 1/5000; grow onion-th3_10-b15_20-p2_3-hi.json pair (7, 13) side lo by 1/5000 -> covercheck: not verified; truth: NOT covered
+trial 186: shrink onion-th3_10-b30_W-p0_2-lo.json pair (0, 2) side hi by 1/100 -> covercheck: not verified; truth: NOT covered
+trial 187: onion-th3_10-b30_W-p0_13-lo.json replaced by its image under the transposition (1 0) -> covercheck: not verified; truth: NOT covered
+trial 188: shrink onion-th3_10-b20_25-p0_10-lo.json pair (5, 12) side lo by 1/5000; shrink onion-th3_10-torn0-p0_7-q5_10-r0.03.json pair (1, 6) side hi by 1/1000; shrink onion-th3_10-torn0-p0_1-q5_15-r0.03.json pair (5, 15) side lo by 1/10 -> covercheck: not verified; truth: NOT covered
+trial 189: shrink near-r-30-d120-b120-D6-c0030.json pair (6, 12) side lo by 1/10000; shrink onion-th3_10-b12_15-p0_4-hi.json pair (3, 12) side hi by 1/10000; shrink onion-th3_10-torn0-p0_7-q5_15-r0.03.json pair (5, 15) side hi by 1/10000 -> covercheck: not verified; truth: covered
+trial 190: shrink onion-th3_10-torn0-p0_1-q5_11-r0.03.json pair (13, 15) side lo by 1/10; shrink onion-th3_10-b30_W-p0_13-lo.json pair (9, 15) side hi by 1/5000 -> covercheck: not verified; truth: NOT covered
+trial 191: shrink onion-th3_10-b15_20-p0_5-hi.json pair (13, 15) side lo by 1/10000 -> covercheck: not verified; truth: covered
+trial 192: shrink onion-th3_10-b15_20-p0_2-lo.json pair (4, 11) side hi by 1/10000 -> covercheck: not verified; truth: covered
+trial 193: drop onion-th3_10-torn0-p0_1-q5_15-r0.03.json; shrink onion-th3_10-b15_20-p0_10-lo.json pair (1, 13) side hi by 1/5000 -> covercheck: not verified; truth: NOT covered
+trial 194: onion-th3_10-b25_30-p0_2-hi.json replaced by its image under the transposition (13 2) -> covercheck: not verified; truth: NOT covered
+trial 195: shrink onion-th3_10-b20_25-p0_1-lo.json pair (8, 14) side hi by 1/10 -> covercheck: not verified; truth: NOT covered
+trial 196: onion-th3_10-b25_30-p2_3-lo.json replaced by its image under the transposition (6 10) -> covercheck: not verified; truth: NOT covered
+trial 197: drop onion-th3_10-b25_30-p0_1-lo.json -> covercheck: not verified; truth: NOT covered
+trial 198: shrink onion-th3_10-b12_15-p0_3-lo.json pair (0, 3) side hi by 1/10000 -> covercheck: VERIFIED; truth: covered
+trial 199: shrink onion-th3_10-b20_25-p2_3-hi.json pair (1, 3) side lo by 1/5000; shrink onion-th3_10-torn0-p0_1-q11_12-r0.03.json pair (7, 10) side hi by 1/5000; onion-th3_10-b15_20-p0_5-hi.json replaced by its image under the transposition (15 1) -> covercheck: not verified; truth: NOT covered

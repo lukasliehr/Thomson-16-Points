@@ -1,0 +1,8 @@
+cell: sizes [1, 1, 1, 1, 1, 11], 26 triple types, 1333 unknowns (kernels 875, shares 96)
+   {"round": 0, "rows": 19701, "why": "gap", "val": 0.0455415, "val_after": -2.4006663, "worst": -0.0048079, "nadd": 2684, "steps": 105, "solve_s": 76.9, "check_s": 0.8}
+   {"round": 1, "rows": 21317, "why": "gap", "val": -0.0187252, "val_after": -0.4806505, "worst": -0.0008067, "nadd": 1616, "steps": 122, "solve_s": 95.4, "check_s": 0.7}
+   {"round": 2, "rows": 22032, "why": "gap", "val": -0.0334587, "val_after": -0.1217734, "worst": -0.0002309, "nadd": 715, "steps": 152, "solve_s": 120.6, "check_s": 0.6}
+   {"round": 3, "rows": 22421, "why": "gap", "val": -0.037079, "val_after": -0.1094272, "worst": -0.0001981, "nadd": 389, "steps": 151, "solve_s": 123.4, "check_s": 0.7}
+   {"round": 4, "rows": 22735, "why": "gap", "val": -0.0390882, "val_after": -0.0959492, "worst": -0.0001678, "nadd": 314, "steps": 173, "solve_s": 141.4, "check_s": 0.6}
+   {"round": 5, "rows": 23005, "why": "gap", "val": -0.0399539, "val_after": -0.0619533, "worst": -0.000112, "nadd": 270, "steps": 127, "solve_s": 104.6, "check_s": 0.7}
+RESULT 5.00001.168c60f Klab=6 Kfree=12 share=grp dh=6: Barrier:gap, value by round [0.04554, -0.01873, -0.03346, -0.03708, -0.03909, -0.03995], last value -0.061953, safe -0.068057, 6 rounds, 830 steps, 23005 rows, 668 s

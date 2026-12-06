@@ -1,0 +1,4 @@
+Sun Nov 29 07:57:29 PM CET 2026 41 patterns of level 13 at theta 3/10; 4 solves at a time, 2 threads each, limit 0
+Sun Nov 29 10:40:26 PM CET 2026 done
+/home/lukas/N16/env/py/lib/python3.12/multiprocessing/resource_tracker.py:279: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

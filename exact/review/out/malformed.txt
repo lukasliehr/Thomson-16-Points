@@ -1,0 +1,187 @@
+valid: exit 0, BOUND; expected BOUND
+      no added polynomials: the bound is a bound for the energy E | CERTIFIED LOWER BOUND  B >= 1.732050807568877
+empty-certificate: exit 0, BOUND; expected BOUND
+      no added polynomials: the bound is a bound for the energy E | CERTIFIED LOWER BOUND  B >= 0.000000000000000
+share-key-superscript-two: exit 1, CRASH (traceback); expected REJECT   <-- not as expected
+      ValueError: invalid literal for int() with base 10: '²'
+share-key-circled-digit: exit 1, CRASH (traceback); expected REJECT   <-- not as expected
+      ValueError: invalid literal for int() with base 10: '①'
+share-key-leading-zero: exit 2, REJECT; expected REJECT
+      REJECTED: pair (0, 1): bad class '01' of a share
+share-key-fullwidth: exit 2, REJECT; expected REJECT
+      REJECTED: pair (0, 1): bad class '１' of a share
+share-for-class-without-third-point: exit 2, REJECT; expected REJECT
+      REJECTED: pair (0, 1): a share for the class 0, which has no third point
+N-float: exit 0, BOUND; expected REJECT?   <-- not as expected   (accepting this is harmless for the bound; see REVIEW.md)
+      no added polynomials: the bound is a bound for the energy E | CERTIFIED LOWER BOUND  B >= 1.732050807568877
+class-size-float: exit 2, REJECT; expected REJECT
+      REJECTED: class_sizes: positive integers expected
+class-size-bool: exit 2, REJECT; expected REJECT
+      REJECTED: class_sizes: positive integers expected
+class-size-zero: exit 2, REJECT; expected REJECT
+      REJECTED: class_sizes: positive integers expected
+lo-float: exit 2, REJECT; expected REJECT
+      REJECTED: pair (0, 1) lo: not a rational number
+lo-decimal-string: exit 2, REJECT; expected REJECT
+      REJECTED: pair (0, 1) lo: not a rational number
+lo-with-spaces: exit 0, BOUND; expected REJECT?   <-- not as expected   (accepting this is harmless for the bound; see REVIEW.md)
+      no added polynomials: the bound is a bound for the energy E | CERTIFIED LOWER BOUND  B >= 1.732050807568877
+lo-with-underscores: exit 0, BOUND; expected REJECT?   <-- not as expected   (accepting this is harmless for the bound; see REVIEW.md)
+      no added polynomials: the bound is a bound for the energy E | CERTIFIED LOWER BOUND  B >= 1.732050807568877
+hi-fullwidth-digits: exit 0, BOUND; expected REJECT?   <-- not as expected   (accepting this is harmless for the bound; see REVIEW.md)
+      no added polynomials: the bound is a bound for the energy E | CERTIFIED LOWER BOUND  B >= 1.732050807568877
+hi-equal-one: exit 2, REJECT; expected REJECT
+      REJECTED: pair (0, 1): the interval must satisfy lo < hi < 1
+hi-above-one-with-s0-valid: exit 2, REJECT; expected REJECT
+      REJECTED: pair (0, 1): the interval must satisfy lo < hi < 1
+lo-equal-hi: exit 2, REJECT; expected REJECT
+      REJECTED: pair (0, 1): the interval must satisfy lo < hi < 1
+denominator-zero: exit 2, REJECT; expected REJECT
+      REJECTED: pair (0, 1) lo: denominator not positive
+denominator-negative: exit 2, REJECT; expected REJECT
+      REJECTED: pair (0, 1) lo: denominator not positive
+s0-zero: exit 2, REJECT; expected REJECT
+      REJECTED: pair (0, 1): [s0, s1] does not contain sqrt(2 - 2t), t in [lo, hi]
+s0-too-large: exit 2, REJECT; expected REJECT
+      REJECTED: pair (0, 1): [s0, s1] does not contain sqrt(2 - 2t), t in [lo, hi]
+s1-too-small: exit 2, REJECT; expected REJECT
+      REJECTED: pair (0, 1): [s0, s1] does not contain sqrt(2 - 2t), t in [lo, hi]
+s0-missing: exit 2, REJECT; expected REJECT
+      REJECTED: the file is not a JSON object
+pair-missing: exit 2, REJECT; expected REJECT
+      REJECTED: format is not N16-typed-cert-1
+pair-twice: exit 2, REJECT; expected REJECT
+      REJECTED: pairs: (0, 1) occurs twice
+pair-reversed: exit 2, REJECT; expected REJECT
+      REJECTED: pairs: (1, 0) is not a pair type of the classes
+pair-of-a-single-point-class: exit 2, REJECT; expected REJECT
+      REJECTED: pairs: (0, 0) is not a pair type of the classes
+pair-unknown-key: exit 2, REJECT; expected REJECT
+      REJECTED: pairs: unknown keys ['a', 'b', 'hi', 'lo', 'minor', 's0', 's1', 'shares', 'tau']
+top-unknown-key: exit 2, REJECT; expected REJECT
+      REJECTED: unknown keys: ['cell']
+format-other: exit 2, REJECT; expected REJECT
+      REJECTED: format is not N16-typed-cert-1
+N-wrong: exit 2, REJECT; expected REJECT
+      REJECTED: N is not the sum of the class sizes
+two-points: exit 2, REJECT; expected REJECT
+      REJECTED: fewer than three points
+matrix-entry-float: exit 2, REJECT; expected REJECT
+      REJECTED: zonal block 1: a row is not a list of integers
+matrix-entry-string: exit 2, REJECT; expected REJECT
+      REJECTED: zonal block 1: a row is not a list of integers
+matrix-entry-bool: exit 2, REJECT; expected REJECT
+      REJECTED: zonal block 1: a row is not a list of integers
+matrix-ragged: exit 2, REJECT; expected REJECT
+      REJECTED: zonal block 1: rows of different lengths
+matrix-exponent-negative: exit 2, REJECT; expected REJECT
+      REJECTED: zonal block 1: bad exponent
+matrix-exponent-huge: exit 2, REJECT; expected REJECT
+      REJECTED: zonal block 1: bad exponent
+matrix-extra-key: exit 2, REJECT; expected REJECT
+      REJECTED: zonal block 1: not a dyadic matrix
+zonal-rows-wrong: exit 2, REJECT; expected REJECT
+      REJECTED: zonal block 1: 3 rows, expected 2
+zonal-degree-zero: exit 2, REJECT; expected REJECT
+      REJECTED: zonal: bad or repeated degree
+zonal-degree-twice: exit 2, REJECT; expected REJECT
+      REJECTED: zonal: bad or repeated degree
+zonal-no-columns: exit 0, BOUND; expected BOUND
+      no added polynomials: the bound is a bound for the energy E | CERTIFIED LOWER BOUND  B >= -0.561262955307922
+minor-empty-matrix: exit 0, BOUND; expected BOUND
+      no added polynomials: the bound is a bound for the energy E | CERTIFIED LOWER BOUND  B >= 1.546527720389479
+minor-unknown-key: exit 2, REJECT; expected REJECT
+      REJECTED: pair (0, 1): minor must have the keys lo, hi at most
+root-empty: exit 0, BOUND; expected BOUND
+      no added polynomials: the bound is a bound for the energy E | CERTIFIED LOWER BOUND  B >= 1.732050807568877
+root-g-no-columns: exit 0, BOUND; expected BOUND
+      no added polynomials: the bound is a bound for the energy E | CERTIFIED LOWER BOUND  B >= 1.732050807568877
+root-g-at-order-1: exit 2, REJECT; expected REJECT
+      REJECTED: root block (0, 1): the feature g belongs to the order 0 only
+root-g-twice: exit 2, REJECT; expected REJECT
+      REJECTED: root block (0, 0): a feature occurs twice
+root-feature-own-class-single-point: exit 2, REJECT; expected REJECT
+      REJECTED: root block (0, 0): bad feature [0, 1]
+root-feature-own-class-two-points: exit 0, BOUND; expected BOUND
+      no added polynomials: the bound is a bound for the energy E | CERTIFIED LOWER BOUND  B >= 1.592296558975140
+root-order-65: exit 2, REJECT; expected REJECT
+      REJECTED: roots: bad class or order
+root-feature-degree-65: exit 2, REJECT; expected REJECT
+      REJECTED: root block (0, 0): bad feature [1, 65]
+root-feature-bool: exit 2, REJECT; expected REJECT
+      REJECTED: root block (0, 0): bad feature
+root-rows-wrong: exit 2, REJECT; expected REJECT
+      REJECTED: root block (0, 0): 2 rows, expected 1
+root-twice: exit 2, REJECT; expected REJECT
+      REJECTED: roots: the block (0, 0) occurs twice
+triple-not-a-type: exit 2, REJECT; expected REJECT
+      REJECTED: triples: [0, 0, 1] is not a triple type of the classes
+triple-unsorted: exit 2, REJECT; expected REJECT
+      REJECTED: triples: [1, 0, 1] is not a triple type of the classes
+triple-unknown-weight: exit 2, REJECT; expected REJECT
+      REJECTED: triple (0, 1, 1): unknown weight 'lo3'
+triple-weight-list: exit 2, REJECT; expected REJECT
+      REJECTED: triple (0, 1, 1): unknown weight ['one']
+triple-rows-wrong: exit 2, REJECT; expected REJECT
+      REJECTED: triple (0, 1, 1) block one: 1 rows, expected 4
+triple-degree-33: exit 2, REJECT; expected REJECT
+      REJECTED: triple (0, 1, 1): bad degree
+triple-no-columns: exit 0, BOUND; expected BOUND
+      no added polynomials: the bound is a bound for the energy E | CERTIFIED LOWER BOUND  B >= 1.732050807568877
+triple-twice: exit 2, REJECT; expected REJECT
+      REJECTED: triples: (0, 1, 1) occurs twice
+extra-not-a-list: exit 2, REJECT; expected REJECT
+      REJECTED: pair (0, 1): extra is not a list
+extra-float: exit 2, REJECT; expected REJECT
+      REJECTED: pair (0, 1) extra: not a rational number
+extra-zero-polynomial: exit 0, BOUND; expected BOUND
+      some pair types have an added polynomial: the bound is a bound for the sum of f + extra | CERTIFIED LOWER BOUND  B >= 1.732050807568877
+extra-that-the-cfg-lacks: exit 0, BOUND; expected REJECT   <-- not as expected
+      some pair types have an added polynomial: the bound is a bound for the sum of f + extra | CERTIFIED LOWER BOUND  B >= 4.732050807568877 | target 2:  B - target >= 2.732050807568877289  (2.732051e+00)   B > target: PROVED
+target-malformed: exit 1, CRASH (traceback) after printing CERTIFIED; expected nonzero
+      ValueError: invalid literal for int() with base 10: 'abc' | tg = rat(a.target, "--target") | Reject: --target: not a rational number
+target-not-reached: exit 1, BOUND; expected status 1
+      no added polynomials: the bound is a bound for the energy E | CERTIFIED LOWER BOUND  B >= 1.732050807568877 | target 100:  B - target >= -98.267949192431122711  (-9.826795e+01)   B > target: NOT PROVED
+cfg-missing-file: exit 1, CRASH (traceback); expected nonzero
+      FileNotFoundError: [Errno 2] No such file or directory: '/home/lukas_lean2/Desktop/Extrapolation/N16/exact/review/out/malformed/no-such-file.json'
+raw-empty-file: exit 2, REJECT; expected REJECT
+      REJECTED: the file cannot be read as JSON (JSONDecodeError)
+raw-null: exit 2, REJECT; expected REJECT
+      REJECTED: the file is not a JSON object
+raw-list: exit 2, REJECT; expected REJECT
+      REJECTED: the file is not a JSON object
+raw-trailing-garbage: exit 2, REJECT; expected REJECT
+      REJECTED: the file cannot be read as JSON (JSONDecodeError)
+raw-NaN-entry: exit 2, REJECT; expected REJECT
+      REJECTED: pair (0, 1) minor lo: a row is not a list of integers
+raw-duplicate-key-N: exit 0, BOUND; expected REJECT?   <-- not as expected   (accepting this is harmless for the bound; see REVIEW.md)
+      no added polynomials: the bound is a bound for the energy E | CERTIFIED LOWER BOUND  B >= 1.732050807568877
+raw-duplicate-key-lo: exit 0, BOUND; expected REJECT?   <-- not as expected   (accepting this is harmless for the bound; see REVIEW.md)
+      no added polynomials: the bound is a bound for the energy E | CERTIFIED LOWER BOUND  B >= 1.732050807568877
+raw-deeply-nested-comment: exit 1, CRASH (traceback); expected REJECT   <-- not as expected
+      RecursionError: maximum recursion depth exceeded while decoding a JSON array from a unicode string
+raw-utf16: exit 0, BOUND; expected REJECT?   <-- not as expected   (accepting this is harmless for the bound; see REVIEW.md)
+      no added polynomials: the bound is a bound for the energy E | CERTIFIED LOWER BOUND  B >= 1.732050807568877
+raw-gzip-truncated: exit 2, REJECT; expected REJECT
+      REJECTED: the file cannot be read as JSON (EOFError)
+raw-gzip-twice: exit 2, REJECT; expected REJECT
+      REJECTED: the file cannot be read as JSON (UnicodeDecodeError)
+raw-gzip-damaged-stream: exit 1, CRASH (traceback); expected REJECT   <-- not as expected
+      zlib.error: Error -3 while decompressing data: invalid bit length repeat
+raw-gzip-wrong-checksum: exit 2, REJECT; expected REJECT
+      REJECTED: the file cannot be read as JSON (BadGzipFile)
+raw-invalid-utf8: exit 2, REJECT; expected REJECT
+      REJECTED: the file cannot be read as JSON (UnicodeDecodeError)
+raw-gzip-two-members: exit 0, BOUND; expected REJECT?   <-- not as expected   (accepting this is harmless for the bound; see REVIEW.md)
+      no added polynomials: the bound is a bound for the energy E | CERTIFIED LOWER BOUND  B >= 1.732050807568877
+raw-huge-integer: exit 1, CRASH (traceback); expected BOUND   <-- not as expected
+      no added polynomials: the bound is a bound for the energy E | OverflowError: integer division result too large for a float
+cfg-good: exit 0, BOUND; expected BOUND
+      no added polynomials: the bound is a bound for the energy E | CERTIFIED LOWER BOUND  B >= 1.732050807568877
+cfg-floats: exit 2, REJECT; expected REJECT
+      REJECTED: --cfg bound: not a rational number
+cfg-other-interval: exit 2, REJECT; expected REJECT
+      REJECTED: --cfg: the interval of the pair type (1, 1) differs
+cfg-with-extra-that-the-certificate-lacks: exit 0, BOUND; expected REJECT   <-- not as expected
+      no added polynomials: the bound is a bound for the energy E | CERTIFIED LOWER BOUND  B >= 1.732050807568877
+93 cases, 15 not as expected

@@ -1,0 +1,15 @@
+ext8-010.cert.json: 9 points (classes of size 1 only), 60 random starts: least maximal violation of an interval 9.121e-02 (sum of squares 3.941e-02); starts with violation below 1e-9: 0; smallest five: ['9.12e-02', '9.12e-02', '9.12e-02', '9.12e-02', '9.12e-02']
+   pairs of the best configuration that are outside or at an end of their interval (inner product, interval, violation):
+     points 0, 1: t = +0.32878, interval [+0.4000, +0.7600], violation +7.12e-02
+     points 0, 2: t = +0.76460, interval [+0.4000, +0.7600], violation +4.60e-03
+     points 0, 3: t = +0.39087, interval [+0.4000, +0.7600], violation +9.13e-03
+     points 0, 6: t = +0.85121, interval [+0.4000, +0.7600], violation +9.12e-02
+     points 0, 8: t = +0.47338, interval [-1.0000, +0.4000], violation +7.34e-02
+     points 1, 2: t = +0.39087, interval [+0.4000, +0.7600], violation +9.13e-03
+     points 1, 3: t = +0.76460, interval [+0.4000, +0.7600], violation +4.60e-03
+     points 1, 6: t = +0.47338, interval [-1.0000, +0.4000], violation +7.34e-02
+     points 1, 8: t = +0.85121, interval [+0.4000, +0.7600], violation +9.12e-02
+     points 2, 8: t = +0.77385, interval [+0.4000, +0.7600], violation +1.38e-02
+     points 3, 6: t = +0.77385, interval [+0.4000, +0.7600], violation +1.38e-02
+     points 6, 8: t = +0.32040, interval [+0.4000, +0.7600], violation +7.96e-02
+   (for comparison: no configuration of the cell has an energy above sum_pairs f(hi) = 163.1255)

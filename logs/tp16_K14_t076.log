@@ -1,0 +1,11 @@
+   {"round": 0, "rows": 5784, "e": 92.89564234782686, "status": "AlmostSolved", "iters": 36, "minslack": -1.3867782071602663e-05, "nadd": 3000, "secs": 92.27850031852722}
+   {"round": 1, "rows": 8784, "e": 92.89543528252652, "status": "AlmostSolved", "iters": 35, "minslack": -3.922675204715009e-06, "nadd": 2747, "secs": 119.0093982219696}
+   {"round": 2, "rows": 11531, "e": 92.8953495536795, "status": "AlmostSolved", "iters": 39, "minslack": -4.699230095328577e-07, "nadd": 174, "secs": 145.26970744132996}
+   {"round": 3, "rows": 11705, "e": 92.8953658020782, "status": "AlmostSolved", "iters": 43, "minslack": -3.166452521741192e-06, "nadd": 175, "secs": 179.6156506538391}
+   {"round": 4, "rows": 11880, "e": 92.89533793444176, "status": "AlmostSolved", "iters": 37, "minslack": -3.7300047389665636e-07, "nadd": 57, "secs": 155.40434074401855}
+   {"round": 5, "rows": 11937, "e": 92.89534497240169, "status": "AlmostSolved", "iters": 41, "minslack": -9.41764238260312e-08, "nadd": 29, "secs": 139.20035004615784}
+   {"round": 6, "rows": 11966, "e": 92.89533888746003, "status": "AlmostSolved", "iters": 38, "minslack": -1.91828476464595e-07, "nadd": 47, "secs": 161.7986011505127}
+   {"round": 7, "rows": 12013, "e": 92.89534101525011, "status": "AlmostSolved", "iters": 38, "minslack": -8.307393720152767e-08, "nadd": 39, "secs": 162.90335059165955}
+   {"round": 8, "rows": 12052, "e": 92.89534023659903, "status": "AlmostSolved", "iters": 44, "minslack": -5.442789510756718e-08, "nadd": 27, "secs": 203.5159788131714}
+   {"round": 9, "rows": 12079, "e": 92.89534476050241, "status": "AlmostSolved", "iters": 40, "minslack": -5.190537494259573e-08, "nadd": 29, "secs": 190.86474108695984}
+RESULT N=16 K=14 tmax=0.76 lpdeg=40 E*=92.911655302545 TP=92.8953447605 gap=1.631054e-02 gap_corr=1.633961e-02 secs=1550

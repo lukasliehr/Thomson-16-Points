@@ -1,0 +1,75 @@
+{
+ "level": 10,
+ "parents": 107,
+ "table": 6688,
+ "table_cover": 5503,
+ "cand_states": 914,
+ "thin_q": 1.0,
+ "thin_prob": 0.0425,
+ "cand_live": 622,
+ "cand_patterns": 620,
+ "sample_fraction": 1.0,
+ "late_cover": 0,
+ "kept_states": 105,
+ "kept_gcv": 105,
+ "kept_patterns": 105,
+ "kept_graphs": 80,
+ "kept_all_closed": 0,
+ "close_states": 61,
+ "patterns": 681,
+ "decisions": {
+  "close|A|solve": 25,
+  "close|X|solve": 36,
+  "close|X|wlog": 30,
+  "ext|A|solve": 80,
+  "ext|X|solve": 540,
+  "thin|close-not-canonical|": 14
+ },
+ "solves": {
+  "chain|7|A": 8,
+  "full|10|A": 85,
+  "full|10|X": 570
+ },
+ "skipped": {},
+ "solve_cpu_s": {
+  "7": 56.1,
+  "10": 28396.0
+ },
+ "rss_mb": {
+  "7": 401.3,
+  "10": 560.2
+ },
+ "stored_new": 570,
+ "stored": 3360,
+ "stored_live": 3360,
+ "wall_s": 5724.2,
+ "open_hist": {
+  "9": 9,
+  "8": 21,
+  "7": 56,
+  "6": 19
+ },
+ "n_solves": 663,
+ "live_by_group": {
+  "1": 9,
+  "2": 53,
+  "3": 30,
+  "4": 13
+ },
+ "estimate_states": 2470.6,
+ "cpu_h": 7.903,
+ "margins": [
+  [
+   5,
+   -0.015
+  ],
+  [
+   8,
+   -0.025
+  ],
+  [
+   9,
+   -0.03
+  ]
+ ]
+}

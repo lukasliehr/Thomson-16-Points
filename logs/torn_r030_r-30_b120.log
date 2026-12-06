@@ -1,0 +1,24 @@
+torn cell: pair (0, 1) of P+ at least 0.03 on the near side, pair (0, 6) of P+ not -0.03 on the near side: least energy - E* = 0.00347
+torn cell: pair (0, 1) of P+ at least 0.03 on the near side, pair (1, 6) of P+ not -0.03 on the near side: least energy - E* = 0.00346
+torn cell: pair (0, 1) of P+ at least 0.03 on the near side, pair (5, 10) of P+ not -0.03 on the near side: least energy - E* = 0.00339
+torn cell: pair (0, 1) of P+ at least 0.03 on the near side, pair (5, 15) of P+ not -0.03 on the near side: least energy - E* = 0.00335
+torn cell: pair (0, 1) of P+ at least 0.03 on the near side, pair (7, 8) of P+ not -0.03 on the near side: least energy - E* = 0.00390
+torn cell: pair (0, 1) of P+ at least 0.03 on the near side, pair (7, 9) of P+ not -0.03 on the near side: least energy - E* = 0.00367
+torn cell: pair (0, 1) of P+ at least 0.03 on the near side, pair (8, 9) of P+ not -0.03 on the near side: least energy - E* = 0.00336
+torn cell: pair (0, 1) of P+ at least 0.03 on the near side, pair (10, 15) of P+ not -0.03 on the near side: least energy - E* = 0.00372
+torn cell: pair (0, 1) of P+ at least 0.03 on the near side, pair (11, 12) of P+ not -0.03 on the near side: least energy - E* = 0.00338
+torn cell: pair (0, 1) of P+ at least 0.03 on the near side, pair (11, 13) of P+ not -0.03 on the near side: least energy - E* = 0.00391
+torn cell: pair (0, 1) of P+ at least 0.03 on the near side, pair (12, 13) of P+ not -0.03 on the near side: least energy - E* = 0.00430
+torn cell: pair (0, 1) of P+ at least 0.03 on the near side, pair (0, 7) of P- not -0.03 on the near side: least energy - E* = 0.00401
+torn cell: pair (0, 1) of P+ at least 0.03 on the near side, pair (0, 15) of P- not -0.03 on the near side: least energy - E* = 0.00383
+torn cell: pair (0, 1) of P+ at least 0.03 on the near side, pair (1, 5) of P- not -0.03 on the near side: least energy - E* = 0.00383
+torn cell: pair (0, 1) of P+ at least 0.03 on the near side, pair (1, 11) of P- not -0.03 on the near side: least energy - E* = 0.00455
+torn cell: pair (0, 1) of P+ at least 0.03 on the near side, pair (5, 11) of P- not -0.03 on the near side: least energy - E* = 0.00321
+torn cell: pair (0, 1) of P+ at least 0.03 on the near side, pair (6, 9) of P- not -0.03 on the near side: least energy - E* = 0.00321
+torn cell: pair (0, 1) of P+ at least 0.03 on the near side, pair (6, 12) of P- not -0.03 on the near side: least energy - E* = 0.00354
+torn cell: pair (0, 1) of P+ at least 0.03 on the near side, pair (7, 15) of P- not -0.03 on the near side: least energy - E* = 0.00354
+torn cell: pair (0, 1) of P+ at least 0.03 on the near side, pair (8, 10) of P- not -0.03 on the near side: least energy - E* = 0.00346
+torn cell: pair (0, 1) of P+ at least 0.03 on the near side, pair (8, 13) of P- not -0.03 on the near side: least energy - E* = 0.00398
+torn cell: pair (0, 1) of P+ at least 0.03 on the near side, pair (9, 12) of P- not -0.03 on the near side: least energy - E* = 0.00360
+torn cell: pair (0, 1) of P+ at least 0.03 on the near side, pair (10, 13) of P- not -0.03 on the near side: least energy - E* = 0.00425
+23 cells with a configuration; smallest 0.00321, median 0.00360, largest 0.00455

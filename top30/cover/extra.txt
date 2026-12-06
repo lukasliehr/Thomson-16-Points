@@ -1,0 +1,28 @@
+# further cells for the queue (mklist.py), listed before the cells of the covers of the other graphs: whole cells
+# g<rank>-whole, not cells of a cover.  A certified whole cell replaces its graph's lines in try/acells.txt (then
+# topstatus.py must show the cover VERIFIED, and requeue.sh).  Until 1 Dec 13:45: g016, g017, g020, g022, g025 (the
+# level-16 test).  Added then (PROOF-STATUS.md): every sampled graph whose whole cell is likely enough to close for the
+# expected saving to exceed its cost (eps against the gaps of ten earlier whole cells, 0.0002 to 0.016, median 0.011),
+# in the order of the expected saving within each kind.  Not listed: g001 (lowest eps), g003, g004, g007, g012 (their
+# whole cells were solved before and fail), g019 (done).
+# with a symmetry (cheap):
+g011-whole
+g009-whole
+g016-whole
+g005-whole
+g006-whole
+g020-whole
+g017-whole
+g022-whole
+g025-whole
+# without symmetry (14 GB, about 1.5 hours each):
+g013-whole
+g021-whole
+g010-whole
+g023-whole
+g015-whole
+g008-whole
+g014-whole
+g024-whole
+g018-whole
+g002-whole

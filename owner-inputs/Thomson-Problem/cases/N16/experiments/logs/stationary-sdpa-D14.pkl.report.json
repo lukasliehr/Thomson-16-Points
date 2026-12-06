@@ -1,0 +1,107 @@
+{
+  "N": 16,
+  "D": 14,
+  "lambda": -4.577054552467348e-06,
+  "original_residual": 7.755706086932582e-11,
+  "full_float_coefficient_max_residual": 113.8478179553058,
+  "full_float_row_scaled_max_residual": 9.722036502834122e-12,
+  "min_eigenvalues": [
+    -4.5770545524420395e-06,
+    -4.5770545524182785e-06,
+    -4.5770545524278525e-06,
+    -4.577054552405525e-06,
+    -4.577054552448805e-06,
+    -4.5770545524013285e-06,
+    -4.577054552263611e-06,
+    -4.5770545524369225e-06,
+    -4.577054552394084e-06,
+    -1.0206803625993846e-06,
+    -4.5770545523650865e-06,
+    -4.577054552348628e-06,
+    -4.57705455222706e-06,
+    -4.577054551823679e-06,
+    -4.577054552278357e-06,
+    -4.577054552174872e-06,
+    -4.577054552150513e-06,
+    -4.577054551749785e-06,
+    -4.5770545491668815e-06,
+    -4.577054551942297e-06,
+    1.0554892450018665e-10,
+    1.7041584809973642e-10,
+    5.56940112084181e-10
+  ],
+  "retained_equation_rank": 862,
+  "projected_residual": 7.755706086932582e-11,
+  "original_unscaled_residual": 113.8478179553058,
+  "auxiliary_coefficients": [
+    {
+      "name": "stationary-constant--1",
+      "matrix": [
+        [
+          1.0554892450018665e-10
+        ]
+      ]
+    },
+    {
+      "name": "stationary-joint-domain-1",
+      "matrix": [
+        [
+          0.15828808713068218,
+          -2.084279727915026
+        ],
+        [
+          -2.084279727915026,
+          27.44503435255366
+        ]
+      ]
+    },
+    {
+      "name": "stationary-joint-domain--1",
+      "matrix": [
+        [
+          0.49382281263725963,
+          0.10333941338328573
+        ],
+        [
+          0.10333941338328573,
+          0.02162523555451792
+        ]
+      ]
+    }
+  ],
+  "rhs_scale": 10000.0,
+  "scalar_conditioning": [
+    {
+      "name": "stationary-constant--1",
+      "before": 0.006622574683973603,
+      "factor": 1.0
+    }
+  ],
+  "typical_diagonal_norm": 0.09402021051393292,
+  "result_coordinates": "unchanged input blocks; scalar normalization undone in sdpa_x and sdpa_w",
+  "elapsed_seconds": 1156.2428538799286,
+  "solver_elapsed_seconds": 1137.1088571548462,
+  "backend": {
+    "gmp": 0
+  },
+  "solver_info": {
+    "phasevalue": "pFEAS",
+    "iteration": 46.0,
+    "primalObj": 0.40467847095513443,
+    "dualObj": 0.4047011954976607,
+    "primalError": 6.917870720712926e-10,
+    "dualError": 8.053195860215035e-11,
+    "digits": 4.250627144929731,
+    "dualityGap": 2.272454252627565e-05,
+    "mu": 2.040799754834401e-14,
+    "solveTime": 1124.249632,
+    "convertingTime": 11.8047,
+    "retrievingTime": 0.0028049999999999998,
+    "sdpaTime": 1136.057168
+  },
+  "transport": "native upper-triangle lists with shared integer indices",
+  "input_released_during_native_solve": true,
+  "input_sha256": "d8e29d09a430c889be193705143fa7c5e0c518ce9c58cf2b03eb7653eff8a5d8",
+  "adapter_sha256": "b67d4f79a9e1326dffd9c315e1244f79b1edebd8fad7e2ecae3bea125ee1b594",
+  "global_optimality_proved": false
+}

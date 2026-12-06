@@ -1,0 +1,28 @@
+ext8:
+  ext8-000: 9 labelled, least energy found +0.0055, bound -0.0682; met by the sampler at the levels: 0.080, 0.120, 0.170
+  ext8-001: 9 labelled, least energy found +0.0019, bound -0.0757; met by the sampler at the levels: 0.080, 0.120, 0.170
+  ext8-003: 9 labelled, least energy found +0.1719, bound -0.0081; met by the sampler at the levels: never
+  ext8-006: 9 labelled, least energy found +0.0190, bound -0.0755; met by the sampler at the levels: 0.080, 0.120, 0.170
+  ext8-008: 9 labelled, least energy found +0.0381, bound -0.0554; met by the sampler at the levels: 0.170
+  ext8-011: 9 labelled, least energy found +0.0000, bound -0.0781; met by the sampler at the levels: 0.080, 0.120, 0.170
+  ext8-015: 9 labelled, least energy found +0.1493, bound -0.0188; met by the sampler at the levels: never
+  ext8-028: 9 labelled, least energy found +0.0550, bound -0.0330; met by the sampler at the levels: never
+  ext8-063: 9 labelled, least energy found none   , bound -91.9117; met by the sampler at the levels: never
+ext10:
+  ext10-000: 11 labelled, least energy found +0.0055, bound -0.0651; met by the sampler at the levels: 0.080, 0.120, 0.170
+  ext10-002: 11 labelled, least energy found +0.1719, bound -0.0031; met by the sampler at the levels: never
+  ext10-003: 11 labelled, least energy found +0.0019, bound -0.0731; met by the sampler at the levels: 0.080, 0.120, 0.170
+  ext10-004: 11 labelled, least energy found +0.0019, bound -0.0729; met by the sampler at the levels: 0.080, 0.120, 0.170
+  ext10-012: 11 labelled, least energy found +0.0382, bound -0.0520; met by the sampler at the levels: never
+  ext10-016: 11 labelled, least energy found +0.0000, bound -0.0750; met by the sampler at the levels: 0.080, 0.120, 0.170
+  ext10-019: 11 labelled, least energy found +0.0550, bound -0.0135; met by the sampler at the levels: never
+  ext10-032: 11 labelled, least energy found +0.0551, bound -0.0150; met by the sampler at the levels: never
+ext12:
+  ext12-000: 13 labelled, least energy found +0.0505, bound -0.0435; met by the sampler at the levels: never
+  ext12-001: 13 labelled, least energy found +0.0190, bound -0.0617; met by the sampler at the levels: 0.120, 0.170
+  ext12-005: 13 labelled, least energy found +0.0227, bound -0.0559; met by the sampler at the levels: 0.120, 0.170
+  ext12-008: 13 labelled, least energy found +0.0550, bound -0.0044; met by the sampler at the levels: never
+  ext12-019: 13 labelled, least energy found +0.0000, bound -0.0662; met by the sampler at the levels: 0.080, 0.120, 0.170
+not excluded, least energy low: 18 patterns, 12 met by the sampler
+not excluded, least energy high: 3 patterns, 0 met by the sampler
+not excluded, least energy none: 1 patterns, 0 met by the sampler

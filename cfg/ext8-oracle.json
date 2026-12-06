@@ -1,0 +1,706 @@
+{
+ "ext8-000": {
+  "S": [
+   5
+  ],
+  "size": 1,
+  "true": false,
+  "oracle": 0.005512417699904404
+ },
+ "ext8-001": {
+  "S": [
+   5,
+   6
+  ],
+  "size": 2,
+  "true": false,
+  "oracle": 0.00185380064536389
+ },
+ "ext8-002": {
+  "S": [
+   5,
+   9
+  ],
+  "size": 2,
+  "true": false,
+  "oracle": null
+ },
+ "ext8-003": {
+  "S": [
+   5,
+   10
+  ],
+  "size": 2,
+  "true": false,
+  "oracle": 0.1719189913026753
+ },
+ "ext8-004": {
+  "S": [
+   5,
+   12
+  ],
+  "size": 2,
+  "true": false,
+  "oracle": null
+ },
+ "ext8-005": {
+  "S": [
+   5,
+   15
+  ],
+  "size": 2,
+  "true": false,
+  "oracle": null
+ },
+ "ext8-006": {
+  "S": [
+   3,
+   5
+  ],
+  "size": 2,
+  "true": false,
+  "oracle": 0.01895028017621314
+ },
+ "ext8-007": {
+  "S": [
+   5,
+   6,
+   9
+  ],
+  "size": 3,
+  "true": false,
+  "oracle": null
+ },
+ "ext8-008": {
+  "S": [
+   5,
+   6,
+   10
+  ],
+  "size": 3,
+  "true": false,
+  "oracle": 0.03811220378538849
+ },
+ "ext8-009": {
+  "S": [
+   5,
+   6,
+   12
+  ],
+  "size": 3,
+  "true": false,
+  "oracle": null
+ },
+ "ext8-010": {
+  "S": [
+   5,
+   6,
+   15
+  ],
+  "size": 3,
+  "true": false,
+  "oracle": null
+ },
+ "ext8-011": {
+  "S": [
+   3,
+   5,
+   6
+  ],
+  "size": 3,
+  "true": true,
+  "oracle": 0.0
+ },
+ "ext8-012": {
+  "S": [
+   5,
+   9,
+   10
+  ],
+  "size": 3,
+  "true": false,
+  "oracle": null
+ },
+ "ext8-013": {
+  "S": [
+   5,
+   9,
+   12
+  ],
+  "size": 3,
+  "true": false,
+  "oracle": null
+ },
+ "ext8-014": {
+  "S": [
+   5,
+   9,
+   15
+  ],
+  "size": 3,
+  "true": false,
+  "oracle": null
+ },
+ "ext8-015": {
+  "S": [
+   3,
+   5,
+   9
+  ],
+  "size": 3,
+  "true": false,
+  "oracle": 0.1492956847473863
+ },
+ "ext8-016": {
+  "S": [
+   5,
+   10,
+   12
+  ],
+  "size": 3,
+  "true": false,
+  "oracle": null
+ },
+ "ext8-017": {
+  "S": [
+   5,
+   10,
+   15
+  ],
+  "size": 3,
+  "true": false,
+  "oracle": null
+ },
+ "ext8-018": {
+  "S": [
+   3,
+   5,
+   10
+  ],
+  "size": 3,
+  "true": false,
+  "oracle": 0.17512364186978857
+ },
+ "ext8-019": {
+  "S": [
+   5,
+   12,
+   15
+  ],
+  "size": 3,
+  "true": false,
+  "oracle": null
+ },
+ "ext8-020": {
+  "S": [
+   3,
+   5,
+   12
+  ],
+  "size": 3,
+  "true": false,
+  "oracle": null
+ },
+ "ext8-021": {
+  "S": [
+   3,
+   5,
+   15
+  ],
+  "size": 3,
+  "true": false,
+  "oracle": null
+ },
+ "ext8-022": {
+  "S": [
+   5,
+   6,
+   9,
+   10
+  ],
+  "size": 4,
+  "true": false,
+  "oracle": null
+ },
+ "ext8-023": {
+  "S": [
+   5,
+   6,
+   9,
+   12
+  ],
+  "size": 4,
+  "true": false,
+  "oracle": null
+ },
+ "ext8-024": {
+  "S": [
+   5,
+   6,
+   9,
+   15
+  ],
+  "size": 4,
+  "true": false,
+  "oracle": null
+ },
+ "ext8-025": {
+  "S": [
+   3,
+   5,
+   6,
+   9
+  ],
+  "size": 4,
+  "true": false,
+  "oracle": 0.1436501190554509
+ },
+ "ext8-026": {
+  "S": [
+   5,
+   6,
+   10,
+   12
+  ],
+  "size": 4,
+  "true": false,
+  "oracle": null
+ },
+ "ext8-027": {
+  "S": [
+   5,
+   6,
+   10,
+   15
+  ],
+  "size": 4,
+  "true": false,
+  "oracle": null
+ },
+ "ext8-028": {
+  "S": [
+   3,
+   5,
+   6,
+   10
+  ],
+  "size": 4,
+  "true": false,
+  "oracle": 0.054989805634619415
+ },
+ "ext8-029": {
+  "S": [
+   5,
+   6,
+   12,
+   15
+  ],
+  "size": 4,
+  "true": false,
+  "oracle": null
+ },
+ "ext8-030": {
+  "S": [
+   3,
+   5,
+   6,
+   12
+  ],
+  "size": 4,
+  "true": false,
+  "oracle": null
+ },
+ "ext8-031": {
+  "S": [
+   3,
+   5,
+   6,
+   15
+  ],
+  "size": 4,
+  "true": false,
+  "oracle": null
+ },
+ "ext8-032": {
+  "S": [
+   5,
+   9,
+   10,
+   12
+  ],
+  "size": 4,
+  "true": false,
+  "oracle": null
+ },
+ "ext8-033": {
+  "S": [
+   5,
+   9,
+   10,
+   15
+  ],
+  "size": 4,
+  "true": false,
+  "oracle": null
+ },
+ "ext8-034": {
+  "S": [
+   3,
+   5,
+   9,
+   10
+  ],
+  "size": 4,
+  "true": false,
+  "oracle": null
+ },
+ "ext8-035": {
+  "S": [
+   5,
+   9,
+   12,
+   15
+  ],
+  "size": 4,
+  "true": false,
+  "oracle": null
+ },
+ "ext8-036": {
+  "S": [
+   3,
+   5,
+   9,
+   12
+  ],
+  "size": 4,
+  "true": false,
+  "oracle": null
+ },
+ "ext8-037": {
+  "S": [
+   3,
+   5,
+   9,
+   15
+  ],
+  "size": 4,
+  "true": false,
+  "oracle": 0.1436501190558488
+ },
+ "ext8-038": {
+  "S": [
+   5,
+   10,
+   12,
+   15
+  ],
+  "size": 4,
+  "true": false,
+  "oracle": null
+ },
+ "ext8-039": {
+  "S": [
+   3,
+   5,
+   10,
+   12
+  ],
+  "size": 4,
+  "true": false,
+  "oracle": null
+ },
+ "ext8-040": {
+  "S": [
+   3,
+   5,
+   10,
+   15
+  ],
+  "size": 4,
+  "true": false,
+  "oracle": null
+ },
+ "ext8-041": {
+  "S": [
+   3,
+   5,
+   12,
+   15
+  ],
+  "size": 4,
+  "true": false,
+  "oracle": null
+ },
+ "ext8-042": {
+  "S": [
+   5,
+   6,
+   9,
+   10,
+   12
+  ],
+  "size": 5,
+  "true": false,
+  "oracle": null
+ },
+ "ext8-043": {
+  "S": [
+   5,
+   6,
+   9,
+   10,
+   15
+  ],
+  "size": 5,
+  "true": false,
+  "oracle": null
+ },
+ "ext8-044": {
+  "S": [
+   3,
+   5,
+   6,
+   9,
+   10
+  ],
+  "size": 5,
+  "true": false,
+  "oracle": null
+ },
+ "ext8-045": {
+  "S": [
+   5,
+   6,
+   9,
+   12,
+   15
+  ],
+  "size": 5,
+  "true": false,
+  "oracle": null
+ },
+ "ext8-046": {
+  "S": [
+   3,
+   5,
+   6,
+   9,
+   12
+  ],
+  "size": 5,
+  "true": false,
+  "oracle": null
+ },
+ "ext8-047": {
+  "S": [
+   3,
+   5,
+   6,
+   9,
+   15
+  ],
+  "size": 5,
+  "true": false,
+  "oracle": null
+ },
+ "ext8-048": {
+  "S": [
+   5,
+   6,
+   10,
+   12,
+   15
+  ],
+  "size": 5,
+  "true": false,
+  "oracle": null
+ },
+ "ext8-049": {
+  "S": [
+   3,
+   5,
+   6,
+   10,
+   12
+  ],
+  "size": 5,
+  "true": false,
+  "oracle": null
+ },
+ "ext8-050": {
+  "S": [
+   3,
+   5,
+   6,
+   10,
+   15
+  ],
+  "size": 5,
+  "true": false,
+  "oracle": null
+ },
+ "ext8-051": {
+  "S": [
+   3,
+   5,
+   6,
+   12,
+   15
+  ],
+  "size": 5,
+  "true": false,
+  "oracle": null
+ },
+ "ext8-052": {
+  "S": [
+   5,
+   9,
+   10,
+   12,
+   15
+  ],
+  "size": 5,
+  "true": false,
+  "oracle": null
+ },
+ "ext8-053": {
+  "S": [
+   3,
+   5,
+   9,
+   10,
+   12
+  ],
+  "size": 5,
+  "true": false,
+  "oracle": null
+ },
+ "ext8-054": {
+  "S": [
+   3,
+   5,
+   9,
+   10,
+   15
+  ],
+  "size": 5,
+  "true": false,
+  "oracle": null
+ },
+ "ext8-055": {
+  "S": [
+   3,
+   5,
+   9,
+   12,
+   15
+  ],
+  "size": 5,
+  "true": false,
+  "oracle": null
+ },
+ "ext8-056": {
+  "S": [
+   3,
+   5,
+   10,
+   12,
+   15
+  ],
+  "size": 5,
+  "true": false,
+  "oracle": null
+ },
+ "ext8-057": {
+  "S": [
+   5,
+   6,
+   9,
+   10,
+   12,
+   15
+  ],
+  "size": 6,
+  "true": false,
+  "oracle": null
+ },
+ "ext8-058": {
+  "S": [
+   3,
+   5,
+   6,
+   9,
+   10,
+   12
+  ],
+  "size": 6,
+  "true": false,
+  "oracle": null
+ },
+ "ext8-059": {
+  "S": [
+   3,
+   5,
+   6,
+   9,
+   10,
+   15
+  ],
+  "size": 6,
+  "true": false,
+  "oracle": null
+ },
+ "ext8-060": {
+  "S": [
+   3,
+   5,
+   6,
+   9,
+   12,
+   15
+  ],
+  "size": 6,
+  "true": false,
+  "oracle": null
+ },
+ "ext8-061": {
+  "S": [
+   3,
+   5,
+   6,
+   10,
+   12,
+   15
+  ],
+  "size": 6,
+  "true": false,
+  "oracle": null
+ },
+ "ext8-062": {
+  "S": [
+   3,
+   5,
+   9,
+   10,
+   12,
+   15
+  ],
+  "size": 6,
+  "true": false,
+  "oracle": null
+ },
+ "ext8-063": {
+  "S": [
+   3,
+   5,
+   6,
+   9,
+   10,
+   12,
+   15
+  ],
+  "size": 7,
+  "true": false,
+  "oracle": null
+ }
+}

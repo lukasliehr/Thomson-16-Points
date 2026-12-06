@@ -1,0 +1,7 @@
+N=16 E*=92.911655303 theta=0.2372 (gap of X* 0.471) edges of X*: 42 of 120; tsep=0.7994
+g=0.010: 1 contact graphs on 16 vertices (0 seen once) in 96000 records; induced graphs on k points: k7:104 k8:206 k9:288 k10:277 k11:179 k12:91 k13:32 k14:9 k15:2; acceptance 0.30; 88s
+g=0.020: 8 contact graphs on 16 vertices (3 seen once) in 96000 records; induced graphs on k points: k7:121 k8:261 k9:411 k10:492 k11:469 k12:445 k13:371 k14:206 k15:45; acceptance 0.29; 84s
+g=0.050: 43 contact graphs on 16 vertices (5 seen once) in 96000 records; induced graphs on k points: k7:241 k8:704 k9:1705 k10:3108 k11:3884 k12:3428 k13:2107 k14:941 k15:272; acceptance 0.30; 86s
+g=0.100: 111 contact graphs on 16 vertices (19 seen once) in 96000 records; induced graphs on k points: k7:249 k8:777 k9:1988 k10:3892 k11:5234 k12:5126 k13:3655 k14:1898 k15:654; acceptance 0.31; 82s
+g=0.200: 464 contact graphs on 16 vertices (151 seen once) in 96000 records; induced graphs on k points: k7:267 k8:886 k9:2453 k10:5275 k11:8240 k12:9295 k13:7974 k14:5146 k15:2408; acceptance 0.30; 83s
+g=0.300: 1570 contact graphs on 16 vertices (723 seen once) in 96000 records; induced graphs on k points: k7:306 k8:1035 k9:3117 k10:7312 k11:12611 k12:16144 k13:15725 k14:12298 k15:7140; acceptance 0.29; 86s

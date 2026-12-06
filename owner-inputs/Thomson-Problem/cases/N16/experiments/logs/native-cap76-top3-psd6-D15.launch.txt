@@ -1,0 +1,9 @@
+2b04e8c1bacd131f8d2cb31dbec2a371d6af69394c945b934a0cf404cd16d34d cases/N16/work/research-20260920/cap76-top3-psd6-20260923/combined-cut80-cross-D15-cap76-top3-psd6.pkl
+10e4f227552fd442fe6693041c43e4036ae29eee6d0ab78087b2c85f0c5fa782 cases/N16/work/research-20260920/cap76-top3-psd6-20260923/combined-cut80-cross-D15-cap76-top3-psd6.pkl.report.json
+a29fdaab3025798d45424a400ddcfa460e30fa479de4ce98bfd6ee1c883e7132 cases/N16/work/research-20260920/cap76-top3-psd6-20260923/native-readiness-20260923.json
+f6c0f54189b899916c5717d1842b7c934de7bfd061fde3f71d0edcea826cf2e8 numerics/resolve_stationary_frozen_20260923.py
+ddcebccd718db72a885822ca50122f0dc7a48cf8f7880d5ba859b574cb291559 numerics/native_result_io.py
+launch_utc 2026-09-23T01:53:11.675989+00:00
+6 native threads; 1 BLAS/MKL/OMP/NUMEXPR preparation thread; 14 GiB address space; 1500-second bound
+raw rows; RHS scale 1; scalar normalization; 65 iterations; tolerance 1e-11
+launcher_pid 3329573

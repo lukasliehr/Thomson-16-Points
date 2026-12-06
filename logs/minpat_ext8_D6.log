@@ -1,0 +1,20 @@
+ext8-002-D6: 9 labelled points, new point in contact with [1, 3]; corrected bound - E* = +0.1484 (Solved)
+   without point 7: 8 labelled, corrected bound - E* = -0.0761 (Solved, 102s)  kept
+   without point 6: 8 labelled, corrected bound - E* = +0.0736 (Solved, 113s)  removed
+   without point 5: 7 labelled, corrected bound - E* = +0.0600 (Solved, 41s)  removed
+   without point 4: 6 labelled, corrected bound - E* = +0.0567 (Solved, 20s)  removed
+   without point 2: 5 labelled, corrected bound - E* = +0.0504 (Solved, 8s)  removed
+   without point 0: 4 labelled, corrected bound - E* = -0.0911 (Solved, 3s)  kept
+   without point 3 (in S): 4 labelled, corrected bound - E* = -0.0911 (Solved, 4s)  kept
+   without point 1 (in S): 4 labelled, corrected bound - E* = -0.0911 (Solved, 5s)  kept
+RESULT ext8-002-D6: excluded pattern on 5 of 9 labelled points: [0, 1, 3, 7, 8] (new point 8, S [1, 3])
+ext8-004-D6: 9 labelled points, new point in contact with [1, 5]; corrected bound - E* = +6037.0051 (NumericalError)
+   without point 7: 8 labelled, corrected bound - E* = +7816.8690 (NumericalError, 79s)  removed
+   without point 6: 7 labelled, corrected bound - E* = +0.0592 (Solved, 45s)  removed
+   without point 4: 6 labelled, corrected bound - E* = +0.0170 (Solved, 20s)  removed
+   without point 3: 5 labelled, corrected bound - E* = -0.0901 (Solved, 10s)  kept
+   without point 2: 5 labelled, corrected bound - E* = -0.0901 (Solved, 10s)  kept
+   without point 0: 5 labelled, corrected bound - E* = -0.0909 (Solved, 10s)  kept
+   without point 5 (in S): 5 labelled, corrected bound - E* = -0.0900 (Solved, 11s)  kept
+   without point 1 (in S): 5 labelled, corrected bound - E* = -0.0909 (Solved, 10s)  kept
+RESULT ext8-004-D6: excluded pattern on 6 of 9 labelled points: [0, 1, 2, 3, 5, 8] (new point 8, S [1, 5])

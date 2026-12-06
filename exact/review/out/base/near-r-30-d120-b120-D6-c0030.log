@@ -1,0 +1,14 @@
+certificate certs/near-r-30-d120-b120-D6-c0030.cert.json.gz
+  sha256 bdc45ea00907bb27c61966f4cfb047dd4175287bbfb6cafa21d7e48b92e85504
+  name near-r-30-d120-b120-D6-c0030; 16 points in 16 classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]; 120 pair types, 560 triple types
+  arithmetic: fractions.Fraction; checker sha256 615fdc6ab1bd60d1f5289d02f2e58995b84f89b95159ab2b534cc028ed37f3e2
+  the added polynomials are -c (t - tau_ab)^2 with c = 3/1000: the bound is a bound for E - c sum (t - tau)^2
+  cell compared with ../cfg/near-r-30-d120-b120-D6-c0030.json (near-r-30-d120-b120-D6-c0030): class sizes and intervals equal; added polynomials differ by at most 2.567e-15 in a coefficient
+  sum of the constants of the triple types      92.911725762490198   (non-constant parts absorbed: 1.101604e-13, largest 9.961643e-16)
+  minus rooted diagonal terms                   0.000070459945374
+  minus two-point terms (trace)                 0.000000000000000
+  minus minorant corrections                    0.000000000000045   (largest eps 9.948688e-16)
+CERTIFIED LOWER BOUND  B >= 92.911655302544781
+  upper 92911655303/1000000000:  upper - B <= 0.000000000455218945  (4.552189e-10)
+  target 92911612303/1000000000:  B - target >= 0.000042999544781055  (4.299954e-05)   B > target: PROVED
+  time: read 0.3 s, check 3.7 s; peak memory 80 MB

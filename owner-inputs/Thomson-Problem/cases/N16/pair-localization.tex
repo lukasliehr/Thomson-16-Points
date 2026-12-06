@@ -1,0 +1,28 @@
+\subsection{A certified separation bound}\label{sec:separation16}
+\begin{lemma}\label{lem:separation16}
+Every sixteen-point configuration $X\subset\Sph$ with
+$E(X)\le92.911655303$ satisfies
+\[
+ x_i\cdot x_j<\frac{89}{100},\qquad
+ \norm{x_i-x_j}^2>\frac{11}{50}\qquad(i\ne j).
+\]
+In particular, these inequalities hold at every global minimiser.
+\end{lemma}
+\begin{proof}
+The exact dyadic centre of the parameter box in
+Section~\ref{sec:local16} gives a configuration with energy strictly below
+$U=92.911655303$. Let $H,c$ be the polynomial and constant in
+\path{cases/N16/certificates/lb_N16_D8.json}. Its verified identity gives
+$E_H\ge L$, where
+\[
+ L=120c=\frac{816911099627355}{8796093022208}.
+\]
+With $\Delta=U-L$, all Bernstein coefficients of the rational degree-$33$
+polynomial $1-(2-2t)(H(t)+\Delta)^2$ are strictly positive on
+$[89/100,1]$. Lemma~\ref{lem:scalar-localization} applies.
+
+The verifier \path{cases/N16/experiments/pair_localization.py} checks the
+dyadic witness, reruns the lower-certificate verification, and checks the
+Bernstein coefficients without subdivision. Its registered report is
+\path{cases/N16/proofs/pair_localization.report.json}.
+\end{proof}

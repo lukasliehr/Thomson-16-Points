@@ -1,0 +1,8 @@
+dec_floor / dec_ceil on 20000 random rationals (floor <= x < floor + ulp, ceil - ulp < x <= ceil): ok 
+rat: values and refusals: ok 
+   (strings that rat accepts although they are not plain p/q: [(' 3/4 ', '3/4'), ('3 / 4', '3/4'), ('1_0/2_0', '1/2'), ('３/４', '3/4'), ('+3/+4', '3/4'), ('٣/٤', '3/4')])
+Chebyshev tables up to degree 69: exact against the three-term recurrence, and against cos(j arccos x): ok 
+lower_bound_box: 300 random polynomials, bound <= exact values at 27 lattice points and <= 400 sampled values each: ok 
+circle_kernels Q_0..Q_8 against Re((zeta_y conj(zeta_z))^k) at 200 random triples of points: ok (largest difference 3.1e-13)
+minorant_loss: 400 random K, minors and intervals; K - eps <= f tested exactly at 401 points of every interval: ok (least f - K + eps = 3.061e-03)
+ALL UNIT TESTS PASSED

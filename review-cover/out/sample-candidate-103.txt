@@ -1,0 +1,9 @@
+candidate seed 103: 1600000 points in 352 s; automorphisms 24; cells 96 (cells hit first by some point: 96); pieces per pair: 9 to 23
+   regime U: 200000 points, uncovered 0
+   regime P: 200000 points, uncovered 0
+   regime E: 200000 points, uncovered 0
+   regime S: 200000 points, uncovered 0
+   regime H: 200000 points, uncovered 0
+   regime C: 200000 points, uncovered 0
+   regime T: 200000 points, uncovered 0
+   regime O: 200000 points, uncovered 0

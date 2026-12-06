@@ -1,0 +1,5 @@
+cell: sizes [1, 1, 1, 1, 1, 11], 26 triple types, 1196 unknowns
+   {"round": 0, "rows": 17033, "why": "above", "val": 0.0207673, "val_after": -0.3192444, "worst": -0.00271, "nadd": 704, "steps": 53, "solve_s": 4.2, "check_s": 0.1}
+   {"round": 1, "rows": 18811, "why": "gap", "val": 0.130359, "val_after": -0.0405068, "worst": -0.0046093, "nadd": 1778, "steps": 49, "solve_s": 3.9, "check_s": 0.1}
+   {"round": 2, "rows": 19452, "why": "gap", "val": 0.1218206, "val_after": 0.0543756, "worst": -0.0012557, "nadd": 641, "steps": 87, "solve_s": 7.4, "check_s": 0.1}
+RESULT 5.00011.2ce2ce K=6: Barrier:above, value - E* = +0.054376, safe +0.051119, 3 rounds, 189 Newton steps, 19452 rows, 16 s

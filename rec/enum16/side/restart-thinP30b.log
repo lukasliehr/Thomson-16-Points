@@ -1,0 +1,4 @@
+Mon Nov 30 01:48:33 AM CET 2026 asked thinP30b (pid 2439904) to stop
+Mon Nov 30 01:48:48 AM CET 2026 pid 2439904 is gone
+Mon Nov 30 01:48:48 AM CET 2026 running: run/enum16x.sh thinP30b 8 12 --theta 3/10 --root-mindeg --margins 5:-0.015,8:-0.025,9:-0.03 --base 7 --base-rec ../rec/enum16/P30 --thin 7:1.0,8:0.2,9:0.5,10:0.6,11:0.6 --salt b --mincap 7 --postcap 8 --mem-gb 8
+started thinP30b pid 2454102

@@ -1,0 +1,1 @@
+ended by the reviewer before its summary line (time limit of the review); the per-trial lines are in the .log file next to this one

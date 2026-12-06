@@ -1,0 +1,5 @@
+Sun Nov 29 09:06:37 PM CET 2026 second instance: 17 keys, 4 at a time, 2 threads each
+Sun Nov 29 10:20:30 PM CET 2026 second instance done
+Sun Nov 29 10:20:35 PM CET 2026 second instance ended by hand after 4 results; its remaining keys with a bound of degree 4 at or below E* - 0.025 go to a third instance (enum/cal-P30-L13c.*), lowest bound first
+Sun Nov 29 10:40:27 PM CET 2026 first instance is gone with 12 results
+Sun Nov 29 10:40:30 PM CET 2026 first instance ended by hand after 12 results: my processes had reached 118.8 GB (limit 115); the forecast-kept patterns of its list go to a fourth instance (enum/cal-P30-L13d.*)

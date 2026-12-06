@@ -1,0 +1,4 @@
+Sun Sep 20 18:10:56 UTC 2026
+f916101b2e786c9454f4779e94b3db0baab8dddb2e26d6dc731f343e7f759dbf  numerics/resolve_stationary_compact.py
+ddcebccd718db72a885822ca50122f0dc7a48cf8f7880d5ba859b574cb291559  numerics/native_result_io.py
+ddd79df7f8b97e1788e9e4e577c369bd3965b7673b05fd11439a5150be4a5284  cases/N16/work/research-20260920/stationary-pair-domain-face-D14.pkl

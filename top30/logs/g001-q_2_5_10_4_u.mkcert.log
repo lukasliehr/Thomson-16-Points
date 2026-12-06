@@ -1,0 +1,2 @@
+g001-q_2_5_10_4_u: model 51000 equations, 4796 PSD blocks, 374688 PSD scalars; status loaded; float bound 92.917293121265; max |residual| 4.088e-08
+written ../top30/cert/g001-q_2_5_10_4_u.cert.json.gz: 708608 integers, 5493063 bytes; build+solve 30.8 s, refine 0.3 s, write 1.2 s, peak 687 MB

@@ -1,0 +1,8 @@
+../certs/ext8-002.cert.json: 16 points, classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 7]; certified B = 92.954906798733   [0.6 s]
+  start 0: value 93.944787778410, energy 93.944787778410, margin -6.90e-02, in the cell: False, value - B = +9.898810e-01   [6 s]
+  start 1: value 94.597251257654, energy 94.597251257654, margin -2.03e-02, in the cell: False, value - B = +1.642344e+00   [9 s]
+  start 2: value 93.840502859413, energy 93.840502859413, margin -6.89e-02, in the cell: False, value - B = +8.855961e-01   [14 s]
+  start 3: value 93.744904623563, energy 93.744904623563, margin -1.23e-02, in the cell: False, value - B = +7.899978e-01   [18 s]
+  start 4: value 95.109632991212, energy 95.109632991212, margin -6.90e-02, in the cell: False, value - B = +2.154726e+00   [22 s]
+  start 5: value 93.744904623407, energy 93.744904623407, margin -1.23e-02, in the cell: False, value - B = +7.899978e-01   [26 s]
+RESULT ext8-002.cert.json: no start ended inside the cell (6 starts)

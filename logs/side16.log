@@ -1,0 +1,12 @@
+configuration of the copy found: True
+pair at 0.0019 (0, 6) below: least energy - E* = 0.00426
+pair at 0.0019 (1, 6) below: least energy - E* = 0.00423
+pair at 0.0019 (5, 10) below: least energy - E* = 0.00412
+pair at 0.0019 (5, 15) below: least energy - E* = 0.00405
+pair at -0.1651 (0, 7) above: least energy - E* = 0.00576
+pair at -0.1651 (0, 15) above: least energy - E* = 0.00529
+pair at -0.1651 (1, 5) above: least energy - E* = 0.00537
+pair at -0.1651 (1, 11) above: least energy - E* = 0.00688
+edge at 0.4725 (0, 4) above: least energy - E* = 0.01129
+edge at 0.4725 (1, 3) above: least energy - E* = 0.01182
+smallest 0.00405, median 0.00533

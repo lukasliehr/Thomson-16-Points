@@ -1,0 +1,6 @@
+Sun Nov 29 07:53:14 PM CET 2026 asked U30 (pid 2398505) to stop
+Sun Nov 29 07:54:19 PM CET 2026 pid 2398505 is gone
+Sun Nov 29 07:54:19 PM CET 2026 running: run/enum16x.sh U30 16 7 --theta 3/10 --root-mindeg --D2 8 --mem-gb 30 --big-threads 2 --big-gb 3
+started U30 pid 2400413
+Sun Nov 29 08:22:03 PM CET 2026 asked U30 (pid 2400413) to stop
+Sun Nov 29 08:27:18 PM CET 2026 pid 2400413 is gone

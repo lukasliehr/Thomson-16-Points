@@ -1,0 +1,10 @@
+../../top30/cert/g001-q_2_5_10_8_u.cert.json.gz: 16 points, classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]; certified B = 92.915271065411   [4.5 s]
+  start 0: value 92.918305793102, energy 92.918305793102, margin +1.20e-09, in the cell: True, value - B = +3.034728e-03   [10 s]
+  start 1: value 92.918305793067, energy 92.918305793067, margin +3.44e-10, in the cell: True, value - B = +3.034728e-03   [17 s]
+  start 2: value 92.918305793066, energy 92.918305793066, margin +3.29e-10, in the cell: True, value - B = +3.034728e-03   [23 s]
+  start 3: value 138.880321796493, energy 138.880321796493, margin -5.64e-01, in the cell: False, value - B = +4.596505e+01   [27 s]
+  start 4: value 92.918305793118, energy 92.918305793118, margin +1.58e-09, in the cell: True, value - B = +3.034728e-03   [34 s]
+  start 5: value 92.918305793094, energy 92.918305793094, margin +9.97e-10, in the cell: True, value - B = +3.034728e-03   [39 s]
+  start 6: value 92.918305793115, energy 92.918305793115, margin +1.51e-09, in the cell: True, value - B = +3.034728e-03   [45 s]
+  start 7: value 92.918305793091, energy 92.918305793091, margin +9.29e-10, in the cell: True, value - B = +3.034728e-03   [50 s]
+RESULT g001-q_2_5_10_8_u.cert.json.gz: 7 of 8 starts ended inside the cell; least value 92.918305793066 (energy 92.918305793066, margin 3.29e-10); least value - B = +3.034728e-03  ok: no configuration below the bound found

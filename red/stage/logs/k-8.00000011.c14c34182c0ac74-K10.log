@@ -1,0 +1,5 @@
+cell: sizes [1, 1, 1, 1, 1, 1, 1, 1, 8], 93 triple types, 4779 unknowns
+   {"round": 0, "rows": 63506, "why": "gap", "val": 0.0516728, "val_after": -0.7066962, "worst": -0.001602, "nadd": 8685, "steps": 138, "solve_s": 377.0, "check_s": 1.1}
+   {"round": 1, "rows": 65610, "why": "maxit", "val": 0.0015034, "val_after": -0.2102747, "worst": -0.0016107, "nadd": 2104, "steps": 150, "solve_s": 379.1, "check_s": 0.9}
+   {"round": 2, "rows": 69109, "why": "gap", "val": 0.0115341, "val_after": -0.1254221, "worst": -0.0022016, "nadd": 3499, "steps": 91, "solve_s": 204.1, "check_s": 0.8}
+   {"round": 3, "rows": 70071, "why": "maxit", "val": 0.0059362, "val_after": -0.1167089, "worst": -0.0006588, "nadd": 962, "steps": 150, "solve_s": 341.0, "check_s": 0.9}

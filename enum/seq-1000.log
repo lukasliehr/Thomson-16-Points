@@ -1,0 +1,5 @@
+Mon Nov 30 09:47:27 AM CET 2026 waiting for level 12 of thinT30 (pid 2490144)
+Mon Nov 30 10:00:33 AM CET 2026 11-30 10:00:29 level 12 done: kept 20 states / 20 (graph, closed, current) / 20 patterns / 14 graphs; 356 solves, 57.98 CPU-h (degree 6: 151 solves, 49.838 CPU-h), wall 10857.0 s; stored patterns 5741
+Mon Nov 30 10:03:43 AM CET 2026 thinP30b is stopped: 11-30 10:03:39 stopped (file STOP) with 369 requests queued at level 12; start again to continue
+Mon Nov 30 11:09:13 AM CET 2026 thinT30 ended without the line finished; thinP30b NOT started.  Last line: 11-30 11:09:03 stopped (file STOP) with 18 requests queued at level 13; start again to continue
+Mon Nov 30 11:09:13 AM CET 2026 done

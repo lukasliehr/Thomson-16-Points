@@ -1,0 +1,9 @@
+../certs/box-star-d120-D6-c0030.cert.json.gz: N = 16, classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]; checker's B = 92.911655302544801   [5.1 s]
+A  560 triple types x 3 points: max |P_T(statement) - P_T(checker)| = 8.882e-16 (values up to 7.725e+00);  120 pair types: max |K(statement) - K(checker)| = 6.661e-16 (values up to 1.421e+00)   [9.2 s]
+B  configuration 0: pair side +2.859610495733e+04 (checker's K: +2.859610495733e+04); triple side +2.859610495733e+04 (checker's P_T: +2.859610495733e+04); relative differences 8.91e-16, 7.63e-16; parts: sos 1.377284e+04 W 1.473036e+04 two-point double sum 0.000000e+00 (>= 0: True) trace 0.000000e+00   [9.3 s]
+B  configuration 1: pair side +3.687938220290e+04 (checker's K: +3.687938220290e+04); triple side +3.687938220290e+04 (checker's P_T: +3.687938220290e+04); relative differences 1.97e-16, 3.95e-16; parts: sos 2.223334e+04 W 1.455313e+04 two-point double sum 0.000000e+00 (>= 0: True) trace 0.000000e+00   [9.4 s]
+B  configuration 2: pair side +8.682201951523e+04 (checker's K: +8.682201951523e+04); triple side +8.682201951523e+04 (checker's P_T: +8.682201951523e+04); relative differences 0.00e+00, 0.00e+00; parts: sos 4.526233e+04 W 4.146677e+04 two-point double sum 0.000000e+00 (>= 0: True) trace 0.000000e+00   [9.4 s]
+C  560 triple types at 8 nodes: max |c_T - checker's c_T| = 6.217e-14; largest coefficient with an index 7: 5.329e-15
+   eps: max |eps - checker's eps| = 3.066e-15; largest coefficient in the top quarter of 64: 1.271e-16
+   rooted diagonal 0.000046516716431 (checker 0.000046516716431);  two-point trace 0.000000000000000 (checker 0.000000000000000);  minorant 1.618e-13 (checker 2.594e-14)
+   B recomputed in floating point: 92.9116553025440;  checker: 92.9116553025448;  difference -8.242e-13   [34.2 s]

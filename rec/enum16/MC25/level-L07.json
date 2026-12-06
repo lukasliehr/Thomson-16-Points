@@ -1,0 +1,67 @@
+{
+ "level": 7,
+ "parents": 178,
+ "table": 2668,
+ "table_cover": 795,
+ "cand_states": 894,
+ "cand_patterns": 838,
+ "sample_fraction": 1.0,
+ "late_cover": 0,
+ "kept_states": 906,
+ "kept_gcv": 859,
+ "kept_patterns": 839,
+ "kept_graphs": 280,
+ "kept_all_closed": 0,
+ "close_states": 573,
+ "patterns": 1346,
+ "decisions": {
+  "close|A|infer": 76,
+  "close|A|solve": 238,
+  "close|X|cover": 63,
+  "close|X|solve": 131,
+  "close|X|wlog": 298,
+  "ext|A|infer": 162,
+  "ext|A|solve": 363,
+  "ext|X|cover": 9,
+  "ext|X|solve": 304,
+  "min|done|6": 7,
+  "min|done|7": 410,
+  "min|start|6": 4,
+  "min|start|7": 413
+ },
+ "solves": {
+  "chain|5|A": 1,
+  "full|7|A": 564,
+  "full|7|X": 432,
+  "post|6|A": 4,
+  "post|6|X": 2,
+  "trial|6|A": 74,
+  "trial|6|X": 2,
+  "trial|7|A": 172,
+  "trial|7|X": 131
+ },
+ "skipped": {},
+ "solve_cpu_s": {
+  "5": 2.2,
+  "6": 383.9,
+  "7": 12287.7
+ },
+ "rss_mb": {
+  "5": 149.3,
+  "6": 210.9,
+  "7": 210.9
+ },
+ "stored_new": 559,
+ "stored": 636,
+ "stored_live": 459,
+ "wall_s": 858.8,
+ "open_hist": {
+  "4": 127,
+  "5": 362,
+  "3": 1,
+  "6": 360,
+  "7": 56
+ },
+ "n_solves": 1382,
+ "cpu_h": 3.521
+}

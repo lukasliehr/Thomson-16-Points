@@ -1,0 +1,13 @@
+certificate try/near-r-30-d120-b120-D6-c0030.sharp.cert.json.gz
+  sha256 6548132e1120255fe1eab2454961c770d7b516f9a55877c4fba4a477351f2945
+  name near-r-30-d120-b120-D6-c0030; 16 points in 16 classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]; 120 pair types, 560 triple types
+  arithmetic: gmpy2.mpq 2.3.2; checker sha256 e6e43afe0635e6fd1c6098d177f80df48782ff9bc56e3765e3d226b600fa04b0
+  the added polynomials are -c (t - tau_ab)^2 with c = 3/1000: the bound is a bound for E - c sum (t - tau)^2
+  cell compared with ../cfg/near-r-30-d120-b120-D6-c0030.json (near-r-30-d120-b120-D6-c0030): class sizes and intervals equal; added polynomials differ by at most 2.567e-15 in a coefficient
+  sum of the constants of the triple types      92.911725762490210   (non-constant parts absorbed: 1.007197e-13, largest 1.278182e-15)
+  minus rooted diagonal terms                   0.000070459945374
+  minus two-point terms (trace)                 0.000000000000000
+  minus minorant corrections                    0.000000000000046   (largest eps 1.100271e-15)
+CERTIFIED LOWER BOUND  B >= 92.911655302544791
+  upper 92911655303/1000000000:  upper - B <= 0.000000000455208032  (4.552080e-10)
+  time: read 0.2 s, check 1.1 s; peak memory 86 MB

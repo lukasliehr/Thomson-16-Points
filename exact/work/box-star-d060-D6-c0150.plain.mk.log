@@ -1,0 +1,32 @@
+   group of order 12; 49560 equations in 4182 orbits; 432 of 4784 PSD blocks; 986 of 11600 free columns
+box-star-d060-D6-c0150: clarabel 0.11.1 status AlmostSolved, 34 iterations, 0.0 s; moment side +2.555e-06, certificate side +2.553e-06 (minus reference)
+   refine 0: max |residual| 7.148e-08, sum 7.739e-06, objective 92.911657855091
+   refine 1: max |residual| 2.612e-10, sum 1.411e-08, objective 92.911654857286
+   refine 2: max |residual| 1.496e-14, sum 1.611e-13, objective 92.911654846452
+   refine 3: max |residual| 2.062e-14, sum 7.127e-14, objective 92.911654846452
+   refine 4: max |residual| 8.216e-15, sum 4.699e-14, objective 92.911654846452
+   expanded to 4784 PSD blocks (224 with a stabilizer) and 1680 shares
+written certs/box-star-d060-D6-c0150.plain.cert.json.gz: 676736 integers, 4919369 bytes; build 18.0 s, solve 0.0 s, refine 3.6 s, expand and write 0.8 s, peak 1932 MB; after repair -4.561e-07 (minus reference)
+	Command being timed: "nice -n 19 /home/lukas/N16/env/py/bin/python -B symcert.py ../cfg/box-star-d060-D6-c0150.json certs/box-star-d060-D6-c0150.plain.cert.json.gz --refine 4 --load-red work/box-star-d060-D6-c0150.red.npz"
+	User time (seconds): 18.70
+	System time (seconds): 3.88
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:22.59
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1978888
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 4688543
+	Voluntary context switches: 1
+	Involuntary context switches: 41
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 9640
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

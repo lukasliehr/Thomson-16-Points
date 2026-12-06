@@ -1,0 +1,16 @@
+graph of rank 12: 42 edges, 4 automorphisms, least energy of the whole cell 0.0113; theta 0.3, s 0.4
+   H (every edge at least s): 0.0292
+   edge (value in the minimiser)  orbit  stabiliser   W_e      Q_i (edges above it in the list at least s)
+   ( 8,10)  0.6589                   2     2        0.1467   0.1467
+   ( 0, 8)  0.6408                   4     1        0.0975   0.0975
+   ( 4,13)  0.6151                   4     1        0.0698   0.0698
+   ( 4,14)  0.6173                   4     1        0.0683   0.0683
+   ( 0, 1)  0.6198                   2     2        0.0507   0.0507
+   ( 4, 8)  0.5912                   4     1        0.0449   0.0449
+   ( 0, 5)  0.5886                   4     1        0.0387   0.0387
+   ( 8,14)  0.5786                   4     1        0.0289   0.0289
+   ( 0,12)  0.5822                   4     1        0.0282   0.0282
+   ( 0, 4)  0.4728                   4     1        0.0125   0.0125
+   ( 8,12)  0.4048                   4     1        0.0113   0.0113
+   (12,15)  0.3000                   2     2        0.0113   0.0113
+   cells: 1 + 12 up to the automorphisms of the graph (43 without them)

@@ -1,0 +1,126 @@
+{
+  "N": 16,
+  "D": 14,
+  "blocks": [
+    {
+      "name": "W[cutoff|even]",
+      "weight": "cutoff",
+      "order": 308,
+      "face": 3,
+      "candidate_generator_rank": 136,
+      "margin_weight": 0.0,
+      "maximum_generator_residual": 9.094947017729282e-13,
+      "dual_eigenvalues": [
+        -7.982713362355438e-08,
+        -1.853353054192247e-08,
+        -8.096827388417616e-09
+      ],
+      "conditioning_eigenvalues": [
+        0.9999999998434358,
+        1.000000000020949,
+        1.0000000000948357
+      ]
+    },
+    {
+      "name": "W[cutoff|odd]",
+      "weight": "cutoff",
+      "order": 252,
+      "face": 1,
+      "candidate_generator_rank": 127,
+      "margin_weight": 0.0,
+      "maximum_generator_residual": 1.2079226507921703e-13,
+      "dual_eigenvalues": [
+        -4.786487775512282e-09
+      ],
+      "conditioning_eigenvalues": [
+        0.9999999999936974
+      ]
+    },
+    {
+      "name": "W[cutoff-det|even]",
+      "weight": "cutoff-det",
+      "order": 252,
+      "face": 3,
+      "candidate_generator_rank": 136,
+      "margin_weight": 0.0,
+      "maximum_generator_residual": 1.1368683772161603e-12,
+      "dual_eigenvalues": [
+        -9.572281483310683e-08,
+        -1.2247631752724064e-08,
+        -3.2019737062799596e-09
+      ],
+      "conditioning_eigenvalues": [
+        0.9999999991556584,
+        0.9999999998026894,
+        1.0000000009334589
+      ]
+    },
+    {
+      "name": "W[cutoff-det|odd]",
+      "weight": "cutoff-det",
+      "order": 203,
+      "face": 1,
+      "candidate_generator_rank": 127,
+      "margin_weight": 0.0,
+      "maximum_generator_residual": 5.702105454474804e-13,
+      "dual_eigenvalues": [
+        -2.6060721913872492e-09
+      ],
+      "conditioning_eigenvalues": [
+        1.0000000000296816
+      ]
+    },
+    {
+      "name": "W[cutoff-product|triv]",
+      "weight": "cutoff-product",
+      "order": 102,
+      "face": 3,
+      "candidate_generator_rank": 50,
+      "margin_weight": 0.0,
+      "maximum_generator_residual": 4.263256414560601e-13,
+      "dual_eigenvalues": [
+        -1.9185378841251025e-08,
+        -1.042578885512037e-08,
+        -1.806359986434584e-09
+      ],
+      "conditioning_eigenvalues": [
+        0.9999999999848509,
+        0.9999999999989224,
+        1.0000000000570257
+      ]
+    },
+    {
+      "name": "W[cutoff-product|std]",
+      "weight": "cutoff-product",
+      "order": 150,
+      "face": 2,
+      "candidate_generator_rank": 86,
+      "margin_weight": 0.0,
+      "maximum_generator_residual": 6.394884621840902e-14,
+      "dual_eigenvalues": [
+        -9.456426470659263e-09,
+        -7.019942612840592e-09
+      ],
+      "conditioning_eigenvalues": [
+        0.9999999999958169,
+        1.0000000000051743
+      ]
+    }
+  ],
+  "domain_requirement": "Every pair dot <=89/100",
+  "normalization": "Unweighted sampled polynomial-square metric",
+  "gram_coordinates": 23,
+  "threshold": 1e-09,
+  "global_optimality_proved": false,
+  "elapsed_seconds": 49.02591419219971,
+  "source_sha256": {
+    "cases/N16/experiments/prepare_pair_domain.py": "0f5ca57ffbe7291f354c858ee4122e85525e3bd6b2642dcb5bbdadc1c55600c3",
+    "cases/N16/work/research-20260920/pair-domain-response-D14.json": "f83a22638587f87a7f950730c9ae7af1145cfc2fafc5398921cfaab2e50ae4b2",
+    "cases/N16/proofs/stationary-root.json": "38bf360dc0d8414eee24a135197ae1c3bf1fa13980e067940e4b133632d98169",
+    "cases/N16/experiments/probe_pair_domain.py": "a0d87bbd4dd3ffd2ce514ccfb088b0e25a1732b1a7338e0dca920a7d915ac7fe",
+    "cases/N16/experiments/probe_localizers.py": "9be416028ecdbdf92b3e2e40b0c66350f1a0a4a7c0b0b173eb132b6d8ed7b24d",
+    "cases/N16/experiments/tetra_model.py": "275417bde6a7a770a2b959859269bfbac86d5fda89208ead2794212cf2070a19",
+    "numerics/tp_core.py": "f1810952361561e2110560b5babf33a11354c8b460b2168b940a3afe684c4a8a",
+    "numerics/pipeline2.py": "0d6320d3796ac2c84f377d454bd2b9a996bd66b52cba4c0ba28c8479f1884a26"
+  }
+}

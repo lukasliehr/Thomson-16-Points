@@ -1,0 +1,23 @@
+	Command being timed: "nice -n 19 /home/lukas/N16/env/py/bin/python -B ../top30/runcell.py ../top30/cfg/g013-whole.json 4"
+	User time (seconds): 13584.64
+	System time (seconds): 92.35
+	Percent of CPU this job got: 304%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:14:56
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 14048508
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 8562554
+	Voluntary context switches: 8853469
+	Involuntary context switches: 7828987
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 5864
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

@@ -1,0 +1,46 @@
+{
+  "N": 16,
+  "precision_bits": 512,
+  "candidate_profiles_verified": true,
+  "profiles": [
+    {
+      "tet": 3,
+      "cross0": 3,
+      "cross1": 3,
+      "cross2": 3,
+      "cross3": 3
+    },
+    {
+      "cross0": 1,
+      "cross1": 1,
+      "cross2": 1,
+      "cross3": 1,
+      "half0": 1,
+      "half1": 1,
+      "half2": 1,
+      "third0": 2,
+      "third1": 2,
+      "third2": 2,
+      "third3": 2
+    }
+  ],
+  "vertex_potentials": [
+    "[11.5242865387351571892548524242459645708957540805651733109997 +/- 1.41e-59]",
+    "[11.6438470375124382187023311792431855094434926467170413387743 +/- 1.30e-59]"
+  ],
+  "vertex_potential_gap": "[0.119560498777281029447478754997220938547738566151868027774573 +/- 2.10e-62]",
+  "cross_chirality_pairs_checked": 144,
+  "all_cross_chirality_pair_dots_forbidden": true,
+  "undecided_comparisons": [],
+  "minimum_proved_separation": "[0.0025584801743970041143353137282393622737998714535347 +/- 2.55e-53]",
+  "strict_rational_potential_gap_lower_bound": "1/10",
+  "strict_rational_cross_chirality_separation_lower_bound": "1/400",
+  "conditional_on": "A sharp certificate with contact set12 and full two-profile F0 kernel",
+  "global_optimality_proved": false,
+  "uniqueness_proved": false,
+  "source_sha256": {
+    "cases/N16/experiments/equality_support_probe.py": "92d8e7eec09cd131d2a7b76be22ae5af7859776fb886964f23a2ef1fa2a10d53",
+    "cases/N16/experiments/tetra_model.py": "275417bde6a7a770a2b959859269bfbac86d5fda89208ead2794212cf2070a19",
+    "cases/N16/proofs/stationary-root.json": "38bf360dc0d8414eee24a135197ae1c3bf1fa13980e067940e4b133632d98169"
+  }
+}

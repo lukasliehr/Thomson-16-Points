@@ -1,0 +1,31 @@
+{
+ "name": "g002-q_2_5_8_4_u",
+ "D": 6,
+ "zonal": 12,
+ "threads": 4,
+ "tol": 1e-08,
+ "status": "Solved@1e-08",
+ "iterations": 41,
+ "minus_ref": 0.0063375364110385135,
+ "safe_minus_ref": 0.0062802001050386025,
+ "primal_minus_ref": 0.006337811578831065,
+ "st": "X",
+ "note": "ok",
+ "build_s": 51.9,
+ "solve_s": 5927.9,
+ "equations": 51000,
+ "psd_scalar": 374688,
+ "maxrss_mb": 13719.4,
+ "wall_s": 5980.2,
+ "meta": {
+  "key": "16.1111111111111111.1e402540c303310549520a0c946844861891288950a4c0e220d88030a63f00",
+  "eps": 0.007033232552601021,
+  "theta": "3/10",
+  "top": "19/25",
+  "mode": "q:2/5:8:4:u",
+  "rank": 2,
+  "Estar": 92.91165530254494
+ },
+ "date": "2026-12-04T15:45:02",
+ "sol": "/home/lukas/Extrapolation/N16/top30/sol/g002-q_2_5_8_4_u.npz"
+}

@@ -1,0 +1,31 @@
+{
+ "name": "g010-whole",
+ "D": 6,
+ "zonal": 12,
+ "threads": 4,
+ "tol": 1e-08,
+ "status": "Solved@1e-08",
+ "iterations": 38,
+ "minus_ref": 0.0055350250969326,
+ "safe_minus_ref": 0.005500287731422304,
+ "primal_minus_ref": 0.0055351945115234,
+ "st": "X",
+ "note": "ok",
+ "build_s": 26.8,
+ "solve_s": 4421.9,
+ "equations": 51000,
+ "psd_scalar": 374688,
+ "maxrss_mb": 13723.1,
+ "wall_s": 4449.0,
+ "meta": {
+  "key": "16.1111111111111111.3802980940f08b0230a49054c1246414c2484d086a80260ba0331c9107c4116a",
+  "eps": 0.01110617439715611,
+  "theta": "3/10",
+  "top": "19/25",
+  "mode": "whole",
+  "rank": 10,
+  "Estar": 92.91165530254494
+ },
+ "date": "2026-12-01T19:51:35",
+ "sol": "/home/lukas/Extrapolation/N16/top30/sol/g010-whole.npz"
+}

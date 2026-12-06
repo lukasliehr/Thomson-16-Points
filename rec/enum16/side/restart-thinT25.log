@@ -1,0 +1,12 @@
+Sun Nov 29 11:52:06 PM CET 2026 asked thinT25 (pid 2434706) to stop
+Sun Nov 29 11:53:36 PM CET 2026 pid 2434706 is gone
+Sun Nov 29 11:53:36 PM CET 2026 running: env ENUM16_SOLDIR=/home/lukas/Extrapolation/N16/sol run/enum16-side/scan2.sh T25 1/4 12 10 7:1.0,8:0.085,9:0.5 --tau-lo -0.04 --tau-hi -0.02 --mem-gb 20
+started thinT25 pid 2440040
+Mon Nov 30 01:38:14 AM CET 2026 asked thinT25 (pid 2440040) to stop
+Mon Nov 30 01:43:04 AM CET 2026 pid 2440040 is gone
+Mon Nov 30 01:43:04 AM CET 2026 running: env ENUM16_SOLDIR=/home/lukas/Extrapolation/N16/sol run/enum16-side/scan2.sh T25 1/4 12 10 7:1.0,8:0.085,9:0.5 --tau-lo -0.04 --tau-hi -0.02 --mem-gb 28
+started thinT25 pid 2452839
+Mon Nov 30 02:49:09 AM CET 2026 asked thinT25 (pid 2452839) to stop
+Mon Nov 30 02:55:25 AM CET 2026 pid 2452839 is gone
+Mon Nov 30 02:55:25 AM CET 2026 running: env ENUM16_SOLDIR=/home/lukas/Extrapolation/N16/sol run/enum16x.sh T30 12 8 --theta 3/10 --root-mindeg --D2 6 --tau-lo -0.04 --tau-hi -0.02 --mincap 7 --postcap 8 --mem-gb 11
+started T30 pid 2463320

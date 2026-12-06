@@ -1,0 +1,65 @@
+{
+ "name": "10.0000000111.5058464a6c1c88a0b68a51d0",
+ "config": "/home/lukas/Extrapolation/N16/enum/certtest/out/cfg/10.0000000111.5058464a6c1c88a0b68a51d0.D4.json",
+ "overrides": [],
+ "out": "/home/lukas/Extrapolation/N16/enum/certtest/out/cert/10.0000000111.5058464a6c1c88a0b68a51d0.D4.r4.b60.cert.json.gz",
+ "status": "loaded",
+ "float_bound": 122.99897234607488,
+ "reference": 92.91165530254494,
+ "float_bound_minus_reference": 30.087317043529936,
+ "residual_max_solver": 0.005103620635367179,
+ "refine": [
+  {
+   "iteration": 0,
+   "residual_max": 0.005103620635374284,
+   "residual_l1": 1.6954888986402903,
+   "objective": 122.99897234607488,
+   "step_s": 5.48,
+   "ridge": 1e-12
+  },
+  {
+   "iteration": 1,
+   "residual_max": 3.728453435769552e-06,
+   "residual_l1": 0.00024635139896932016,
+   "objective": 122.89261286426336,
+   "step_s": 5.67,
+   "ridge": 1e-12
+  },
+  {
+   "iteration": 2,
+   "residual_max": 1.862645149230957e-09,
+   "residual_l1": 7.830401752723855e-08,
+   "objective": 122.89261157345027,
+   "step_s": 5.43,
+   "ridge": 1e-12
+  },
+  {
+   "iteration": 3,
+   "residual_max": 1.1641532182693481e-09,
+   "residual_l1": 6.274675982509498e-08,
+   "objective": 122.89261157345027,
+   "step_s": 5.66,
+   "ridge": 1e-12
+  },
+  {
+   "iteration": 4,
+   "residual_max": 6.984919309616089e-10,
+   "residual_l1": 5.5680545511478315e-08,
+   "objective": 122.89261157438159
+  }
+ ],
+ "bits": 60,
+ "integers": 68176,
+ "file_bytes": 666818,
+ "equations": 7896,
+ "psd_blocks": 1565,
+ "psd_scalars": 36955,
+ "seconds": {
+  "build_and_solve": 1.85,
+  "solve": 0.0,
+  "refine": 22.41,
+  "round_and_write": 0.16
+ },
+ "maxrss_mb": 1816.4,
+ "date_utc": "2026-11-29T19:37:52Z"
+}

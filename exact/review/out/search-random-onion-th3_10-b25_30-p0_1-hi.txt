@@ -1,0 +1,10 @@
+../../top30/cert/onion-th3_10-b25_30-p0_1-hi.cert.json.gz: 16 points, classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]; certified B = 92.922278148185   [4.7 s]
+  start 0: value 92.923263079600, energy 92.923263079600, margin +9.96e-10, in the cell: True, value - B = +9.849314e-04   [9 s]
+  start 1: value 92.923263079606, energy 92.923263079606, margin +9.90e-10, in the cell: True, value - B = +9.849314e-04   [14 s]
+  start 2: value 92.923263079602, energy 92.923263079602, margin +1.00e-09, in the cell: True, value - B = +9.849314e-04   [20 s]
+  start 3: value 92.923263079611, energy 92.923263079611, margin +1.03e-09, in the cell: True, value - B = +9.849314e-04   [25 s]
+  start 4: value 92.923263079596, energy 92.923263079596, margin +9.79e-10, in the cell: True, value - B = +9.849314e-04   [32 s]
+  start 5: value 92.923263079623, energy 92.923263079623, margin +8.59e-10, in the cell: True, value - B = +9.849314e-04   [36 s]
+  start 6: value 92.923263079599, energy 92.923263079599, margin +9.94e-10, in the cell: True, value - B = +9.849314e-04   [42 s]
+  start 7: value 92.923263079599, energy 92.923263079599, margin +9.97e-10, in the cell: True, value - B = +9.849314e-04   [47 s]
+RESULT onion-th3_10-b25_30-p0_1-hi.cert.json.gz: 8 of 8 starts ended inside the cell; least value 92.923263079596 (energy 92.923263079596, margin 9.79e-10); least value - B = +9.849314e-04  ok: no configuration below the bound found

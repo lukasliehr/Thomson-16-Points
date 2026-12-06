@@ -1,0 +1,30 @@
+{
+ "name": "g002-whole",
+ "D": 6,
+ "zonal": 12,
+ "threads": 4,
+ "tol": 1e-08,
+ "status": "Solved@1e-08",
+ "iterations": 40,
+ "minus_ref": -0.001978898370126103,
+ "safe_minus_ref": -0.002004095180225818,
+ "primal_minus_ref": -0.001978777610531779,
+ "st": "A",
+ "note": "ok",
+ "build_s": 24.6,
+ "solve_s": 4205.8,
+ "equations": 51000,
+ "psd_scalar": 374688,
+ "maxrss_mb": 13721.9,
+ "wall_s": 4230.8,
+ "meta": {
+  "key": "16.1111111111111111.1e402540c303310549520a0c946844861891288950a4c0e220d88030a63f00",
+  "eps": 0.007033232552601021,
+  "theta": "3/10",
+  "top": "19/25",
+  "mode": "whole",
+  "rank": 2,
+  "Estar": 92.91165530254494
+ },
+ "date": "2026-12-02T03:47:23"
+}

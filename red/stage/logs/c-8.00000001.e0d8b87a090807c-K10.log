@@ -1,0 +1,2 @@
+cell: sizes [1, 1, 1, 1, 1, 1, 1, 1, 8], 93 triple types, 4779 unknowns
+   {"round": 0, "rows": 67028, "why": "gap", "val": 0.0530572, "val_after": -0.7020851, "worst": -0.001466, "nadd": 10967, "steps": 183, "solve_s": 518.8, "check_s": 1.4}

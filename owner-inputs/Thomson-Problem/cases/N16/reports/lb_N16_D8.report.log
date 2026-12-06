@@ -1,0 +1,10 @@
+PASS certificate format
+PASS N = 16, D = 8, weights ('1', '1-u2', 'det')
+PASS deg H <= 2D
+PASS L1a  phi(1-eta) exceeds max of H on [1-eta,1] for some eta
+PASS L1b  H < phi on [-1, 1-eta] (eta = 1/32; 459 intervals, smallest width 1.92e-03)
+PASS block layout
+PASS L2   polynomial identity holds exactly (204 coefficients)
+PASS L3   all 17 matrices positive definite (max ||TGT^T-I||_inf <= [2.2014e-31 +/- 7.0e-39])
+CERTIFIED:  E(Y) >= 92.872039616   for all Y in (S^2)^16     [exact value c*N(N-1)/2 = 816911099627355.../8796093022208...]
+ALL CHECKS PASSED

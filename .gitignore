@@ -1,0 +1,18 @@
+# The large data is not in git: GitHub release n16-data-2026-12-05 of this repository (bash setup/restore-data.sh).
+# Data made after the snapshot of 5 Dec 2026 belongs in a new release, not in git.
+/sol/
+/cert/theta-*/
+/top30/cert/
+/top30/sol/
+/.data-download/
+/ship/
+# copies that run/enum16-side/audit-level.sh makes of the server's files
+/review-enum/data/solves.jsonl
+/review-enum/data/T30/
+/review-enum/data/run.log
+/review-enum/data/campaign.log
+/review-enum/data/levels.conf
+# made while programs run
+__pycache__/
+*.pyc
+*.pid

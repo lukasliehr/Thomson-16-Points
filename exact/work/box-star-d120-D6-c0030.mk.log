@@ -1,0 +1,36 @@
+   group of order 12; 49560 equations in 4182 orbits; 432 of 4784 PSD blocks; 986 of 11600 free columns
+box-star-d120-D6-c0030: clarabel 0.11.1 status AlmostSolved, 34 iterations, 24.0 s; moment side +9.151e-06, certificate side +9.142e-06 (minus reference)
+   sharp: centre of the penalty as a configuration, largest error of its Gram matrix 9.44e-16; its energy minus the reference +0.000e+00
+   sharp: 438 vectors in 432 of 432 blocks
+   refine 0: max |residual| 2.768e-05, sum 7.401e-04, objective 92.911664458462
+   refine 1: max |residual| 5.619e-09, sum 6.404e-07, objective 92.911655302466
+   refine 2: max |residual| 2.155e-11, sum 1.520e-09, objective 92.911655302545
+   refine 3: max |residual| 6.443e-15, sum 7.514e-14, objective 92.911655302545
+   refine 4: max |residual| 7.033e-15, sum 5.312e-14, objective 92.911655302545
+   refine 5: max |residual| 6.585e-15, sum 3.343e-14, objective 92.911655302545
+   refine 6: max |residual| 6.120e-15, sum 2.903e-14, objective 92.911655302545
+   expanded to 4784 PSD blocks (224 with a stabilizer) and 1680 shares
+written certs/box-star-d120-D6-c0030.cert.json.gz: 675334 integers, 4948597 bytes; build 18.0 s, solve 24.0 s, refine 5.5 s, expand and write 0.8 s, peak 1932 MB; after repair -1.421e-14 (minus reference)
+	Command being timed: "nice -n 19 /home/lukas/N16/env/py/bin/python -B symcert.py ../cfg/box-star-d120-D6-c0030.json certs/box-star-d120-D6-c0030.cert.json.gz --sharp --refine 6 --save-red work/box-star-d120-D6-c0030.red.npz"
+	User time (seconds): 44.43
+	System time (seconds): 4.02
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:48.46
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1978536
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 4930560
+	Voluntary context switches: 7
+	Involuntary context switches: 85
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 10280
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

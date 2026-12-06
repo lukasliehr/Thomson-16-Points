@@ -1,0 +1,19 @@
+ends of the levels: {1: '2026-11-29T09:50:28', 2: '2026-11-29T09:50:28', 3: '2026-11-29T09:50:29', 4: '2026-11-29T09:50:35', 5: '2026-11-29T09:51:15', 6: '2026-11-29T09:59:40', 7: '2026-11-29T10:55:02', 8: '2026-11-30T06:46:55', 9: '2026-12-01T05:13:20', 10: '2026-12-02T22:13:35'}
+48799 solves on record for theta = 3/10 at degree 4 or 6; 20188 excluded patterns; by size [(1, 1), (2, 1), (3, 2), (4, 1), (5, 16), (6, 112), (7, 858), (8, 1364), (9, 4313), (10, 11188), (11, 1280), (12, 675), (13, 264), (14, 99), (15, 14)]
+level 1: 1 kept states in the file (level file: 1), 1 classes up to isomorphism (0 duplicates), 1 classes without the current point; sample_fraction 1.0 thin None
+level 2: 1 kept states in the file (level file: 1), 1 classes up to isomorphism (0 duplicates), 1 classes without the current point; sample_fraction 1.0 thin None
+level 3: 2 kept states in the file (level file: 2), 2 classes up to isomorphism (0 duplicates), 2 classes without the current point; sample_fraction 1.0 thin None
+level 4: 9 kept states in the file (level file: 9), 9 classes up to isomorphism (0 duplicates), 9 classes without the current point; sample_fraction 1.0 thin None
+level 5: 36 kept states in the file (level file: 36), 36 classes up to isomorphism (0 duplicates), 36 classes without the current point; sample_fraction 1.0 thin None
+level 6: 162 kept states in the file (level file: 162), 162 classes up to isomorphism (0 duplicates), 160 classes without the current point; sample_fraction 1.0 thin None
+level 7: 617 kept states in the file (level file: 617), 617 classes up to isomorphism (0 duplicates), 613 classes without the current point; sample_fraction 1.0 thin None
+level 8: 1809 kept states in the file (level file: 1809), 1809 classes up to isomorphism (0 duplicates), 1802 classes without the current point; sample_fraction 1.0 thin None
+level 9: 3809 kept states in the file (level file: 3809), 3809 classes up to isomorphism (0 duplicates), 3802 classes without the current point; sample_fraction 1.0 thin None
+level 10: 5064 kept states in the file (level file: 5064), 5064 classes up to isomorphism (0 duplicates), 5059 classes without the current point; sample_fraction 1.0 thin None
+level 9 (391 s): close: excluded (witness): 1115; close: forbidden by the rule of the first point: 1321; close: kept: 1373; ext: excluded (witness): 177443; ext: kept: 5605
+level 10 (538 s): close: excluded (witness): 1680; close: forbidden by the rule of the first point: 1763; close: kept: 1621
+total: close: excluded (witness): 2795; close: forbidden by the rule of the first point: 3084; close: kept: 2994; ext: excluded (witness): 177443; ext: kept: 5605
+witness searches 189111, embedding tests 37255432
+HOLES: 0
+INFO items: 0
+distinct excluded patterns used as witnesses: 13530; by size [(5, 2), (6, 26), (7, 190), (8, 521), (9, 2584), (10, 10207)]; by degree and status of their solve [((4, 'InsufficientProgress'), 1), ((4, 'NumericalError'), 1217), ((4, 'Solved'), 4539), ((6, 'NumericalError'), 1640), ((6, 'Solved'), 6133)]; smallest recorded margin 0.0001017631031743349

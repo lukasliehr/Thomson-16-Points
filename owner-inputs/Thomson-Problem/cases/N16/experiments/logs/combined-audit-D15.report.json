@@ -1,0 +1,418 @@
+{
+  "N": 16,
+  "D": 15,
+  "unchanged_input_coordinate_check_passed": true,
+  "rhs_scale": 10000.0,
+  "lambda": -2.1070862392440703e-06,
+  "maximum_coordinate_discrepancy": 0.0,
+  "full_float_coefficient_max_residual": 385.3424475204629,
+  "full_float_row_scaled_max_residual": 4.1601656867699145e-12,
+  "direct_dual_pairing_with_target": -2.1070862392440982e-06,
+  "direct_dual_target_minus_margin": -2.795208725939191e-20,
+  "weighted_direct_dual_trace": 1.0000000054324851,
+  "blocks": [
+    {
+      "name": "F0",
+      "order": 14,
+      "margin_weight": 1.0,
+      "coordinate_max_discrepancy": 0.0,
+      "matrix_symmetry_error": 0.0,
+      "primal_min_eigenvalue": -2.107045032513154e-06,
+      "direct_dual_min_eigenvalue": 3.690945485234386e-10
+    },
+    {
+      "name": "F1",
+      "order": 13,
+      "margin_weight": 1.0,
+      "coordinate_max_discrepancy": 0.0,
+      "matrix_symmetry_error": 0.0,
+      "primal_min_eigenvalue": -2.1070415998882654e-06,
+      "direct_dual_min_eigenvalue": 4.656095308426136e-10
+    },
+    {
+      "name": "F2",
+      "order": 12,
+      "margin_weight": 1.0,
+      "coordinate_max_discrepancy": 0.0,
+      "matrix_symmetry_error": 0.0,
+      "primal_min_eigenvalue": -2.107008364151295e-06,
+      "direct_dual_min_eigenvalue": 2.889205988504763e-09
+    },
+    {
+      "name": "F3",
+      "order": 9,
+      "margin_weight": 1.0,
+      "coordinate_max_discrepancy": 0.0,
+      "matrix_symmetry_error": 0.0,
+      "primal_min_eigenvalue": -2.1070097332893786e-06,
+      "direct_dual_min_eigenvalue": 8.22317982694578e-09
+    },
+    {
+      "name": "F4",
+      "order": 10,
+      "margin_weight": 1.0,
+      "coordinate_max_discrepancy": 0.0,
+      "matrix_symmetry_error": 0.0,
+      "primal_min_eigenvalue": -2.1070567910801668e-06,
+      "direct_dual_min_eigenvalue": 1.3601779071103328e-08
+    },
+    {
+      "name": "F5",
+      "order": 9,
+      "margin_weight": 1.0,
+      "coordinate_max_discrepancy": 0.0,
+      "matrix_symmetry_error": 0.0,
+      "primal_min_eigenvalue": -2.107033801871341e-06,
+      "direct_dual_min_eigenvalue": 7.123994925753314e-08
+    },
+    {
+      "name": "F6",
+      "order": 6,
+      "margin_weight": 1.0,
+      "coordinate_max_discrepancy": 0.0,
+      "matrix_symmetry_error": 0.0,
+      "primal_min_eigenvalue": -2.1069395571002713e-06,
+      "direct_dual_min_eigenvalue": 8.953648123312014e-08
+    },
+    {
+      "name": "F7",
+      "order": 7,
+      "margin_weight": 1.0,
+      "coordinate_max_discrepancy": 0.0,
+      "matrix_symmetry_error": 0.0,
+      "primal_min_eigenvalue": -2.1070484292183652e-06,
+      "direct_dual_min_eigenvalue": 2.1481966491058063e-07
+    },
+    {
+      "name": "F8",
+      "order": 6,
+      "margin_weight": 1.0,
+      "coordinate_max_discrepancy": 0.0,
+      "matrix_symmetry_error": 0.0,
+      "primal_min_eigenvalue": -2.1069930224990716e-06,
+      "direct_dual_min_eigenvalue": 1.9154426204679328e-07
+    },
+    {
+      "name": "F9",
+      "order": 3,
+      "margin_weight": 1.0,
+      "coordinate_max_discrepancy": 0.0,
+      "matrix_symmetry_error": 0.0,
+      "primal_min_eigenvalue": -2.106964163248221e-06,
+      "direct_dual_min_eigenvalue": 3.4909120217034365e-07
+    },
+    {
+      "name": "F10",
+      "order": 4,
+      "margin_weight": 1.0,
+      "coordinate_max_discrepancy": 0.0,
+      "matrix_symmetry_error": 0.0,
+      "primal_min_eigenvalue": -2.1070357489842116e-06,
+      "direct_dual_min_eigenvalue": 7.155224049967247e-07
+    },
+    {
+      "name": "F11",
+      "order": 3,
+      "margin_weight": 1.0,
+      "coordinate_max_discrepancy": 0.0,
+      "matrix_symmetry_error": 0.0,
+      "primal_min_eigenvalue": -2.1069183539793807e-06,
+      "direct_dual_min_eigenvalue": 3.6985312645319546e-06
+    },
+    {
+      "name": "F13",
+      "order": 1,
+      "margin_weight": 1.0,
+      "coordinate_max_discrepancy": 0.0,
+      "matrix_symmetry_error": 0.0,
+      "primal_min_eigenvalue": 2.491346258158558e-07,
+      "direct_dual_min_eigenvalue": 6.721375029883347e-07
+    },
+    {
+      "name": "W[1|triv]",
+      "order": 124,
+      "margin_weight": 1.0,
+      "coordinate_max_discrepancy": 0.0,
+      "matrix_symmetry_error": 0.0,
+      "primal_min_eigenvalue": -2.106934706787206e-06,
+      "direct_dual_min_eigenvalue": 8.186870600978094e-10
+    },
+    {
+      "name": "W[1|sign]",
+      "order": 61,
+      "margin_weight": 1.0,
+      "coordinate_max_discrepancy": 0.0,
+      "matrix_symmetry_error": 0.0,
+      "primal_min_eigenvalue": -2.1063298533217084e-06,
+      "direct_dual_min_eigenvalue": 1.8172853358228977e-09
+    },
+    {
+      "name": "W[1|std]",
+      "order": 184,
+      "margin_weight": 1.0,
+      "coordinate_max_discrepancy": 0.0,
+      "matrix_symmetry_error": 0.0,
+      "primal_min_eigenvalue": -2.1069255567139493e-06,
+      "direct_dual_min_eigenvalue": 2.75947960426878e-10
+    },
+    {
+      "name": "W[1-u2|even]",
+      "order": 236,
+      "margin_weight": 1.0,
+      "coordinate_max_discrepancy": 0.0,
+      "matrix_symmetry_error": 0.0,
+      "primal_min_eigenvalue": -2.106836847971439e-06,
+      "direct_dual_min_eigenvalue": 9.651051450907555e-10
+    },
+    {
+      "name": "W[1-u2|odd]",
+      "order": 181,
+      "margin_weight": 1.0,
+      "coordinate_max_discrepancy": 0.0,
+      "matrix_symmetry_error": 0.0,
+      "primal_min_eigenvalue": -2.1066876969146566e-06,
+      "direct_dual_min_eigenvalue": 1.8985824162713973e-09
+    },
+    {
+      "name": "W[det|triv]",
+      "order": 73,
+      "margin_weight": 1.0,
+      "coordinate_max_discrepancy": 0.0,
+      "matrix_symmetry_error": 0.0,
+      "primal_min_eigenvalue": -2.1065370054610307e-06,
+      "direct_dual_min_eigenvalue": 6.901000299219791e-10
+    },
+    {
+      "name": "W[det|sign]",
+      "order": 26,
+      "margin_weight": 1.0,
+      "coordinate_max_discrepancy": 0.0,
+      "matrix_symmetry_error": 0.0,
+      "primal_min_eigenvalue": -2.1060260808969672e-06,
+      "direct_dual_min_eigenvalue": 6.93975559611319e-08
+    },
+    {
+      "name": "W[det|std]",
+      "order": 99,
+      "margin_weight": 1.0,
+      "coordinate_max_discrepancy": 0.0,
+      "matrix_symmetry_error": 0.0,
+      "primal_min_eigenvalue": -2.106521281100956e-06,
+      "direct_dual_min_eigenvalue": 1.0921978992025875e-09
+    },
+    {
+      "name": "stationary-degree5-1",
+      "order": 1,
+      "margin_weight": 0.0,
+      "coordinate_max_discrepancy": 0.0,
+      "matrix_symmetry_error": 0.0,
+      "primal_min_eigenvalue": 9.824372121332107e-05,
+      "direct_dual_min_eigenvalue": 1.4739330924698447e-08,
+      "auxiliary_matrix": [
+        [
+          9.824372121332107e-05
+        ]
+      ]
+    },
+    {
+      "name": "stationary-degree5--1",
+      "order": 1,
+      "margin_weight": 0.0,
+      "coordinate_max_discrepancy": 0.0,
+      "matrix_symmetry_error": 0.0,
+      "primal_min_eigenvalue": 0.3057331597684913,
+      "direct_dual_min_eigenvalue": -5.5784011710992764e-11,
+      "auxiliary_matrix": [
+        [
+          0.3057331597684913
+        ]
+      ]
+    },
+    {
+      "name": "stationary-constant--1",
+      "order": 1,
+      "margin_weight": 0.0,
+      "coordinate_max_discrepancy": 0.0,
+      "matrix_symmetry_error": 0.0,
+      "primal_min_eigenvalue": 0.00018195438097149728,
+      "direct_dual_min_eigenvalue": 7.664780918086814e-09,
+      "auxiliary_matrix": [
+        [
+          0.00018195438097149728
+        ]
+      ]
+    },
+    {
+      "name": "stationary-joint-domain-1",
+      "order": 2,
+      "margin_weight": 0.0,
+      "coordinate_max_discrepancy": 0.0,
+      "matrix_symmetry_error": 0.0,
+      "primal_min_eigenvalue": 0.0006483169213465784,
+      "direct_dual_min_eigenvalue": -6.159258598568354e-11,
+      "auxiliary_matrix": [
+        [
+          0.09333031692048772,
+          -1.6090763971231659
+        ],
+        [
+          -1.6090763971231659,
+          27.936243705485044
+        ]
+      ]
+    },
+    {
+      "name": "stationary-joint-domain--1",
+      "order": 2,
+      "margin_weight": 0.0,
+      "coordinate_max_discrepancy": 0.0,
+      "matrix_symmetry_error": 0.0,
+      "primal_min_eigenvalue": 0.0015718363781896264,
+      "direct_dual_min_eigenvalue": -5.672566266920057e-11,
+      "auxiliary_matrix": [
+        [
+          0.46138357438537797,
+          0.01869649510358927
+        ],
+        [
+          0.01869649510358927,
+          0.0023320582260996352
+        ]
+      ]
+    },
+    {
+      "name": "W[cutoff|even]",
+      "order": 3,
+      "margin_weight": 0.0,
+      "coordinate_max_discrepancy": 0.0,
+      "matrix_symmetry_error": 0.0,
+      "primal_min_eigenvalue": 2.520119933384231e-06,
+      "direct_dual_min_eigenvalue": 3.958048157493901e-08,
+      "auxiliary_matrix": [
+        [
+          1.6999230866588157e-05,
+          1.6656832248771148e-05,
+          2.4875819425524845e-06
+        ],
+        [
+          1.6656832248771148e-05,
+          2.4930000303812256e-05,
+          1.6483296542359902e-07
+        ],
+        [
+          2.4875819425524845e-06,
+          1.6483296542359902e-07,
+          5.186938874963343e-06
+        ]
+      ]
+    },
+    {
+      "name": "W[cutoff|odd]",
+      "order": 1,
+      "margin_weight": 0.0,
+      "coordinate_max_discrepancy": 0.0,
+      "matrix_symmetry_error": 0.0,
+      "primal_min_eigenvalue": 3.2895498367189655e-05,
+      "direct_dual_min_eigenvalue": 4.648039231280876e-08,
+      "auxiliary_matrix": [
+        [
+          3.2895498367189655e-05
+        ]
+      ]
+    },
+    {
+      "name": "W[cutoff-det|even]",
+      "order": 3,
+      "margin_weight": 0.0,
+      "coordinate_max_discrepancy": 0.0,
+      "matrix_symmetry_error": 0.0,
+      "primal_min_eigenvalue": 5.426664246388828e-07,
+      "direct_dual_min_eigenvalue": 2.193166284094529e-07,
+      "auxiliary_matrix": [
+        [
+          4.673638592972721e-06,
+          -1.4048047879683867e-06,
+          4.642206355227151e-07
+        ],
+        [
+          -1.4048047879683867e-06,
+          5.661734198996354e-06,
+          9.123780312425606e-07
+        ],
+        [
+          4.642206355227151e-07,
+          9.123780312425606e-07,
+          8.416203730562128e-07
+        ]
+      ]
+    },
+    {
+      "name": "W[cutoff-det|odd]",
+      "order": 1,
+      "margin_weight": 0.0,
+      "coordinate_max_discrepancy": 0.0,
+      "matrix_symmetry_error": 0.0,
+      "primal_min_eigenvalue": 6.303657824781847e-06,
+      "direct_dual_min_eigenvalue": 2.3075525934501684e-07,
+      "auxiliary_matrix": [
+        [
+          6.303657824781847e-06
+        ]
+      ]
+    },
+    {
+      "name": "W[cutoff-product|triv]",
+      "order": 3,
+      "margin_weight": 0.0,
+      "coordinate_max_discrepancy": 0.0,
+      "matrix_symmetry_error": 0.0,
+      "primal_min_eigenvalue": 1.0980685845426074e-05,
+      "direct_dual_min_eigenvalue": -3.9526553906310576e-11,
+      "auxiliary_matrix": [
+        [
+          0.00025029400628106315,
+          0.003622006094355418,
+          0.0003572052052725511
+        ],
+        [
+          0.003622006094355418,
+          0.061636805197957736,
+          0.006116688386151566
+        ],
+        [
+          0.0003572052052725511,
+          0.006116688386151566,
+          0.0006182940806321721
+        ]
+      ]
+    },
+    {
+      "name": "W[cutoff-product|std]",
+      "order": 2,
+      "margin_weight": 0.0,
+      "coordinate_max_discrepancy": 0.0,
+      "matrix_symmetry_error": 0.0,
+      "primal_min_eigenvalue": 0.0002910092603634891,
+      "direct_dual_min_eigenvalue": 1.405913416678906e-12,
+      "auxiliary_matrix": [
+        [
+          0.004897512357403317,
+          0.00825842267749254
+        ],
+        [
+          0.00825842267749254,
+          0.015096501340451277
+        ]
+      ]
+    }
+  ],
+  "source_sha256": {
+    "cases/N16/experiments/audit_degree15_result.py": "f20c506808d2d1e6843ebf40375723594bda9ca7bbaec32e9706480e348f468b",
+    "numerics/native_result_io.py": "ddcebccd718db72a885822ca50122f0dc7a48cf8f7880d5ba859b574cb291559",
+    "cases/N16/work/research-20260920/combined-sdpa-D15.pkl": "890ef4037aed24592cd18e1415363845d39ed72a9b573bfd4d51510282dc94fa"
+  },
+  "input_sha256": "18e493953ba1487bcb82ac08e8c3b112c08fad19070ae346a0b4628b3b15c6fd",
+  "numerical_diagnostic_only": true,
+  "global_optimality_proved": false,
+  "elapsed_seconds": 0.8724896907806396
+}

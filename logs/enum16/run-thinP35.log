@@ -1,0 +1,222 @@
+11-29 10:24:15 enum16run {'work': '/home/lukas/Extrapolation/N16/enum/thinP35', 'rec': '../rec/enum16/thinP35', 'threads': 5, 'maxlevel': 12, 'D': 4, 'zonal': 12, 'theta': '7/20', 'D2': 0, 'two_from': 1, 'rank2': 3, 'mem_gb': 60.0, 'margins': [(5, -0.015), (8, -0.025), (9, -0.03)], 'solves_read': '', 'small_D': 4, 'small_n': 0, 'tol': 1e-08, 'gap': 2, 'gap_big': 3, 'gap_from': 10, 'mincap': 7, 'minlevel': 99, 'postcap': 8, 'sample': {}, 'tasks_per_child': 20, 'log_every': 120.0, 'redo_from': 99, 'root_mindeg': True, 'base': 7, 'thin': {7: 1.0, 8: 0.06, 9: 0.5}, 'salt': '', 'base_rec': '../rec/enum16/P35', 'solves': '../rec/enum16/solves.jsonl', 'cpu_cap': 1000000000.0, 'dry': False, 'stub': False}
+11-29 10:24:15 read 2495 solves: 800 stored excluded patterns
+11-29 10:24:15 level 7: 816 kept states of the complete run, 816 live (q = 1.0)
+11-29 10:24:18 level 8: 816 parents, 15484 extensions, 10788 contain a stored pattern, 2715 candidate states, 151 candidate patterns
+11-29 10:26:15   level 8: kept 15  running 5 (1 GB)  queued {'8': 119}  solves this session 45  stored 823  cpu-h this level 0.15, in all 4.72
+11-29 10:28:15   level 8: kept 29  running 5 (1 GB)  queued {'8': 87}  solves this session 92  stored 854  cpu-h this level 0.32, in all 4.88
+11-29 10:30:15   level 8: kept 52  running 5 (2 GB)  queued {'8': 54}  solves this session 137  stored 874  cpu-h this level 0.48, in all 5.05
+11-29 10:32:15   level 8: kept 73  running 5 (1 GB)  queued {'8': 22}  solves this session 183  stored 897  cpu-h this level 0.65, in all 5.22
+11-29 10:34:15   level 8: kept 103  running 2 (1 GB)  queued {}  solves this session 225  stored 908  cpu-h this level 0.81, in all 5.37
+11-29 10:34:18 level 8 done: kept 105 states / 104 (graph, closed, current) / 104 patterns / 71 graphs; 227 solves, 0.819 CPU-h, wall 602.3 s; stored patterns 900
+11-29 10:34:20 level 9: 105 parents, 3224 extensions, 2299 contain a stored pattern, 751 candidate states, 270 candidate patterns
+11-29 10:36:15   level 9: kept 3  running 5 (2 GB)  queued {'9': 250}  solves this session 262  stored 922  cpu-h this level 0.14, in all 5.52
+11-29 10:38:15   level 9: kept 5  running 5 (2 GB)  queued {'9': 230}  solves this session 285  stored 942  cpu-h this level 0.31, in all 5.69
+11-29 10:40:15   level 9: kept 11  running 5 (2 GB)  queued {'9': 213}  solves this session 306  stored 957  cpu-h this level 0.47, in all 5.85
+11-29 10:42:15   level 9: kept 16  running 5 (2 GB)  queued {'9': 190}  solves this session 330  stored 976  cpu-h this level 0.64, in all 6.02
+11-29 10:44:15   level 9: kept 22  running 5 (2 GB)  queued {'9': 171}  solves this session 357  stored 994  cpu-h this level 0.80, in all 6.18
+11-29 10:46:15   level 9: kept 26  running 5 (2 GB)  queued {'9': 148}  solves this session 384  stored 1017  cpu-h this level 0.97, in all 6.35
+11-29 10:48:15   level 9: kept 31  running 5 (2 GB)  queued {'9': 123}  solves this session 410  stored 1038  cpu-h this level 1.14, in all 6.52
+11-29 10:50:15   level 9: kept 31  running 5 (2 GB)  queued {'9': 98}  solves this session 435  stored 1063  cpu-h this level 1.29, in all 6.68
+11-29 10:52:15   level 9: kept 49  running 5 (2 GB)  queued {'9': 76}  solves this session 464  stored 1075  cpu-h this level 1.47, in all 6.85
+11-29 10:54:15   level 9: kept 57  running 5 (2 GB)  queued {'9': 57}  solves this session 488  stored 1091  cpu-h this level 1.63, in all 7.01
+11-29 10:56:15   level 9: kept 64  running 5 (2 GB)  queued {'9': 31}  solves this session 519  stored 1114  cpu-h this level 1.80, in all 7.18
+11-29 10:58:15   level 9: kept 73  running 5 (2 GB)  queued {'9': 5}  solves this session 549  stored 1135  cpu-h this level 1.96, in all 7.35
+11-29 10:58:46 level 9 done: kept 75 states / 74 (graph, closed, current) / 74 patterns / 53 graphs; 332 solves, 2.016 CPU-h, wall 1468.4 s; stored patterns 1135
+11-29 10:58:50 level 10: 75 parents, 3504 extensions, 2677 contain a stored pattern, 635 candidate states, 511 candidate patterns
+11-29 11:00:15   level 10: kept 1  running 5 (3 GB)  queued {'10': 501}  solves this session 577  stored 1148  cpu-h this level 0.07, in all 7.47
+11-29 11:02:15   level 10: kept 7  running 5 (3 GB)  queued {'10': 487}  solves this session 596  stored 1161  cpu-h this level 0.27, in all 7.67
+11-29 11:04:15   level 10: kept 8  running 5 (3 GB)  queued {'10': 474}  solves this session 609  stored 1173  cpu-h this level 0.41, in all 7.81
+11-29 11:06:15   level 10: kept 11  running 5 (3 GB)  queued {'10': 466}  solves this session 620  stored 1181  cpu-h this level 0.57, in all 7.97
+11-29 11:08:15   level 10: kept 12  running 5 (3 GB)  queued {'10': 453}  solves this session 634  stored 1194  cpu-h this level 0.76, in all 8.15
+11-29 11:10:15   level 10: kept 17  running 5 (3 GB)  queued {'10': 446}  solves this session 645  stored 1200  cpu-h this level 0.90, in all 8.29
+11-29 11:12:15   level 10: kept 24  running 5 (3 GB)  queued {'10': 435}  solves this session 659  stored 1207  cpu-h this level 1.09, in all 8.49
+11-29 11:14:15   level 10: kept 25  running 5 (3 GB)  queued {'10': 426}  solves this session 669  stored 1216  cpu-h this level 1.23, in all 8.63
+11-29 11:16:15   level 10: kept 26  running 5 (3 GB)  queued {'10': 413}  solves this session 683  stored 1229  cpu-h this level 1.42, in all 8.82
+11-29 11:18:15   level 10: kept 26  running 5 (3 GB)  queued {'10': 401}  solves this session 695  stored 1241  cpu-h this level 1.57, in all 8.97
+11-29 11:20:15   level 10: kept 26  running 5 (3 GB)  queued {'10': 386}  solves this session 710  stored 1256  cpu-h this level 1.75, in all 9.15
+11-29 11:22:15   level 10: kept 28  running 5 (3 GB)  queued {'10': 373}  solves this session 724  stored 1268  cpu-h this level 1.92, in all 9.32
+11-29 11:24:15   level 10: kept 28  running 5 (3 GB)  queued {'10': 360}  solves this session 737  stored 1281  cpu-h this level 2.09, in all 9.49
+11-29 11:26:15   level 10: kept 28  running 5 (3 GB)  queued {'10': 348}  solves this session 749  stored 1293  cpu-h this level 2.23, in all 9.63
+11-29 11:28:15   level 10: kept 32  running 5 (3 GB)  queued {'10': 335}  solves this session 766  stored 1306  cpu-h this level 2.42, in all 9.82
+11-29 11:30:15   level 10: kept 35  running 5 (3 GB)  queued {'10': 325}  solves this session 778  stored 1315  cpu-h this level 2.58, in all 9.98
+11-29 11:32:15   level 10: kept 39  running 5 (3 GB)  queued {'10': 315}  solves this session 791  stored 1324  cpu-h this level 2.76, in all 10.15
+11-29 11:34:15   level 10: kept 44  running 5 (3 GB)  queued {'10': 306}  solves this session 803  stored 1331  cpu-h this level 2.91, in all 10.31
+11-29 11:36:15   level 10: kept 47  running 5 (3 GB)  queued {'10': 293}  solves this session 816  stored 1341  cpu-h this level 3.07, in all 10.47
+11-29 11:38:15   level 10: kept 51  running 5 (3 GB)  queued {'10': 280}  solves this session 829  stored 1350  cpu-h this level 3.24, in all 10.64
+11-29 11:40:15   level 10: kept 54  running 5 (3 GB)  queued {'10': 267}  solves this session 843  stored 1361  cpu-h this level 3.41, in all 10.81
+11-29 11:42:15   level 10: kept 57  running 5 (3 GB)  queued {'10': 256}  solves this session 855  stored 1370  cpu-h this level 3.57, in all 10.97
+11-29 11:44:15   level 10: kept 58  running 5 (3 GB)  queued {'10': 243}  solves this session 868  stored 1382  cpu-h this level 3.74, in all 11.13
+11-29 11:46:15   level 10: kept 63  running 5 (3 GB)  queued {'10': 231}  solves this session 884  stored 1392  cpu-h this level 3.92, in all 11.32
+11-29 11:48:15   level 10: kept 70  running 5 (3 GB)  queued {'10': 224}  solves this session 896  stored 1397  cpu-h this level 4.08, in all 11.48
+11-29 11:50:15   level 10: kept 78  running 5 (3 GB)  queued {'10': 216}  solves this session 909  stored 1401  cpu-h this level 4.24, in all 11.64
+11-29 11:52:15   level 10: kept 89  running 5 (3 GB)  queued {'10': 209}  solves this session 922  stored 1403  cpu-h this level 4.41, in all 11.81
+11-29 11:54:15   level 10: kept 94  running 5 (3 GB)  queued {'10': 200}  solves this session 934  stored 1409  cpu-h this level 4.56, in all 11.96
+11-29 11:56:15   level 10: kept 97  running 5 (3 GB)  queued {'10': 186}  solves this session 948  stored 1420  cpu-h this level 4.74, in all 12.14
+11-29 11:58:15   level 10: kept 101  running 5 (3 GB)  queued {'10': 177}  solves this session 962  stored 1429  cpu-h this level 4.91, in all 12.31
+11-29 12:00:15   level 10: kept 104  running 5 (3 GB)  queued {'10': 166}  solves this session 976  stored 1439  cpu-h this level 5.07, in all 12.47
+11-29 12:02:15   level 10: kept 105  running 5 (3 GB)  queued {'10': 153}  solves this session 990  stored 1452  cpu-h this level 5.24, in all 12.64
+11-29 12:04:15   level 10: kept 106  running 5 (3 GB)  queued {'10': 140}  solves this session 1004  stored 1465  cpu-h this level 5.41, in all 12.80
+11-29 12:06:15   level 10: kept 109  running 5 (3 GB)  queued {'10': 128}  solves this session 1018  stored 1476  cpu-h this level 5.57, in all 12.97
+11-29 12:08:15   level 10: kept 114  running 5 (3 GB)  queued {'10': 115}  solves this session 1031  stored 1484  cpu-h this level 5.73, in all 13.13
+11-29 12:10:15   level 10: kept 116  running 5 (3 GB)  queued {'10': 102}  solves this session 1045  stored 1496  cpu-h this level 5.90, in all 13.30
+11-29 12:12:15   level 10: kept 116  running 5 (3 GB)  queued {'10': 88}  solves this session 1059  stored 1510  cpu-h this level 6.07, in all 13.47
+11-29 12:14:15   level 10: kept 117  running 5 (3 GB)  queued {'10': 74}  solves this session 1073  stored 1523  cpu-h this level 6.23, in all 13.63
+11-29 12:16:15   level 10: kept 117  running 5 (3 GB)  queued {'10': 61}  solves this session 1086  stored 1536  cpu-h this level 6.39, in all 13.79
+11-29 12:18:15   level 10: kept 118  running 5 (3 GB)  queued {'10': 46}  solves this session 1101  stored 1550  cpu-h this level 6.58, in all 13.98
+11-29 12:20:15   level 10: kept 118  running 5 (3 GB)  queued {'10': 33}  solves this session 1114  stored 1563  cpu-h this level 6.75, in all 14.15
+11-29 12:22:15   level 10: kept 118  running 5 (3 GB)  queued {'10': 20}  solves this session 1127  stored 1576  cpu-h this level 6.91, in all 14.31
+11-29 12:24:15   level 10: kept 118  running 5 (3 GB)  queued {'10': 8}  solves this session 1139  stored 1588  cpu-h this level 7.07, in all 14.47
+11-29 12:26:15 level 10 done: kept 119 states / 119 (graph, closed, current) / 119 patterns / 86 graphs; 593 solves, 7.234 CPU-h, wall 5248.7 s; stored patterns 1592
+11-29 12:26:36 level 11: 119 parents, 6080 extensions, 4751 contain a stored pattern, 1024 candidate states, 989 candidate patterns
+11-29 12:26:36   level 11: kept 0  running 5 (1 GB)  queued {'11': 1, '7': 57, '8': 465}  solves this session 1152  stored 1600  cpu-h this level 0.00, in all 14.63
+11-29 12:28:36   level 11: kept 0  running 5 (2 GB)  queued {'11': 41, '8': 503}  solves this session 1202  stored 1608  cpu-h this level 0.16, in all 14.79
+11-29 12:30:36   level 11: kept 0  running 5 (2 GB)  queued {'11': 104, '8': 453}  solves this session 1248  stored 1615  cpu-h this level 0.32, in all 14.95
+11-29 12:32:36   level 11: kept 0  running 5 (2 GB)  queued {'11': 185, '8': 387}  solves this session 1300  stored 1634  cpu-h this level 0.49, in all 15.12
+11-29 12:34:36   level 11: kept 0  running 5 (2 GB)  queued {'11': 270, '8': 324}  solves this session 1349  stored 1643  cpu-h this level 0.66, in all 15.29
+11-29 12:36:36   level 11: kept 0  running 5 (2 GB)  queued {'11': 367, '8': 266}  solves this session 1397  stored 1650  cpu-h this level 0.82, in all 15.45
+11-29 12:38:36   level 11: kept 0  running 5 (2 GB)  queued {'11': 492, '8': 204}  solves this session 1441  stored 1652  cpu-h this level 0.98, in all 15.62
+11-29 12:40:36   level 11: kept 0  running 5 (2 GB)  queued {'11': 632, '8': 118}  solves this session 1489  stored 1653  cpu-h this level 1.16, in all 15.79
+11-29 12:42:36   level 11: kept 0  running 5 (2 GB)  queued {'11': 701, '8': 40}  solves this session 1536  stored 1659  cpu-h this level 1.31, in all 15.94
+11-29 12:44:36   level 11: kept 0  running 5 (4 GB)  queued {'11': 743}  solves this session 1568  stored 1660  cpu-h this level 1.42, in all 16.06
+11-29 12:46:36   level 11: kept 3  running 5 (4 GB)  queued {'11': 741}  solves this session 1575  stored 1662  cpu-h this level 1.57, in all 16.21
+11-29 12:48:36   level 11: kept 5  running 5 (4 GB)  queued {'11': 737}  solves this session 1583  stored 1666  cpu-h this level 1.76, in all 16.39
+11-29 12:50:36   level 11: kept 5  running 5 (4 GB)  queued {'11': 731}  solves this session 1589  stored 1672  cpu-h this level 1.93, in all 16.56
+11-29 12:52:36   level 11: kept 8  running 5 (4 GB)  queued {'11': 728}  solves this session 1595  stored 1675  cpu-h this level 2.11, in all 16.74
+11-29 12:54:36   level 11: kept 9  running 5 (4 GB)  queued {'11': 724}  solves this session 1601  stored 1679  cpu-h this level 2.25, in all 16.88
+11-29 12:56:36   level 11: kept 12  running 5 (4 GB)  queued {'11': 720}  solves this session 1609  stored 1683  cpu-h this level 2.43, in all 17.07
+11-29 12:58:36   level 11: kept 15  running 5 (4 GB)  queued {'11': 715}  solves this session 1614  stored 1685  cpu-h this level 2.58, in all 17.21
+11-29 13:00:36   level 11: kept 17  running 5 (4 GB)  queued {'11': 710}  solves this session 1621  stored 1690  cpu-h this level 2.77, in all 17.40
+11-29 13:02:36   level 11: kept 19  running 5 (4 GB)  queued {'11': 707}  solves this session 1629  stored 1693  cpu-h this level 2.93, in all 17.56
+11-29 13:04:36   level 11: kept 19  running 5 (4 GB)  queued {'11': 701}  solves this session 1635  stored 1699  cpu-h this level 3.09, in all 17.72
+11-29 13:06:36   level 11: kept 19  running 5 (4 GB)  queued {'11': 694}  solves this session 1642  stored 1706  cpu-h this level 3.28, in all 17.91
+11-29 13:08:36   level 11: kept 19  running 5 (4 GB)  queued {'11': 689}  solves this session 1647  stored 1711  cpu-h this level 3.42, in all 18.05
+11-29 13:10:36   level 11: kept 20  running 5 (4 GB)  queued {'11': 684}  solves this session 1653  stored 1716  cpu-h this level 3.59, in all 18.22
+11-29 13:12:36   level 11: kept 20  running 5 (4 GB)  queued {'11': 677}  solves this session 1661  stored 1723  cpu-h this level 3.79, in all 18.42
+11-29 13:14:36   level 11: kept 20  running 5 (4 GB)  queued {'11': 672}  solves this session 1666  stored 1728  cpu-h this level 3.93, in all 18.56
+11-29 13:16:37   level 11: kept 22  running 5 (4 GB)  queued {'11': 668}  solves this session 1673  stored 1732  cpu-h this level 4.08, in all 18.71
+11-29 13:18:37   level 11: kept 24  running 5 (4 GB)  queued {'11': 663}  solves this session 1681  stored 1737  cpu-h this level 4.26, in all 18.90
+11-29 13:20:37   level 11: kept 24  running 5 (4 GB)  queued {'11': 658}  solves this session 1686  stored 1742  cpu-h this level 4.41, in all 19.04
+11-29 13:22:37   level 11: kept 24  running 5 (4 GB)  queued {'11': 651}  solves this session 1693  stored 1749  cpu-h this level 4.58, in all 19.21
+11-29 13:24:37   level 11: kept 24  running 5 (4 GB)  queued {'11': 644}  solves this session 1700  stored 1756  cpu-h this level 4.76, in all 19.39
+11-29 13:26:37   level 11: kept 24  running 5 (4 GB)  queued {'11': 638}  solves this session 1706  stored 1762  cpu-h this level 4.91, in all 19.54
+11-29 13:28:37   level 11: kept 24  running 5 (4 GB)  queued {'11': 631}  solves this session 1713  stored 1769  cpu-h this level 5.09, in all 19.72
+11-29 13:30:37   level 11: kept 24  running 5 (4 GB)  queued {'11': 626}  solves this session 1718  stored 1774  cpu-h this level 5.21, in all 19.85
+11-29 13:32:37   level 11: kept 24  running 5 (4 GB)  queued {'11': 619}  solves this session 1725  stored 1781  cpu-h this level 5.41, in all 20.04
+11-29 13:34:37   level 11: kept 24  running 5 (4 GB)  queued {'11': 613}  solves this session 1731  stored 1787  cpu-h this level 5.59, in all 20.22
+11-29 13:36:37   level 11: kept 25  running 5 (4 GB)  queued {'11': 608}  solves this session 1738  stored 1792  cpu-h this level 5.75, in all 20.38
+11-29 13:38:37   level 11: kept 25  running 5 (4 GB)  queued {'11': 601}  solves this session 1745  stored 1799  cpu-h this level 5.93, in all 20.56
+11-29 13:40:37   level 11: kept 26  running 5 (4 GB)  queued {'11': 594}  solves this session 1751  stored 1804  cpu-h this level 6.10, in all 20.73
+11-29 13:42:37   level 11: kept 29  running 5 (4 GB)  queued {'11': 586}  solves this session 1761  stored 1809  cpu-h this level 6.29, in all 20.92
+11-29 13:44:37   level 11: kept 31  running 5 (4 GB)  queued {'11': 584}  solves this session 1768  stored 1811  cpu-h this level 6.41, in all 21.05
+11-29 13:46:37   level 11: kept 34  running 5 (4 GB)  queued {'11': 578}  solves this session 1774  stored 1814  cpu-h this level 6.59, in all 21.22
+11-29 13:48:37   level 11: kept 39  running 5 (4 GB)  queued {'11': 574}  solves this session 1780  stored 1814  cpu-h this level 6.74, in all 21.37
+11-29 13:50:37   level 11: kept 43  running 5 (4 GB)  queued {'11': 570}  solves this session 1786  stored 1815  cpu-h this level 6.90, in all 21.53
+11-29 13:52:37   level 11: kept 46  running 5 (4 GB)  queued {'11': 567}  solves this session 1793  stored 1817  cpu-h this level 7.05, in all 21.68
+11-29 13:54:37   level 11: kept 49  running 5 (4 GB)  queued {'11': 562}  solves this session 1800  stored 1820  cpu-h this level 7.22, in all 21.85
+11-29 13:56:37   level 11: kept 52  running 5 (4 GB)  queued {'11': 558}  solves this session 1807  stored 1823  cpu-h this level 7.41, in all 22.05
+11-29 13:58:37   level 11: kept 53  running 5 (4 GB)  queued {'11': 554}  solves this session 1812  stored 1827  cpu-h this level 7.57, in all 22.20
+11-29 14:00:37   level 11: kept 57  running 5 (4 GB)  queued {'11': 548}  solves this session 1818  stored 1829  cpu-h this level 7.75, in all 22.38
+11-29 14:02:37   level 11: kept 58  running 5 (4 GB)  queued {'11': 542}  solves this session 1824  stored 1834  cpu-h this level 7.93, in all 22.57
+11-29 14:04:37   level 11: kept 60  running 5 (4 GB)  queued {'11': 538}  solves this session 1830  stored 1837  cpu-h this level 8.09, in all 22.72
+11-29 14:06:37   level 11: kept 63  running 5 (4 GB)  queued {'11': 535}  solves this session 1837  stored 1839  cpu-h this level 8.25, in all 22.88
+11-29 14:08:37   level 11: kept 63  running 5 (4 GB)  queued {'11': 530}  solves this session 1842  stored 1844  cpu-h this level 8.38, in all 23.01
+11-29 14:10:37   level 11: kept 65  running 5 (4 GB)  queued {'11': 525}  solves this session 1848  stored 1848  cpu-h this level 8.56, in all 23.19
+11-29 14:12:37   level 11: kept 69  running 5 (4 GB)  queued {'11': 522}  solves this session 1857  stored 1851  cpu-h this level 8.77, in all 23.40
+11-29 14:14:37   level 11: kept 70  running 5 (4 GB)  queued {'11': 519}  solves this session 1862  stored 1854  cpu-h this level 8.87, in all 23.51
+11-29 14:16:37   level 11: kept 72  running 5 (4 GB)  queued {'11': 510}  solves this session 1868  stored 1858  cpu-h this level 9.05, in all 23.68
+11-29 14:18:37   level 11: kept 72  running 5 (4 GB)  queued {'11': 498}  solves this session 1874  stored 1864  cpu-h this level 9.23, in all 23.86
+11-29 14:20:37   level 11: kept 72  running 5 (4 GB)  queued {'11': 492}  solves this session 1880  stored 1870  cpu-h this level 9.41, in all 24.04
+11-29 14:22:37   level 11: kept 74  running 5 (4 GB)  queued {'11': 488}  solves this session 1887  stored 1874  cpu-h this level 9.59, in all 24.22
+11-29 14:24:37   level 11: kept 74  running 5 (4 GB)  queued {'11': 479}  solves this session 1894  stored 1881  cpu-h this level 9.78, in all 24.41
+11-29 14:26:37   level 11: kept 75  running 5 (4 GB)  queued {'11': 475}  solves this session 1900  stored 1885  cpu-h this level 9.93, in all 24.56
+11-29 14:28:37   level 11: kept 76  running 5 (4 GB)  queued {'11': 471}  solves this session 1906  stored 1889  cpu-h this level 10.07, in all 24.70
+11-29 14:30:37   level 11: kept 78  running 5 (4 GB)  queued {'11': 467}  solves this session 1914  stored 1893  cpu-h this level 10.25, in all 24.88
+11-29 14:32:37   level 11: kept 80  running 5 (4 GB)  queued {'11': 464}  solves this session 1921  stored 1896  cpu-h this level 10.40, in all 25.03
+11-29 14:34:37   level 11: kept 83  running 5 (4 GB)  queued {'11': 459}  solves this session 1927  stored 1899  cpu-h this level 10.57, in all 25.20
+11-29 14:36:37   level 11: kept 84  running 5 (4 GB)  queued {'11': 454}  solves this session 1932  stored 1903  cpu-h this level 10.73, in all 25.36
+11-29 14:38:37   level 11: kept 84  running 5 (4 GB)  queued {'11': 448}  solves this session 1938  stored 1909  cpu-h this level 10.91, in all 25.54
+11-29 14:40:37   level 11: kept 87  running 5 (4 GB)  queued {'11': 443}  solves this session 1946  stored 1913  cpu-h this level 11.11, in all 25.74
+11-29 14:42:37   level 11: kept 88  running 5 (4 GB)  queued {'11': 440}  solves this session 1950  stored 1916  cpu-h this level 11.21, in all 25.85
+11-29 14:44:37   level 11: kept 89  running 5 (4 GB)  queued {'11': 434}  solves this session 1957  stored 1922  cpu-h this level 11.41, in all 26.04
+11-29 14:46:37   level 11: kept 89  running 5 (4 GB)  queued {'11': 428}  solves this session 1963  stored 1928  cpu-h this level 11.58, in all 26.21
+11-29 14:48:37   level 11: kept 91  running 5 (4 GB)  queued {'11': 424}  solves this session 1968  stored 1931  cpu-h this level 11.73, in all 26.36
+11-29 14:50:37   level 11: kept 96  running 5 (4 GB)  queued {'11': 419}  solves this session 1975  stored 1933  cpu-h this level 11.91, in all 26.54
+11-29 14:52:37   level 11: kept 98  running 5 (4 GB)  queued {'11': 413}  solves this session 1983  stored 1939  cpu-h this level 12.08, in all 26.71
+11-29 14:54:37   level 11: kept 100  running 5 (4 GB)  queued {'11': 404}  solves this session 1992  stored 1946  cpu-h this level 12.27, in all 26.90
+11-29 14:56:37   level 11: kept 101  running 5 (4 GB)  queued {'11': 399}  solves this session 1999  stored 1951  cpu-h this level 12.42, in all 27.06
+11-29 14:58:37   level 11: kept 101  running 5 (4 GB)  queued {'11': 393}  solves this session 2005  stored 1957  cpu-h this level 12.58, in all 27.21
+11-29 15:00:37   level 11: kept 101  running 5 (4 GB)  queued {'11': 388}  solves this session 2010  stored 1962  cpu-h this level 12.71, in all 27.35
+11-29 15:02:37   level 11: kept 101  running 5 (4 GB)  queued {'11': 379}  solves this session 2019  stored 1971  cpu-h this level 12.93, in all 27.56
+11-29 15:04:37   level 11: kept 102  running 5 (4 GB)  queued {'11': 374}  solves this session 2025  stored 1976  cpu-h this level 13.08, in all 27.71
+11-29 15:06:37   level 11: kept 104  running 5 (4 GB)  queued {'11': 369}  solves this session 2032  stored 1980  cpu-h this level 13.25, in all 27.89
+11-29 15:08:37   level 11: kept 106  running 5 (4 GB)  queued {'11': 366}  solves this session 2037  stored 1983  cpu-h this level 13.39, in all 28.02
+11-29 15:10:37   level 11: kept 107  running 5 (4 GB)  queued {'11': 360}  solves this session 2045  stored 1989  cpu-h this level 13.58, in all 28.21
+11-29 15:12:37   level 11: kept 108  running 5 (4 GB)  queued {'11': 354}  solves this session 2051  stored 1994  cpu-h this level 13.75, in all 28.38
+11-29 15:14:37   level 11: kept 108  running 5 (4 GB)  queued {'11': 348}  solves this session 2057  stored 2000  cpu-h this level 13.91, in all 28.54
+11-29 15:16:37   level 11: kept 108  running 5 (4 GB)  queued {'11': 341}  solves this session 2064  stored 2007  cpu-h this level 14.10, in all 28.73
+11-29 15:18:37   level 11: kept 108  running 5 (4 GB)  queued {'11': 337}  solves this session 2068  stored 2011  cpu-h this level 14.20, in all 28.84
+11-29 15:20:37   level 11: kept 108  running 5 (4 GB)  queued {'11': 331}  solves this session 2074  stored 2017  cpu-h this level 14.36, in all 28.99
+11-29 15:22:37   level 11: kept 110  running 5 (4 GB)  queued {'11': 324}  solves this session 2082  stored 2021  cpu-h this level 14.54, in all 29.17
+11-29 15:24:24 stopping: file STOP; waiting for 5 running solves
+11-29 15:24:37   level 11: kept 113  running 3 (2 GB)  queued {'11': 320}  solves this session 2092  stored 2027  cpu-h this level 14.77, in all 29.40
+11-29 15:25:29 stopped (file STOP) with 320 requests queued at level 11; start again to continue
+11-29 18:17:52 enum16run {'work': '/home/lukas/Extrapolation/N16/enum/thinP35', 'rec': '../rec/enum16/thinP35', 'threads': 14, 'maxlevel': 12, 'D': 4, 'zonal': 12, 'theta': '7/20', 'D2': 0, 'two_from': 1, 'rank2': 3, 'tau_lo': None, 'tau_hi': None, 'trig_from': 7, 'mem_gb': 16.0, 'big_threads': 1, 'big_gb': 6.0, 'margins': [(5, -0.015), (8, -0.025), (9, -0.03)], 'solves_read': '', 'small_D': 4, 'small_n': 0, 'tol': 1e-08, 'gap': 2, 'gap_big': 3, 'gap_from': 10, 'mincap': 7, 'minlevel': 99, 'postcap': 8, 'sample': {}, 'tasks_per_child': 20, 'log_every': 120.0, 'redo_from': 99, 'root_mindeg': True, 'base': 7, 'thin': {7: 1.0, 8: 0.06, 9: 0.5}, 'salt': '', 'base_rec': '../rec/enum16/P35', 'solves': '../rec/enum16/solves.jsonl', 'cpu_cap': 1000000000.0, 'dry': False, 'stub': False}
+11-29 18:17:53 read 4590 solves: 2030 stored excluded patterns
+11-29 18:17:53 level 7: 816 kept states of the complete run, 816 live (q = 1.0)
+11-29 18:17:53 level 8: 105 kept states read from file
+11-29 18:17:53 level 9: 75 kept states read from file
+11-29 18:17:53 level 10: 119 kept states read from file
+11-29 18:18:03 level 11: 119 parents, 6080 extensions, 5386 contain a stored pattern, 432 candidate states, 399 candidate patterns
+11-29 18:19:52   level 11: kept 113  running 14 (11 GB)  queued {'11': 289}  solves this session 14  stored 2044  cpu-h this level 0.24, in all 29.70
+11-29 18:21:52   level 11: kept 114  running 14 (11 GB)  queued {'11': 261}  solves this session 42  stored 2071  cpu-h this level 0.75, in all 30.21
+11-29 18:23:52   level 11: kept 115  running 14 (11 GB)  queued {'11': 248}  solves this session 57  stored 2084  cpu-h this level 1.17, in all 30.63
+11-29 18:25:52   level 11: kept 116  running 14 (11 GB)  queued {'11': 236}  solves this session 70  stored 2096  cpu-h this level 1.58, in all 31.04
+11-29 18:27:52   level 11: kept 119  running 14 (11 GB)  queued {'11': 225}  solves this session 86  stored 2107  cpu-h this level 2.06, in all 31.52
+11-29 18:29:52   level 11: kept 122  running 14 (11 GB)  queued {'11': 213}  solves this session 102  stored 2119  cpu-h this level 2.55, in all 32.01
+11-29 18:31:52   level 11: kept 130  running 14 (11 GB)  queued {'11': 207}  solves this session 117  stored 2124  cpu-h this level 2.98, in all 32.44
+11-29 18:33:52   level 11: kept 138  running 14 (11 GB)  queued {'11': 196}  solves this session 134  stored 2131  cpu-h this level 3.49, in all 32.95
+11-29 18:35:52   level 11: kept 142  running 14 (11 GB)  queued {'11': 188}  solves this session 146  stored 2138  cpu-h this level 3.85, in all 33.31
+11-29 18:37:52   level 11: kept 146  running 14 (11 GB)  queued {'11': 174}  solves this session 162  stored 2149  cpu-h this level 4.34, in all 33.80
+11-29 18:39:52   level 11: kept 150  running 14 (11 GB)  queued {'11': 163}  solves this session 175  stored 2158  cpu-h this level 4.77, in all 34.23
+11-29 18:41:52   level 11: kept 154  running 14 (11 GB)  queued {'11': 153}  solves this session 189  stored 2167  cpu-h this level 5.23, in all 34.69
+11-29 18:43:52   level 11: kept 158  running 14 (11 GB)  queued {'11': 140}  solves this session 204  stored 2178  cpu-h this level 5.77, in all 35.23
+11-29 18:45:52   level 11: kept 165  running 14 (11 GB)  queued {'11': 133}  solves this session 219  stored 2184  cpu-h this level 6.20, in all 35.66
+11-29 18:47:52   level 11: kept 165  running 14 (11 GB)  queued {'11': 118}  solves this session 234  stored 2199  cpu-h this level 6.68, in all 36.14
+11-29 18:49:52   level 11: kept 173  running 14 (11 GB)  queued {'11': 111}  solves this session 252  stored 2206  cpu-h this level 7.18, in all 36.64
+11-29 18:51:52   level 11: kept 179  running 14 (11 GB)  queued {'11': 97}  solves this session 267  stored 2215  cpu-h this level 7.67, in all 37.14
+11-29 18:53:52   level 11: kept 185  running 14 (11 GB)  queued {'11': 90}  solves this session 281  stored 2222  cpu-h this level 8.10, in all 37.56
+11-29 18:55:52   level 11: kept 189  running 14 (11 GB)  queued {'11': 76}  solves this session 295  stored 2232  cpu-h this level 8.57, in all 38.03
+11-29 18:57:52   level 11: kept 191  running 14 (11 GB)  queued {'11': 62}  solves this session 312  stored 2246  cpu-h this level 9.09, in all 38.55
+11-29 18:59:52   level 11: kept 195  running 14 (11 GB)  queued {'11': 53}  solves this session 324  stored 2254  cpu-h this level 9.47, in all 38.93
+11-29 19:01:52   level 11: kept 202  running 14 (11 GB)  queued {'11': 42}  solves this session 338  stored 2261  cpu-h this level 9.93, in all 39.39
+11-29 19:03:52   level 11: kept 207  running 14 (11 GB)  queued {'11': 26}  solves this session 357  stored 2274  cpu-h this level 10.52, in all 39.98
+11-29 19:05:52   level 11: kept 212  running 14 (11 GB)  queued {'11': 17}  solves this session 371  stored 2283  cpu-h this level 10.97, in all 40.43
+11-29 19:07:52   level 11: kept 218  running 14 (11 GB)  queued {'11': 7}  solves this session 383  stored 2289  cpu-h this level 11.35, in all 40.81
+11-29 19:09:52   level 11: kept 221  running 6 (5 GB)  queued {}  solves this session 400  stored 2303  cpu-h this level 11.88, in all 41.34
+11-29 19:10:47 level 11 done: kept 223 states / 223 (graph, closed, current) / 223 patterns / 152 graphs; 406 solves, 12.056 CPU-h, wall 3173.6 s; stored patterns 2307
+11-29 19:12:14 level 12: 223 parents, 16672 extensions, 14411 contain a stored pattern, 1733 candidate states, 1729 candidate patterns
+11-29 19:12:14   level 12: kept 0  running 14 (4 GB)  queued {'12': 6, '8': 416, '9': 476}  solves this session 406  stored 2307  cpu-h this level 0.00, in all 41.52
+11-29 19:14:14   level 12: kept 0  running 14 (4 GB)  queued {'12': 12, '8': 290, '9': 604}  solves this session 513  stored 2330  cpu-h this level 0.43, in all 41.95
+11-29 19:16:14   level 12: kept 0  running 14 (4 GB)  queued {'12': 12, '8': 116, '9': 853}  solves this session 628  stored 2346  cpu-h this level 0.90, in all 42.42
+11-29 19:18:14   level 12: kept 0  running 14 (6 GB)  queued {'12': 23, '9': 948}  solves this session 733  stored 2359  cpu-h this level 1.32, in all 42.84
+11-29 19:20:14   level 12: kept 0  running 14 (6 GB)  queued {'12': 93, '9': 892}  solves this session 788  stored 2368  cpu-h this level 1.80, in all 43.32
+11-29 19:22:14   level 12: kept 0  running 14 (6 GB)  queued {'12': 170, '9': 829}  solves this session 845  stored 2382  cpu-h this level 2.27, in all 43.78
+11-29 19:24:14   level 12: kept 0  running 14 (6 GB)  queued {'12': 239, '9': 772}  solves this session 899  stored 2392  cpu-h this level 2.72, in all 44.24
+11-29 19:26:15   level 12: kept 0  running 14 (6 GB)  queued {'12': 322, '9': 689}  solves this session 955  stored 2406  cpu-h this level 3.19, in all 44.71
+11-29 19:28:15   level 12: kept 0  running 14 (6 GB)  queued {'12': 426, '9': 611}  solves this session 1010  stored 2420  cpu-h this level 3.65, in all 45.17
+11-29 19:30:15   level 12: kept 0  running 14 (6 GB)  queued {'12': 505, '9': 548}  solves this session 1068  stored 2425  cpu-h this level 4.13, in all 45.65
+11-29 19:32:15   level 12: kept 0  running 14 (6 GB)  queued {'12': 576, '9': 480}  solves this session 1125  stored 2438  cpu-h this level 4.60, in all 46.12
+11-29 19:34:15   level 12: kept 0  running 14 (6 GB)  queued {'12': 663, '9': 410}  solves this session 1182  stored 2448  cpu-h this level 5.07, in all 46.58
+11-29 19:36:15   level 12: kept 0  running 14 (6 GB)  queued {'12': 791, '9': 315}  solves this session 1240  stored 2448  cpu-h this level 5.52, in all 47.04
+11-29 19:38:15   level 12: kept 0  running 14 (6 GB)  queued {'12': 891, '9': 229}  solves this session 1297  stored 2456  cpu-h this level 5.97, in all 47.49
+11-29 19:40:15   level 12: kept 0  running 14 (6 GB)  queued {'12': 985, '9': 129}  solves this session 1360  stored 2468  cpu-h this level 6.45, in all 47.97
+11-29 19:42:15   level 12: kept 0  running 14 (6 GB)  queued {'12': 1073, '9': 43}  solves this session 1422  stored 2480  cpu-h this level 6.92, in all 48.44
+11-29 19:44:15   level 12: kept 0  running 13 (16 GB)  queued {'12': 1118}  solves this session 1473  stored 2487  cpu-h this level 7.28, in all 48.80
+11-29 19:46:15   level 12: kept 0  running 13 (16 GB)  queued {'12': 1116}  solves this session 1475  stored 2489  cpu-h this level 7.37, in all 48.89
+11-29 19:48:15   level 12: kept 1  running 13 (16 GB)  queued {'12': 1106}  solves this session 1487  stored 2499  cpu-h this level 7.99, in all 49.51
+11-29 19:50:15   level 12: kept 1  running 13 (16 GB)  queued {'12': 1100}  solves this session 1493  stored 2505  cpu-h this level 8.32, in all 49.84
+11-29 19:52:15   level 12: kept 1  running 13 (16 GB)  queued {'12': 1094}  solves this session 1499  stored 2511  cpu-h this level 8.71, in all 50.22
+11-29 19:53:14 stopping: file STOP; waiting for 13 running solves
+11-29 19:54:15   level 12: kept 3  running 7 (8 GB)  queued {'12': 1091, '9': 2}  solves this session 1508  stored 2518  cpu-h this level 9.28, in all 50.79
+11-29 19:56:15   level 12: kept 5  running 1 (1 GB)  queued {'12': 1091, '9': 3}  solves this session 1514  stored 2522  cpu-h this level 9.62, in all 51.13
+11-29 19:56:15 stopped (file STOP) with 1095 requests queued at level 12; start again to continue

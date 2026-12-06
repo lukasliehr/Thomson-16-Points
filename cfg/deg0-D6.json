@@ -1,0 +1,27 @@
+{
+ "N": 16,
+ "name": "deg0-D6",
+ "D": 6,
+ "class_sizes": [
+  1,
+  15
+ ],
+ "pair_bounds": {
+  "0,1": [
+   "-1",
+   "2/5"
+  ],
+  "1,1": [
+   "-1",
+   "19/25"
+  ]
+ },
+ "box_products": false,
+ "reference": 92.91165530254494,
+ "zonal": 12,
+ "minor_deg": 12,
+ "meta": {
+  "Estar": 92.91165530254494,
+  "note": "a point with exactly 0 contact neighbours"
+ }
+}

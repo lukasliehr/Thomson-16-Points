@@ -1,0 +1,58 @@
+E* = 92.911655302544943   gradient 3.33e-15
+inner products (value, multiplicity):
+   -0.881512674  x6   angle 151.825
+   -0.859509700  x12   angle 149.262
+   -0.775386063  x6   angle 140.840
+   -0.444997701  x12   angle 116.423
+   -0.333333333  x6   angle 109.471
+   -0.191489423  x12   angle 101.040
+   -0.165053566  x12   angle  99.500
+   +0.001915879  x12   angle  89.890
+   +0.472543779  x12   angle  61.800
+   +0.578455345  x12   angle  54.658
+   +0.608135388  x12   angle  52.545
+   +0.656898737  x6   angle  48.936
+largest gaps of the sorted inner products (gap, below, above, number of pairs below): [(np.float64(0.4706), np.float64(0.0019), np.float64(0.4725), 42), (np.float64(0.3304), np.float64(-0.7754), np.float64(-0.445), 96), (np.float64(0.167), np.float64(-0.1651), np.float64(0.0019), 54), (np.float64(0.1418), np.float64(-0.3333), np.float64(-0.1915), 78)]
+Hessian eigenvalues (32): [-0.       0.       0.       0.32892  0.32892  0.32892  0.3917   1.08647  1.08647  2.01792  2.01792  2.01792  3.87983  3.87983  3.87983  7.23889  7.23889  7.391    7.391    7.391    9.60796  9.60796
+  9.60796 10.42201 10.42201 10.42201 10.76943 10.76943 12.6727  12.6727  12.6727  13.97456]
+potentials U_i: [11.643847 11.643847 11.524287 11.524287 11.524287 11.643847 11.643847 11.643847 11.643847 11.643847 11.643847 11.643847 11.643847 11.643847 11.524287 11.643847]  sum/2 = 92.91165530254494
+theta=0.3: edges 42, degrees [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 6, 6, 6, 6], |Aut(graph)| = 24
+theta=0.35: edges 42, degrees [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 6, 6, 6, 6], |Aut(graph)| = 24
+theta=0.4: edges 42, degrees [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 6, 6, 6, 6], |Aut(graph)| = 24
+hubs (degree 6): [ 2  3  4 14]  hub-hub inner products: [-0.333333 -0.333333 -0.333333 -0.333333 -0.333333 -0.333333]
+graph automorphisms 24, of which symmetries of the Gram matrix 12
+   other graph automorphisms: sup-distance of the relabelled Gram matrix to G*: [0.166969]
+min_y V(y) = 14.219711; local minima of V: [14.219711 14.33774  14.553415]
+stationary_010.npy: 10 configurations
+     0: E-E* = +0.000000 grad 3.1e-15 index 0 lowest ev [-0.      0.      0.      0.3289  0.3289] edges(0.35) 42 degrees 5555555555556666 tmax 0.6569 tmin -0.8815 d*(X*) 0.0000
+     1: E-E* = +0.002515 grad 1.8e-15 index 1 lowest ev [-0.2005  0.      0.      0.      0.4353] edges(0.35) 42 degrees 5555555555556666 tmax 0.6648 tmin -0.8610 d*(X*) 0.0857
+     2: E-E* = +0.007925 grad 1.5e-15 index 1 lowest ev [-0.2281 -0.     -0.      0.      0.2479] edges(0.35) 39 degrees 4445555555555556 tmax 0.6379 tmin -0.9097 d*(X*) 0.2457
+     3: E-E* = +0.008699 grad 2.0e-15 index 0 lowest ev [-0.      0.      0.      0.1998  0.1998] edges(0.35) 40 degrees 5555555555555555 tmax 0.6411 tmin -0.9227 d*(X*) 0.4517
+     4: E-E* = +0.011585 grad 2.4e-15 index 1 lowest ev [-0.1773 -0.     -0.      0.      0.0444] edges(0.35) 38 degrees 4444555555555555 tmax 0.6593 tmin -0.9147 d*(X*) 0.2982
+     5: E-E* = +0.011789 grad 2.2e-15 index 2 lowest ev [-0.1434 -0.0508 -0.      0.      0.    ] edges(0.35) 39 degrees 4455555555555555 tmax 0.6524 tmin -0.9135 d*(X*) 0.3621
+     6: E-E* = +0.033030 grad 2.0e-15 index 2 lowest ev [-0.4069 -0.3181 -0.      0.      0.    ] edges(0.35) 38 degrees 4444555555555555 tmax 0.6809 tmin -0.9179 d*(X*) 0.4074
+     7: E-E* = +0.075197 grad 3.6e-15 index 1 lowest ev [-0.6485 -0.      0.      0.      0.0003] edges(0.35) 40 degrees 4455555555555566 tmax 0.6910 tmin -1.0000 d*(X*) 0.4518
+     8: E-E* = +0.075324 grad 2.2e-15 index 2 lowest ev [-0.6488 -0.0078 -0.     -0.     -0.    ] edges(0.35) 38 degrees 4444555555555555 tmax 0.6883 tmin -0.9999 d*(X*) 0.3419
+     9: E-E* = +0.076841 grad 2.9e-15 index 3 lowest ev [-0.631  -0.0988 -0.0485 -0.     -0.    ] edges(0.35) 38 degrees 4444445555555566 tmax 0.6736 tmin -0.9737 d*(X*) 0.4498
+saddle_S.npy: 1 configurations
+     0: E-E* = +0.002515 grad 1.8e-15 index 1 lowest ev [-0.2005  0.      0.      0.      0.4353] edges(0.35) 42 degrees 5555555555556666 tmax 0.6648 tmin -0.8610 d*(X*) 0.0857
+other_minima.npy: 2 configurations
+     0: E-E* = +0.000000 grad 4.5e-07 index 0 lowest ev [-0.      0.      0.      0.3289  0.3289] edges(0.35) 42 degrees 5555555555556666 tmax 0.6569 tmin -0.8815 d*(X*) 0.0000
+     1: E-E* = +0.008699 grad 4.1e-07 index 0 lowest ev [-0.      0.      0.      0.1998  0.1998] edges(0.35) 40 degrees 5555555555555555 tmax 0.6411 tmin -0.9227 d*(X*) 0.4517
+stationary_low.npy: 43 configurations
+     0: E-E* = +0.000000 grad 3.1e-15 index 0 lowest ev [-0.      0.      0.      0.3289  0.3289] edges(0.35) 42 degrees 5555555555556666 tmax 0.6569 tmin -0.8815 d*(X*) 0.0000
+     1: E-E* = +0.002515 grad 1.8e-15 index 1 lowest ev [-0.2005  0.      0.      0.      0.4353] edges(0.35) 42 degrees 5555555555556666 tmax 0.6648 tmin -0.8610 d*(X*) 0.0857
+     2: E-E* = +0.007925 grad 1.5e-15 index 1 lowest ev [-0.2281 -0.     -0.      0.      0.2479] edges(0.35) 39 degrees 4445555555555556 tmax 0.6379 tmin -0.9097 d*(X*) 0.2457
+     3: E-E* = +0.008699 grad 2.0e-15 index 0 lowest ev [-0.      0.      0.      0.1998  0.1998] edges(0.35) 40 degrees 5555555555555555 tmax 0.6411 tmin -0.9227 d*(X*) 0.4517
+     4: E-E* = +0.011585 grad 2.4e-15 index 1 lowest ev [-0.1773 -0.     -0.      0.      0.0444] edges(0.35) 38 degrees 4444555555555555 tmax 0.6593 tmin -0.9147 d*(X*) 0.2982
+     5: E-E* = +0.011789 grad 2.2e-15 index 2 lowest ev [-0.1434 -0.0508 -0.      0.      0.    ] edges(0.35) 39 degrees 4455555555555555 tmax 0.6524 tmin -0.9135 d*(X*) 0.3621
+     6: E-E* = +0.033030 grad 2.0e-15 index 2 lowest ev [-0.4069 -0.3181 -0.      0.      0.    ] edges(0.35) 38 degrees 4444555555555555 tmax 0.6809 tmin -0.9179 d*(X*) 0.4074
+     7: E-E* = +0.075197 grad 3.6e-15 index 1 lowest ev [-0.6485 -0.      0.      0.      0.0003] edges(0.35) 40 degrees 4455555555555566 tmax 0.6910 tmin -1.0000 d*(X*) 0.4518
+     8: E-E* = +0.075324 grad 2.2e-15 index 2 lowest ev [-0.6488 -0.0078 -0.     -0.     -0.    ] edges(0.35) 38 degrees 4444555555555555 tmax 0.6883 tmin -0.9999 d*(X*) 0.3419
+     9: E-E* = +0.076841 grad 2.9e-15 index 3 lowest ev [-0.631  -0.0988 -0.0485 -0.     -0.    ] edges(0.35) 38 degrees 4444445555555566 tmax 0.6736 tmin -0.9737 d*(X*) 0.4498
+    10: E-E* = +0.123974 grad 1.8e-15 index 3 lowest ev [-0.8313 -0.689  -0.0455 -0.     -0.    ] edges(0.35) 37 degrees 3444445555555556 tmax 0.6892 tmin -0.9885 d*(X*) 0.5196
+    11: E-E* = +0.139862 grad 1.8e-15 index 2 lowest ev [-1.2427 -1.2427  0.      0.      0.    ] edges(0.35) 35 degrees 4444444444555555 tmax 0.6691 tmin -0.8765 d*(X*) 0.5787
+second minimum: E - E* = 0.008698660, lowest ev [-0.      -0.       0.       0.19981  0.19981  0.45479], edges 40, degrees [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5], |Aut| 16, tmax 0.6411, tmin -0.9227, d*(X*) = 0.4517
+   largest gaps: [(np.float64(0.3746), np.float64(-0.7184), np.float64(-0.3438), 92), (np.float64(0.2224), np.float64(0.2312), np.float64(0.4536), 40), (np.float64(0.193), np.float64(-0.1543), np.float64(0.0387), 52)]
+   symmetries of its Gram matrix: 16  isomorphic to the graph of X*: False
+   potentials: [11.58757 11.58757 11.58757 11.58757 11.58757 11.58757 11.58757 11.58757 11.64251 11.64251 11.64251 11.64251 11.64251 11.64251 11.64251 11.64251]  hole: 13.95285

@@ -1,0 +1,69 @@
+{
+ "name": "ext8-010",
+ "config": "../cfg/ext8-010.json",
+ "overrides": [
+  "D=4",
+  "zonal=12",
+  "minor_deg=12"
+ ],
+ "out": "work/ext8-010.cert.json",
+ "status": "NumericalError",
+ "float_bound": 436.91097850352526,
+ "reference": 92.91165530254494,
+ "float_bound_minus_reference": 343.9993232009803,
+ "residual_max_solver": 0.022692024693640178,
+ "refine": [
+  {
+   "iteration": 0,
+   "residual_max": 0.022692024693299118,
+   "residual_l1": 5.640283332556173,
+   "objective": 436.910978525877,
+   "step_s": 1.37,
+   "ridge": 1e-12
+  },
+  {
+   "iteration": 1,
+   "residual_max": 6.386677398495522e-06,
+   "residual_l1": 0.00031673450347204714,
+   "objective": 436.5037130191922,
+   "step_s": 1.35,
+   "ridge": 1e-12
+  },
+  {
+   "iteration": 2,
+   "residual_max": 7.450580596923828e-09,
+   "residual_l1": 3.282550041428372e-07,
+   "objective": 436.5037174895406,
+   "step_s": 1.35,
+   "ridge": 1e-12
+  },
+  {
+   "iteration": 3,
+   "residual_max": 4.6566128730773926e-09,
+   "residual_l1": 2.8118452359924884e-07,
+   "objective": 436.5037174895406,
+   "step_s": 1.35,
+   "ridge": 1e-12
+  },
+  {
+   "iteration": 4,
+   "residual_max": 5.587935447692871e-09,
+   "residual_l1": 2.452255297744453e-07,
+   "objective": 436.5037174895406
+  }
+ ],
+ "bits": 60,
+ "integers": 52088,
+ "file_bytes": 1158112,
+ "equations": 5976,
+ "psd_blocks": 1174,
+ "psd_scalars": 28262,
+ "seconds": {
+  "build_and_solve": 8.66,
+  "solve": 7.99,
+  "refine": 5.47,
+  "round_and_write": 0.02
+ },
+ "maxrss_mb": 1120.3,
+ "date_utc": "2026-11-29T17:04:59Z"
+}

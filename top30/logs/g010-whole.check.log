@@ -1,0 +1,15 @@
+certificate ../top30/cert/g010-whole.cert.json.gz
+  sha256 abeac04ead45e09db50e470ffd6fcb51fa53e5b1fe34fd1a6d754555be11ff47
+  name g010-whole; 16 points in 16 classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]; 120 pair types, 560 triple types
+  arithmetic: gmpy2.mpq 2.3.2; checker sha256 3bef06c3ffa64e29ff996b15da5734f125512fa75f81bbc1eb62890bef19e058
+  no added polynomials: the bound is a bound for the energy E
+  cell compared with ../top30/cfg/g010-whole.json (g010-whole): class sizes and intervals equal; added polynomials differ by at most 0.000e+00 in a coefficient
+  cell file sha256 07593d71540f1e998bdd842d34b2df5ff094896108c10102589685a79d63ca38
+  sum of the constants of the triple types      93.377779551924216   (non-constant parts absorbed: 1.904799e-05, largest 3.995113e-08)
+  minus rooted diagonal terms                   0.002449354170326
+  minus two-point terms (trace)                 0.458172478423252
+  minus minorant corrections                    0.000003748135219   (largest eps 4.334320e-08)
+CERTIFIED LOWER BOUND  B >= 92.917153971195421
+  upper 92911655303/1000000000:  upper - B <= -0.005498668195421926  (-5.498668e-03)
+  target 92911655303/1000000000:  B - target >= 0.005498668195421926  (5.498668e-03)   B > target: PROVED
+  time: read 0.5 s, check 1.5 s; peak memory 90 MB

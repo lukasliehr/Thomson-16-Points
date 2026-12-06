@@ -1,0 +1,66 @@
+\subsection{An exact tetrahedral stationary field}
+\label{sec:N16-degree-five-field}
+
+The tetrahedral sign and cyclic symmetries force the third and fifth Cartesian
+moments of any invariant configuration to have the form
+\[
+ S_3(x)=6M x_1x_2x_3,\qquad
+ S_5(x)=\frac{20}{3}M x_1x_2x_3
+ (x_1^2+x_2^2+x_3^2),
+\]
+where $M=\sum_z z_1z_2z_3$.  The checker constructs the four fixed vertices
+and the twelve signed cyclic images of $(a,b,c)$ symbolically, and derives
+these formulas after reducing by $a^2+b^2+c^2=1$.  Hence, on the unit sphere,
+$S_5=(10/9)S_3$.  Since
+$W_{t^m}=\nabla_{\mathbb S^2}S_{m+1}/(m+1)$, this gives the exact identity
+\[
+ W_{t^4}=\frac23 W_{t^2},\qquad
+ W_{t^4-(2/3)t^2}=0.
+\]
+This is a tangential identity, not an assertion that the Euclidean gradient
+vanishes.  With
+\[
+ F=S_5/5-2S_3/9,
+ \qquad
+ \Pi_i=(x_1^2+x_2^2+x_3^2)\,\partial_iF
+       -x_i\,x\cdot\nabla F,
+\]
+the checker verifies that each $\Pi_i$ reduces to zero modulo both
+$a^2+b^2+c^2-1$ and $x_1^2+x_2^2+x_3^2-1$, while $\nabla F$ is not the zero
+polynomial.  Thus the identity holds throughout the invariant family, and
+the candidate value and both parameter derivatives of the associated
+stationary columns vanish.
+
+For an anchored pair put
+$A=g(u)(v-ut)+g(v)(u-vt)$ with $g(t)=t^4-(2/3)t^2$.  The Gram determinant
+identities
+\[
+ \Gamma=(1-u^2)(1-t^2)-(v-ut)^2
+        =(1-v^2)(1-t^2)-(u-vt)^2
+\]
+convert the one-variable speed bound into $|A|\le 1/5$ on the Gram domain.
+The exact checker
+\path{cases/N16/proofs/degree5_field.report.json} verifies the split
+$P=1/10+A/2$, $Q=1/10-A/2$ and the rational Bernstein cover
+\[
+ 1/100-t^4(t^2-2/3)^2(1-t^2)>0\quad (0\le t^2\le1).
+\]
+Thus the two signed scalar bounds use nonnegative geometric factors.  The
+checker derives the distance-variable Coulomb identity from
+$d=2(1-t)$, namely $d\phi'(t)=\phi(t)$ for
+$\phi(t)=d^{-1/2}$.  If $L\leq\phi'\leq U$ and $P,Q\geq0$, it verifies the
+signed decompositions
+\[
+ UP-LQ=\phi'A+(U-\phi')P+(\phi'-L)Q,
+ \qquad
+ UQ-LP=-\phi'A+(U-\phi')Q+(\phi'-L)P.
+\]
+The anchor factors satisfy the analogous identities with
+$A$ replaced by $g(u)(1-u^2)=hp-hq$.  These are signed aggregate identities,
+not pointwise nonnegativity assertions for the columns themselves.  The
+twelve interior contact values are paired with one endpoint condition, giving
+$25$ Hermite conditions and degree $24$ envelopes.  The degree-six split
+factors therefore give total degree $30=2\cdot15$.  The checker certifies this
+contact count and degree budget; the envelope remainder signs remain part of
+the separate envelope-preparation check.  This is an exact analytic reduction
+for a future certificate; it does not prove global optimality.

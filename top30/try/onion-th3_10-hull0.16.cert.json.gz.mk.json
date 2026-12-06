@@ -1,0 +1,39 @@
+{
+ "name": "onion-th3_10-hull0.16",
+ "config": "../top30/cfg/onion-th3_10-hull0.16.json",
+ "out": "../top30/try/onion-th3_10-hull0.16.cert.json.gz",
+ "solver": "clarabel 0.11.1",
+ "status": "NumericalError",
+ "iterations": 27,
+ "reference": 92.91165530254494,
+ "moment_side_minus_reference": -0.004307261193673639,
+ "certificate_side_minus_reference": -0.0043097998186567565,
+ "r_prim": 1.3063046462848899e-09,
+ "r_dual": 9.700416531193194e-09,
+ "refine": [
+  {
+   "iteration": 0,
+   "residual_max": 4.705973921659279e-07,
+   "residual_l1": 2.9448267469265936e-05,
+   "objective": 92.90734550272633
+  }
+ ],
+ "after_repair_minus_reference": -0.004309799818614124,
+ "sharp": false,
+ "group_order": 24,
+ "equations_full": 51000,
+ "equations_reduced": 2442,
+ "psd_blocks_full": 4796,
+ "psd_blocks_kept": 294,
+ "bits": 60,
+ "integers": 708608,
+ "file_bytes": 4492208,
+ "seconds": {
+  "build_and_reduce": 58.49,
+  "solve": 50.99,
+  "refine": 0.03,
+  "expand_round_write": 1.37
+ },
+ "maxrss_mb": 1294.2,
+ "date_utc": "2026-12-01T07:36:00Z"
+}

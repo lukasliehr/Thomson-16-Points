@@ -1,0 +1,15 @@
+certificate ../top30/cert/g004-q_2_5_1_0_u-c10_15a.cert.json.gz
+  sha256 e66f9ba3831dacb25099a926569d2831763aefb5b15860edd727aefb3d635066
+  name g004-q_2_5_1_0_u-c10_15a; 16 points in 16 classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]; 120 pair types, 560 triple types
+  arithmetic: gmpy2.mpq 2.3.2; checker sha256 3bef06c3ffa64e29ff996b15da5734f125512fa75f81bbc1eb62890bef19e058
+  no added polynomials: the bound is a bound for the energy E
+  cell compared with ../top30/cfg/g004-q_2_5_1_0_u-c10_15a.json (g004-q_2_5_1_0_u-c10_15a): class sizes and intervals equal; added polynomials differ by at most 0.000e+00 in a coefficient
+  cell file sha256 573728cefa69a2629e3e56c5651e5310d503e3126732565231857ae3b612c83f
+  sum of the constants of the triple types      93.423064211609274   (non-constant parts absorbed: 2.039093e-05, largest 7.385049e-08)
+  minus rooted diagonal terms                   0.002275120335310
+  minus two-point terms (trace)                 0.503489734672373
+  minus minorant corrections                    0.000004938664639   (largest eps 8.295309e-08)
+CERTIFIED LOWER BOUND  B >= 92.917294417936953
+  upper 92911655303/1000000000:  upper - B <= -0.005639114936953287  (-5.639115e-03)
+  target 92911655303/1000000000:  B - target >= 0.005639114936953287  (5.639115e-03)   B > target: PROVED
+  time: read 0.5 s, check 1.7 s; peak memory 89 MB

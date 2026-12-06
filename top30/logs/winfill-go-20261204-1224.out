@@ -1,0 +1,4 @@
+level 11: 9967 requests of degree 4 queued, falling by 21.2 a minute: about 7.8 h left; the account holds 38 GiB
+starting: wchain.sh 104 4 +0 +270 onion-th3_10-torn0-p0_1-q7_9-r0.03 g002-q_2_5_8_3_u
+starting: wchain.sh 104 4 +0 +270 g002-q_2_5_8_2_u onion-th3_10-torn0-p0_7-q0_6-r0.03
+starting: wchain.sh 104 4 +0 +270 onion-th3_10-torn0-p0_1-q8_9-r0.03 g002-q_2_5_8_4_u

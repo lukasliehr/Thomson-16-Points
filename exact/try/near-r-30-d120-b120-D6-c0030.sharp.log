@@ -1,0 +1,17 @@
+   group of order 12; 49560 equations in 4182 orbits; 432 of 4784 PSD blocks; 986 of 11600 free columns
+near-r-30-d120-b120-D6-c0030: clarabel 0.11.1 status NumericalError, 36 iterations, 0.0 s; moment side +2.237e-05, certificate side +2.234e-05 (minus reference)
+   sharp: centre of the penalty as a configuration, largest error of its Gram matrix 9.44e-16; its energy minus the reference +0.000e+00
+   sharp: 438 vectors in 432 of 432 blocks
+   refine 0: max |residual| 7.338e-04, sum 6.411e-03, objective 92.911677661075
+   refine 1: max |residual| 7.072e-07, sum 1.455e-05, objective 92.911655301731
+   refine 2: max |residual| 3.879e-10, sum 3.528e-08, objective 92.911655302543
+   refine 3: max |residual| 1.908e-14, sum 1.208e-12, objective 92.911655302545
+   refine 4: max |residual| 1.055e-14, sum 7.680e-14, objective 92.911655302545
+   refine 5: max |residual| 7.550e-15, sum 5.002e-14, objective 92.911655302545
+   refine 6: max |residual| 6.550e-15, sum 4.317e-14, objective 92.911655302545
+   refine 7: max |residual| 7.272e-15, sum 4.242e-14, objective 92.911655302545
+   refine 8: max |residual| 4.663e-15, sum 4.041e-14, objective 92.911655302545
+   refine 9: max |residual| 6.828e-15, sum 4.187e-14, objective 92.911655302545
+   refine 10: max |residual| 5.940e-15, sum 3.655e-14, objective 92.911655302545
+   expanded to 4784 PSD blocks (224 with a stabilizer) and 1680 shares
+written try/near-r-30-d120-b120-D6-c0030.sharp.cert.json.gz: 675489 integers, 4990473 bytes; build 15.4 s, solve 0.0 s, refine 8.9 s, expand and write 0.8 s, peak 1931 MB; after repair +0.000e+00 (minus reference)

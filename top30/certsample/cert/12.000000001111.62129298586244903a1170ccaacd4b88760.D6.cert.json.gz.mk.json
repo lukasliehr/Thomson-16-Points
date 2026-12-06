@@ -1,0 +1,26 @@
+{
+ "name": "12.000000001111.62129298586244903a1170ccaacd4b88760",
+ "config": "/home/lukas/Extrapolation/N16/top30/certsample/cfg/12.000000001111.62129298586244903a1170ccaacd4b88760.D6.json",
+ "overrides": [],
+ "out": "/home/lukas/Extrapolation/N16/top30/certsample/cert/12.000000001111.62129298586244903a1170ccaacd4b88760.D6.cert.json.gz",
+ "status": "loaded",
+ "float_bound": 92.93176548455199,
+ "reference": 92.91165530254494,
+ "float_bound_minus_reference": 0.02011018200704484,
+ "residual_max_solver": 8.766620153855681e-08,
+ "refine": [],
+ "bits": 60,
+ "integers": 383281,
+ "file_bytes": 2968743,
+ "equations": 27723,
+ "psd_blocks": 2614,
+ "psd_scalars": 202926,
+ "seconds": {
+  "build_and_solve": 18.78,
+  "solve": 0.0,
+  "refine": 0.14,
+  "round_and_write": 0.63
+ },
+ "maxrss_mb": 392.7,
+ "date_utc": "2026-12-01T08:04:34Z"
+}

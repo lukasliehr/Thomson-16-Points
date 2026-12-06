@@ -1,0 +1,9 @@
+../../top30/cert/onion-th3_10-b25_W-p0_1-hi-near-0.03.cert.json.gz: N = 16, classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]; checker's B = 92.922737230523310   [5.9 s]
+A  560 triple types x 3 points: max |P_T(statement) - P_T(checker)| = 4.441e-16 (values up to 2.168e+00);  120 pair types: max |K(statement) - K(checker)| = 6.661e-16 (values up to 1.440e+00)   [10.0 s]
+B  configuration 0: pair side +3.273090807021e+05 (checker's K: +3.273090807021e+05); triple side +3.273090807021e+05 (checker's P_T: +3.273090807021e+05); relative differences 1.42e-15, 1.60e-15; parts: sos 3.033555e+05 W 2.389417e+04 two-point double sum 1.274538e-01 (>= 0: True) trace 1.596292e-01   [10.1 s]
+B  configuration 1: pair side +8.003209323464e+05 (checker's K: +8.003209323464e+05); triple side +8.003209323464e+05 (checker's P_T: +8.003209323464e+05); relative differences 1.31e-15, 1.16e-15; parts: sos 7.438389e+05 W 5.647101e+04 two-point double sum 4.412361e-01 (>= 0: True) trace 1.596292e-01   [10.2 s]
+B  configuration 2: pair side +6.859612271066e+05 (checker's K: +6.859612271066e+05); triple side +6.859612271066e+05 (checker's P_T: +6.859612271066e+05); relative differences 1.70e-16, 1.70e-16; parts: sos 6.360560e+05 W 4.988245e+04 two-point double sum 3.705321e-01 (>= 0: True) trace 1.596292e-01   [10.3 s]
+C  560 triple types at 8 nodes: max |c_T - checker's c_T| = 1.599e-14; largest coefficient with an index 7: 1.513e-15
+   eps: max |eps - checker's eps| = 2.071e-15; largest coefficient in the top quarter of 64: 1.177e-16
+   rooted diagonal 0.002358941436381 (checker 0.002358941436381);  two-point trace 0.159629160110982 (checker 0.159629160110982);  minorant 6.029e-06 (checker 6.029e-06)
+   B recomputed in floating point: 92.9227372305224;  checker: 92.9227372305233;  difference -8.669e-13   [34.8 s]

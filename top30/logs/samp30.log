@@ -1,0 +1,19 @@
+level 0.010: 3 starts, 4 graphs at this level, 4 in all (4 s)
+level 0.020: 6 starts, 16 graphs at this level, 16 in all (5 s)
+level 0.030: 6 starts, 19 graphs at this level, 19 in all (4 s)
+level 0.050: 7 starts, 27 graphs at this level, 27 in all (5 s)
+level 0.080: 7 starts, 73 graphs at this level, 73 in all (5 s)
+level 0.120: 10 starts, 128 graphs at this level, 130 in all (5 s)
+least energies of 130 cells (2 s)
+   graphs whose cell has a least energy within 0.005 of E*: 1
+   graphs whose cell has a least energy within 0.010 of E*: 8
+   graphs whose cell has a least energy within 0.020 of E*: 29
+   graphs whose cell has a least energy within 0.030 of E*: 72
+   graphs whose cell has a least energy within 0.040 of E*: 112
+   graphs whose cell has a least energy within 0.050 of E*: 127
+   graphs whose cell has a least energy within 0.060 of E*: 130
+   graphs whose cell has a least energy within 0.080 of E*: 130
+   graphs whose cell has a least energy within 0.100 of E*: 130
+   graphs whose cell has a least energy within 0.120 of E*: 130
+   graphs whose cell has a least energy within 0.150 of E*: 130
+   lowest: 0.0000 0.0067 0.0070 0.0071 0.0087 0.0092 0.0094 0.0100 0.0107 0.0111 0.0111 0.0111 0.0113 0.0113 0.0113 0.0116 0.0117 0.0117 0.0137 0.0141 0.0143 0.0144 0.0145 0.0153 0.0160 0.0190 0.0195 0.0196 0.0197 0.0204

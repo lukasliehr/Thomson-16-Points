@@ -1,0 +1,7 @@
+cell: sizes [1, 1, 1, 1, 1, 1, 1, 1, 8], 93 triple types, 3690 unknowns
+   {"round": 0, "rows": 58880, "why": "maxit", "val": 0.0120792, "val_after": -0.3667022, "worst": -0.0011846, "nadd": 7246, "steps": 150, "solve_s": 181.9, "check_s": 0.7}
+   {"round": 1, "rows": 62198, "why": "maxit", "val": -0.0073472, "val_after": -0.14099, "worst": -0.0015213, "nadd": 3318, "steps": 150, "solve_s": 170.3, "check_s": 0.6}
+   {"round": 2, "rows": 63593, "why": "maxit", "val": -0.0132825, "val_after": -0.0723213, "worst": -0.0004889, "nadd": 1395, "steps": 150, "solve_s": 165.1, "check_s": 0.7}
+   {"round": 3, "rows": 64484, "why": "maxit", "val": -0.0152565, "val_after": -0.0973884, "worst": -0.0005423, "nadd": 891, "steps": 150, "solve_s": 159.7, "check_s": 0.6}
+   {"round": 4, "rows": 64653, "why": "maxit", "val": -0.0412429, "val_after": -0.0687731, "worst": -0.0002572, "nadd": 169, "steps": 150, "solve_s": 149.1, "check_s": 0.6}
+RESULT 8.00000111.aa2150c164d3bc69 K=8: Barrier:maxit, value - E* = -0.068773, safe -0.071756, 5 rounds, 750 Newton steps, 64653 rows, 830 s

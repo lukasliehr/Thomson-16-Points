@@ -1,0 +1,30 @@
+{
+ "name": "ext8-010",
+ "config": "../cfg/ext8-010.json",
+ "overrides": [
+  "D=4",
+  "zonal=12",
+  "minor_deg=12"
+ ],
+ "out": "work/ext8-010.norepair.cert.json",
+ "status": "NumericalError",
+ "float_bound": 436.91097850352526,
+ "reference": 92.91165530254494,
+ "float_bound_minus_reference": 343.9993232009803,
+ "residual_max_solver": 0.022692024693640178,
+ "refine": [],
+ "bits": 60,
+ "integers": 52088,
+ "file_bytes": 1158110,
+ "equations": 5976,
+ "psd_blocks": 1174,
+ "psd_scalars": 28262,
+ "seconds": {
+  "build_and_solve": 8.59,
+  "solve": 7.92,
+  "refine": 0.03,
+  "round_and_write": 0.03
+ },
+ "maxrss_mb": 384.6,
+ "date_utc": "2026-11-29T17:05:08Z"
+}

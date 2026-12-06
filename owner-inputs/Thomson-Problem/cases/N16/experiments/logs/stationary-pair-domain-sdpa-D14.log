@@ -1,0 +1,318 @@
+Compact native SDP 861 constraints, 42120 upper entries each, 83435 matrix coordinates
+Trace elimination constant 3.588547338196588e-05 rhs_scale 10000.0 stopping_tolerance 1e-10 max_iterations 60
+Scalar conditioning [{"name": "stationary-constant--1", "before": 0.006622515833797675, "factor": 1.0}, {"name": "W[cutoff|odd]", "before": 0.003473073893387612, "factor": 1.0}, {"name": "W[cutoff-det|odd]", "before": 0.0043268134136241095, "factor": 1.0}] rhs_scale 10000.0
+Released original coefficient matrices during native solve: 291470400 bytes
+SDPA start at [Sun Sep 20 18:11:11 2026]
+NumThreads  is set as 2
+Schur computation : DENSE 
+Converted to SDPA internal data / Starting SDPA main loop
+   mu      thetaP  thetaD  objP      objD      alphaP  alphaD  beta 
+ 0 1.0e+00 1.0e+00 1.0e+00 -0.00e+00 -1.00e+00 4.8e-02 1.2e-01 3.00e-01
+ 1 1.1e+00 9.5e-01 8.8e-01 +1.39e+02 -1.29e+00 2.9e-01 1.0e+00 3.00e-01
+ 2 1.8e+00 6.7e-01 9.4e-16 +2.78e+02 -2.71e+00 6.3e-01 6.3e-01 3.00e-01
+ 3 9.0e-01 2.5e-01 2.4e-15 +8.31e+01 -3.91e+00 6.4e-01 6.4e-01 3.00e-01
+ 4 4.5e-01 8.8e-02 1.8e-15 +2.42e+01 -5.43e+00 6.5e-01 6.5e-01 3.00e-01
+ 5 2.2e-01 3.1e-02 2.6e-15 +6.94e+00 -7.26e+00 6.7e-01 6.7e-01 3.00e-01
+ 6 1.0e-01 1.0e-02 2.3e-15 +1.92e+00 -9.20e+00 6.6e-01 6.6e-01 3.00e-01
+ 7 5.3e-02 3.5e-03 2.5e-15 +6.37e-01 -1.02e+01 6.6e-01 6.4e-01 3.00e-01
+ 8 2.7e-02 1.2e-03 2.4e-15 +2.68e-01 -9.38e+00 6.3e-01 5.9e-01 3.00e-01
+ 9 1.5e-02 4.3e-04 2.3e-15 +1.75e-01 -7.59e+00 5.1e-01 7.3e-01 3.00e-01
+10 8.3e-03 2.1e-04 1.7e-15 +1.28e-01 -4.87e+00 5.0e-01 6.8e-01 3.00e-01
+11 4.6e-03 1.1e-04 1.4e-15 +4.12e-02 -2.98e+00 5.4e-01 6.8e-01 3.00e-01
+12 2.5e-03 5.0e-05 9.4e-16 -6.70e-02 -1.78e+00 6.0e-01 6.9e-01 3.00e-01
+13 1.3e-03 2.0e-05 1.1e-15 -1.69e-01 -1.11e+00 6.1e-01 6.8e-01 3.00e-01
+14 7.0e-04 7.9e-06 2.8e-15 -2.41e-01 -7.59e-01 5.7e-01 6.1e-01 3.00e-01
+15 4.1e-04 3.4e-06 1.1e-14 -2.88e-01 -5.95e-01 4.9e-01 5.1e-01 3.00e-01
+16 2.6e-04 1.7e-06 2.1e-14 -3.18e-01 -5.17e-01 5.4e-01 5.4e-01 3.00e-01
+17 1.6e-04 7.9e-07 3.3e-14 -3.45e-01 -4.70e-01 5.0e-01 4.7e-01 3.00e-01
+18 1.1e-04 4.0e-07 4.9e-14 -3.64e-01 -4.46e-01 5.3e-01 5.7e-01 3.00e-01
+19 6.6e-05 1.8e-07 1.3e-13 -3.78e-01 -4.29e-01 5.8e-01 5.8e-01 3.00e-01
+20 3.9e-05 7.8e-08 1.4e-13 -3.89e-01 -4.20e-01 6.1e-01 6.1e-01 3.00e-01
+21 2.2e-05 3.1e-08 3.2e-13 -3.96e-01 -4.14e-01 5.2e-01 6.0e-01 3.00e-01
+22 1.4e-05 1.5e-08 4.9e-13 -4.00e-01 -4.10e-01 4.5e-01 6.5e-01 3.00e-01
+23 8.5e-06 8.0e-09 5.0e-13 -4.01e-01 -4.08e-01 5.7e-01 4.8e-01 3.00e-01
+24 5.4e-06 3.4e-09 3.8e-13 -4.03e-01 -4.07e-01 4.8e-01 6.7e-01 3.00e-01
+25 3.2e-06 1.8e-09 9.6e-13 -4.04e-01 -4.06e-01 4.5e-01 5.5e-01 3.00e-01
+26 2.1e-06 9.8e-10 1.2e-12 -4.04e-01 -4.06e-01 4.2e-01 4.7e-01 3.00e-01
+27 1.4e-06 5.6e-10 2.3e-12 -4.04e-01 -4.05e-01 4.4e-01 4.5e-01 3.00e-01
+28 9.8e-07 3.2e-10 3.7e-12 -4.04e-01 -4.05e-01 4.6e-01 5.0e-01 3.00e-01
+29 6.5e-07 1.7e-10 3.1e-12 -4.04e-01 -4.05e-01 5.1e-01 5.4e-01 3.00e-01
+30 4.1e-07 8.4e-11 7.0e-12 -4.05e-01 -4.05e-01 6.0e-01 5.9e-01 1.00e-01
+31 1.9e-07 8.4e-11 1.5e-11 -4.05e-01 -4.05e-01 6.9e-01 7.8e-01 3.00e-01
+32 9.0e-08 8.4e-11 8.2e-12 -4.05e-01 -4.05e-01 6.9e-01 7.1e-01 1.00e-01
+33 3.3e-08 8.4e-11 2.0e-11 -4.05e-01 -4.05e-01 7.5e-01 8.1e-01 3.00e-01
+34 1.5e-08 8.4e-11 2.4e-11 -4.05e-01 -4.05e-01 7.8e-01 8.6e-01 3.00e-01
+35 5.9e-09 8.4e-11 3.4e-11 -4.05e-01 -4.05e-01 8.2e-01 9.1e-01 3.00e-01
+36 2.2e-09 8.4e-11 1.1e-11 -4.05e-01 -4.05e-01 8.6e-01 9.7e-01 3.00e-01
+37 7.4e-10 8.4e-11 2.5e-11 -4.05e-01 -4.05e-01 8.8e-01 1.0e+00 3.00e-01
+38 2.3e-10 8.4e-11 4.7e-11 -4.05e-01 -4.05e-01 8.9e-01 1.0e+00 3.00e-01
+39 7.2e-11 8.4e-11 7.1e-11 -4.05e-01 -4.05e-01 9.0e-01 1.0e+00 3.00e-01
+40 2.3e-11 8.4e-11 2.3e-11 -4.05e-01 -4.05e-01 9.1e-01 1.0e+00 3.00e-01
+41 7.0e-12 8.4e-11 5.1e-11 -4.05e-01 -4.05e-01 9.2e-01 1.0e+00 3.00e-01
+42 2.2e-12 8.4e-11 6.6e-11 -4.05e-01 -4.05e-01 9.3e-01 1.0e+00 3.00e-01
+43 6.6e-13 8.4e-11 3.6e-11 -4.05e-01 -4.05e-01 9.3e-01 1.0e+00 3.00e-01
+44 2.0e-13 8.4e-11 5.0e-11 -4.05e-01 -4.05e-01 9.4e-01 1.0e+00 3.00e-01
+45 6.2e-14 8.4e-11 3.8e-11 -4.05e-01 -4.05e-01 9.5e-01 9.9e-01 3.00e-01
+cholesky miss condition :: not positive definite :: info = 858 :: line 784 in sdpa_linear.cpp
+There are some possibilities. :: line 786 in sdpa_linear.cpp
+1. SDPA terminates due to inaccuracy of numerical error :: line 787 in sdpa_linear.cpp
+2. The input problem may not have (any) interior-points :: line 788 in sdpa_linear.cpp
+3. Input matrices are linearly dependent :: line 789 in sdpa_linear.cpp
+46 1.9e-14 8.4e-11 2.6e-11 -4.05e-01 -4.05e-01 9.5e-01 9.9e-01 3.00e-01
+{
+  "N": 16,
+  "D": 14,
+  "lambda": -4.574208429637455e-06,
+  "original_residual": 2.3542032162754374e-11,
+  "full_float_coefficient_max_residual": 6.71836298688504,
+  "full_float_row_scaled_max_residual": 6.264597260063751e-13,
+  "min_eigenvalues": [
+    -4.57420842961432e-06,
+    -4.5742084295909835e-06,
+    -4.574208429600546e-06,
+    -4.574208429579879e-06,
+    -4.574208429620131e-06,
+    -4.574208429575645e-06,
+    -4.574208429444639e-06,
+    -4.574208429608764e-06,
+    -4.574208429567847e-06,
+    -9.883731811440097e-07,
+    -4.574208429541099e-06,
+    -4.574208429525081e-06,
+    -4.574208429410095e-06,
+    -4.574208429027691e-06,
+    -4.574208429459145e-06,
+    -4.574208429361706e-06,
+    -4.574208429339026e-06,
+    -4.574208428958057e-06,
+    -4.574208426501298e-06,
+    -4.574208429145944e-06,
+    1.1156067187224292e-10,
+    1.7413318009751322e-10,
+    4.917863269393585e-10,
+    1.6279390838833433e-10,
+    0.034065283769947566,
+    3.927461955653091e-09,
+    3.253699526985183e-10,
+    5.089232539004557e-10,
+    1.1542418939039512e-09
+  ],
+  "retained_equation_rank": 862,
+  "projected_residual": 2.3542032162754374e-11,
+  "original_unscaled_residual": 6.71836298688504,
+  "auxiliary_coefficients": [
+    {
+      "name": "stationary-constant--1",
+      "matrix": [
+        [
+          1.1156067187224292e-10
+        ]
+      ]
+    },
+    {
+      "name": "stationary-joint-domain-1",
+      "matrix": [
+        [
+          0.16361119484577158,
+          -1.675805507065478
+        ],
+        [
+          -1.675805507065478,
+          17.164620692218993
+        ]
+      ]
+    },
+    {
+      "name": "stationary-joint-domain--1",
+      "matrix": [
+        [
+          0.4982657744082129,
+          0.1877920431484907
+        ],
+        [
+          0.1877920431484907,
+          0.07077719073042328
+        ]
+      ]
+    },
+    {
+      "name": "W[cutoff|even]",
+      "matrix": [
+        [
+          0.024675974704427683,
+          0.036615256187952784,
+          0.0206401802590795
+        ],
+        [
+          0.036615256187952784,
+          0.05866622061455386,
+          0.028651575955078813
+        ],
+        [
+          0.0206401802590795,
+          0.028651575955078813,
+          0.0181644348244664
+        ]
+      ]
+    },
+    {
+      "name": "W[cutoff|odd]",
+      "matrix": [
+        [
+          0.034065283769947566
+        ]
+      ]
+    },
+    {
+      "name": "W[cutoff-det|even]",
+      "matrix": [
+        [
+          0.018515333475228136,
+          0.016599764902534366,
+          0.005555301120471442
+        ],
+        [
+          0.016599764902534366,
+          0.014927214636563374,
+          0.005294155848213012
+        ],
+        [
+          0.005555301120471442,
+          0.005294155848213012,
+          0.0038605213248676562
+        ]
+      ]
+    },
+    {
+      "name": "W[cutoff-det|odd]",
+      "matrix": [
+        [
+          3.253699526985183e-10
+        ]
+      ]
+    },
+    {
+      "name": "W[cutoff-product|triv]",
+      "matrix": [
+        [
+          0.02697845833095247,
+          0.06406129061249437,
+          -0.011648719896564465
+        ],
+        [
+          0.06406129061249437,
+          0.15211578169541362,
+          -0.027660292853004195
+        ],
+        [
+          -0.011648719896564465,
+          -0.027660292853004195,
+          0.005029668139014392
+        ]
+      ]
+    },
+    {
+      "name": "W[cutoff-product|std]",
+      "matrix": [
+        [
+          0.26047074478807564,
+          -0.04378008433965161
+        ],
+        [
+          -0.04378008433965161,
+          0.007358584917036664
+        ]
+      ]
+    }
+  ],
+  "rhs_scale": 10000.0,
+  "trace_elimination_constant": 3.588547338196588e-05,
+  "stopping_tolerance": 1e-10,
+  "max_iterations": 60,
+  "scalar_conditioning": [
+    {
+      "name": "stationary-constant--1",
+      "before": 0.006622515833797675,
+      "factor": 1.0
+    },
+    {
+      "name": "W[cutoff|odd]",
+      "before": 0.003473073893387612,
+      "factor": 1.0
+    },
+    {
+      "name": "W[cutoff-det|odd]",
+      "before": 0.0043268134136241095,
+      "factor": 1.0
+    }
+  ],
+  "typical_diagonal_norm": 0.09402020404905154,
+  "result_coordinates": "unchanged input blocks; scalar normalization undone in sdpa_x and sdpa_w",
+  "elapsed_seconds": 553.1225817203522,
+  "solver_elapsed_seconds": 538.5818979740143,
+  "backend": {
+    "gmp": 0
+  },
+  "solver_info": {
+    "phasevalue": "pFEAS",
+    "iteration": 46.0,
+    "primalObj": 0.40459681811603365,
+    "dualObj": 0.40461237788964877,
+    "primalError": 2.459570325186178e-10,
+    "dualError": 8.352453086375673e-11,
+    "digits": 4.415027539878064,
+    "dualityGap": 1.5559773615114736e-05,
+    "mu": 1.9186162103135547e-14,
+    "solveTime": 523.560431,
+    "convertingTime": 13.750325,
+    "retrievingTime": 0.002461,
+    "sdpaTime": 537.313241
+  },
+  "transport": "native upper-triangle lists with shared integer indices",
+  "input_released_during_native_solve": true,
+  "input_sha256": "ddd79df7f8b97e1788e9e4e577c369bd3965b7673b05fd11439a5150be4a5284",
+  "adapter_sha256": "f916101b2e786c9454f4779e94b3db0baab8dddb2e26d6dc731f343e7f759dbf",
+  "global_optimality_proved": false
+}
+
+phase.value  = pFEAS     
+   Iteration = 46
+          mu = +1.9186162103135547e-14
+relative gap = +1.5559773615114736e-05
+        gap  = -1.5559773615114736e-05
+     digits  = +4.4150275398780643e+00
+objValPrimal = -4.0461237788964877e-01
+objValDual   = -4.0459681811603365e-01
+p.feas.error = +8.3524530863756734e-11
+d.feas.error = +2.4595703251861778e-10
+total time   = 523.798781
+  main loop time = 523.428215
+      total time = 523.798781
+file  check time = 0.000000
+file change time = 0.370566
+file   read time = 0.000000
+Converting optimal solution to CLP format
+SDPA end at [Sun Sep 20 18:20:08 2026]
+	Command being timed: "timeout 1800s /home/lukasliehr/Thomson_N10/.venv/bin/python numerics/resolve_stationary_compact.py cases/N16/work/research-20260920/stationary-pair-domain-face-D14.pkl cases/N16/work/research-20260920/stationary-pair-domain-sdpa-D14.pkl --threads 2 --tolerance 1e-10 --rhs-scale 1e4 --max-iterations 60 --release-input --thin-result"
+	User time (seconds): 1023.73
+	System time (seconds): 3.78
+	Percent of CPU this job got: 185%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 9:14.99
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 4399004
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 949577
+	Voluntary context switches: 144467
+	Involuntary context switches: 2882
+	Swaps: 0
+	File system inputs: 287232
+	File system outputs: 11064
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

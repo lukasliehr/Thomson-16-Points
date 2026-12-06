@@ -1,0 +1,28 @@
+   group of order 2; 51000 equations in 25632 orbits; 2412 of 4796 PSD blocks; 5832 of 11600 free columns
+onion-th3_10-b30_W-p0_5-hi: clarabel 0.11.1 status AlmostSolved, 46 iterations, 1513.5 s; moment side +2.833e-02, certificate side +2.833e-02 (minus reference)
+   refine 0: max |residual| 1.259e-08, sum 8.940e-06, objective 92.939981662804
+   expanded to 4796 PSD blocks (28 with a stabilizer) and 1680 shares
+written ../top30/cert/onion-th3_10-b30_W-p0_5-hi.cert.json.gz: 708608 integers, 5349750 bytes; build 151.1 s, solve 1513.5 s, refine 0.2 s, expand and write 1.3 s, peak 5123 MB; after repair +2.833e-02 (minus reference)
+	Command being timed: "nice -n 19 /home/lukas/N16/env/py/bin/python -B ../top30/symcert2.py ../top30/cfg/onion-th3_10-b30_W-p0_5-hi.json ../top30/cert/onion-th3_10-b30_W-p0_5-hi.cert.json.gz --refine 0 --threads 2"
+	User time (seconds): 2797.73
+	System time (seconds): 30.45
+	Percent of CPU this job got: 169%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 27:46.61
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 5245624
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 6382860
+	Voluntary context switches: 3277998
+	Involuntary context switches: 1377782
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 10488
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

@@ -1,0 +1,7 @@
+written certs/box-star-d060-D6-c0150.cert.json.gz: 675343 integers, 4878234 bytes; build 17.8 s, solve 23.6 s, refine 5.5 s, expand and write 0.8 s, peak 1932 MB; after repair +1.421e-14 (minus reference)
+written certs/box-star-d060-D6-c0150.plain.cert.json.gz: 676736 integers, 4919369 bytes; build 18.0 s, solve 0.0 s, refine 3.6 s, expand and write 0.8 s, peak 1932 MB; after repair -4.561e-07 (minus reference)
+written certs/box-star-d120-D6-c0030.cert.json.gz: 675334 integers, 4948597 bytes; build 18.0 s, solve 24.0 s, refine 5.5 s, expand and write 0.8 s, peak 1932 MB; after repair -1.421e-14 (minus reference)
+written certs/box-star-d120-D6-c0030.plain.cert.json.gz: 676736 integers, 4981149 bytes; build 17.8 s, solve 0.0 s, refine 3.5 s, expand and write 0.8 s, peak 1931 MB; after repair -2.042e-06 (minus reference)
+written certs/ext8-002.cert.json: 52088 integers, 900962 bytes; build+solve 11.6 s, refine 4.1 s, write 0.0 s, peak 1120 MB
+written certs/near-r-30-d120-b120-D6-c0030.cert.json.gz: 675242 integers, 4989273 bytes; build 15.7 s, solve 26.8 s, refine 5.4 s, expand and write 0.8 s, peak 1932 MB; after repair -1.421e-14 (minus reference)
+written certs/near-r-30-d120-b120-D6-c0030.plain.cert.json.gz: 676736 integers, 5035174 bytes; build 15.5 s, solve 0.0 s, refine 3.5 s, expand and write 0.8 s, peak 1934 MB; after repair -4.428e-06 (minus reference)

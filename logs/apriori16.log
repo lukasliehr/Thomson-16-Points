@@ -1,0 +1,8 @@
+E* = 92.911655302545; LP bound (degree 24, numerical) E* - 0.088480; budgets: S <= 0.08848, U_i <= 12.2736, U_i + U_j - f <= 23.60529, hole >= 13.0891 (13.1195), slack sum <= 0.01631
+--- bulk: 1920 samples (46s); excess energy quantiles 1/50/99 %: [1.227 2.436 4.589]; d* quantiles: [0.471 0.656 0.853]; contact graphs: 1920
+    share passing: PS 0.0016  LP 0.0000  U1 0.0443  U2 0.0135  HOLE 0.0703  HOLEb 0.0589  TP 0.0000  | all but LP 0.0000 | all 0.0000
+    smallest S 0.2409, 1 % quantile 0.3652; smallest max U 11.9123; largest hole potential 13.6738; smallest slack sum 0.1122
+--- lp: 1920 samples (73s); excess energy quantiles 1/50/99 %: [0.213 0.365 0.635]; d* quantiles: [0.215 0.349 0.501]; contact graphs: 622
+    share passing: PS 1.0000  LP 1.0000  U1 0.9891  U2 0.9984  HOLE 0.9448  HOLEb 0.9323  TP 0.0698  | all but LP 0.0672 | all 0.0672
+    smallest S 0.0586, 1 % quantile 0.0692; smallest max U 11.7597; largest hole potential 13.9272; smallest slack sum 0.0093
+    survivors of all tests: 129; excess max 0.4368, median 0.2752; d* max 0.515; contact graphs 81

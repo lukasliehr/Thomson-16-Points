@@ -1,0 +1,3 @@
+cell: sizes [1, 1, 1, 1, 1, 11], 26 triple types, 16 pair types, 1022 unknowns
+   {"round": 0, "rows": 15031, "nvar": 1022, "status": "AlmostSolved", "iters": 50, "b": 0.03999666113003286, "safe": -0.3503346459033878, "worst": -0.0028538872095441453, "nadd": 2358, "build_s": 0.2, "solve_s": 67.5, "check_s": 0.1}
+   {"round": 1, "rows": 17389, "nvar": 1022, "status": "AlmostSolved", "iters": 54, "b": 0.020045307603766105, "safe": -0.057655490219715944, "worst": -0.003929540562064487, "nadd": 1251, "build_s": 0.2, "solve_s": 78.5, "check_s": 0.1}

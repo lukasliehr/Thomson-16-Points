@@ -1,0 +1,35 @@
+certificate certs/box-star-d060-D6-c0150.plain.cert.json.gz
+  sha256 c17205c9e61a8fbfbdc7f5f0089473b8872d970d08a45a52e0e6f3772cad974e
+  name box-star-d060-D6-c0150; 16 points in 16 classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]; 120 pair types, 560 triple types
+  arithmetic: gmpy2.mpq 2.3.2; checker sha256 e6e43afe0635e6fd1c6098d177f80df48782ff9bc56e3765e3d226b600fa04b0
+  the added polynomials are -c (t - tau_ab)^2 with c = 3/200: the bound is a bound for E - c sum (t - tau)^2
+  sum of the constants of the triple types      92.911658819942199   (non-constant parts absorbed: 2.688982e-14, largest 3.326441e-16)
+  minus rooted diagonal terms                   0.000003973489972
+  minus two-point terms (trace)                 0.000000000000000
+  minus minorant corrections                    0.000000000000071   (largest eps 1.032073e-15)
+CERTIFIED LOWER BOUND  B >= 92.911654846452158
+  upper 92911655303/1000000000:  upper - B <= 0.000000456547841994  (4.565478e-07)
+  time: read 0.2 s, check 1.1 s; peak memory 87 MB
+	Command being timed: "nice -n 19 /home/lukas/N16/env/py/bin/python -B check16.py certs/box-star-d060-D6-c0150.plain.cert.json.gz --upper 92911655303/1000000000"
+	User time (seconds): 1.32
+	System time (seconds): 0.02
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.35
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 88768
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 24812
+	Voluntary context switches: 1
+	Involuntary context switches: 7
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

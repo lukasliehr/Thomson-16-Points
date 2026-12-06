@@ -1,0 +1,57 @@
+{
+ "name": "9.000001111.2614884c4c0a7ee2a0e0",
+ "config": "/home/lukas/Extrapolation/N16/enum/certtest/out/cfg/9.000001111.2614884c4c0a7ee2a0e0.D4.json",
+ "overrides": [],
+ "out": "/home/lukas/Extrapolation/N16/enum/certtest/out/cert/9.000001111.2614884c4c0a7ee2a0e0.D4.r4.b60.cert.json.gz",
+ "status": "loaded",
+ "float_bound": 92.91189417060073,
+ "reference": 92.91165530254494,
+ "float_bound_minus_reference": 0.00023886805578854364,
+ "residual_max_solver": 1.0366857040378704e-07,
+ "refine": [
+  {
+   "iteration": 0,
+   "residual_max": 1.036685703933787e-07,
+   "residual_l1": 2.6081906497295864e-05,
+   "objective": 92.91189417060073,
+   "step_s": 2.76,
+   "ridge": 1e-12
+  },
+  {
+   "iteration": 1,
+   "residual_max": 1.5409337090868748e-10,
+   "residual_l1": 3.94266345100979e-09,
+   "objective": 92.91183905857001,
+   "step_s": 2.77,
+   "ridge": 1e-12
+  },
+  {
+   "iteration": 2,
+   "residual_max": 3.708027620936269e-13,
+   "residual_l1": 5.967562615045199e-12,
+   "objective": 92.91183905582291,
+   "step_s": 3.0,
+   "ridge": 1e-12
+  },
+  {
+   "iteration": 3,
+   "residual_max": 4.440892098500626e-16,
+   "residual_l1": 2.5000781166996482e-14,
+   "objective": 92.91183905581819
+  }
+ ],
+ "bits": 60,
+ "integers": 52088,
+ "file_bytes": 419462,
+ "equations": 5976,
+ "psd_blocks": 1174,
+ "psd_scalars": 28262,
+ "seconds": {
+  "build_and_solve": 1.31,
+  "solve": 0.0,
+  "refine": 8.62,
+  "round_and_write": 0.15
+ },
+ "maxrss_mb": 1094.0,
+ "date_utc": "2026-11-29T19:34:31Z"
+}

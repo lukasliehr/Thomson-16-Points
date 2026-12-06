@@ -1,0 +1,6 @@
+../../top30/cert/onion-th3_10-k1-p0_1-hi.cert.json.gz: 16 points, classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]; certified B = 92.914983854651   [4.6 s]
+  start 0: value 92.914992173035, energy 92.914992173035, margin +1.09e-09, in the cell: True, value - B = +8.318385e-06   [10 s]
+  start 1: value 92.914992173025, energy 92.914992173025, margin +8.71e-10, in the cell: True, value - B = +8.318375e-06   [16 s]
+  start 2: value 92.914992173032, energy 92.914992173032, margin +1.03e-09, in the cell: True, value - B = +8.318382e-06   [20 s]
+  start 3: value 92.914992173017, energy 92.914992173017, margin +6.81e-10, in the cell: True, value - B = +8.318366e-06   [25 s]
+RESULT onion-th3_10-k1-p0_1-hi.cert.json.gz: 4 of 4 starts ended inside the cell; least value 92.914992173017 (energy 92.914992173017, margin 6.81e-10); least value - B = +8.318366e-06  ok: no configuration below the bound found

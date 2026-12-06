@@ -1,0 +1,24 @@
+slab-star-p+0002p-d060-o120: D=6 classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] [clarabel NumericalError, 36 it, build 34.33 s, solve 8481.48 s, 12443 MB] bound-ref +1.012e-03 safe +9.190e-04 primal +1.012e-03 idres 7.2e-08 loss_stat 0.0e+00
+	Command being timed: "/home/lukas/N16/env/py/bin/python -B tbx.py ../cfg/slab-star-p+0002p-d060-o120.json"
+	User time (seconds): 8505.49
+	System time (seconds): 10.58
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:21:56
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 12741848
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 8258079
+	Voluntary context switches: 1
+	Involuntary context switches: 4423
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 24
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

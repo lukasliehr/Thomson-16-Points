@@ -1,0 +1,5 @@
+cell: sizes [1, 1, 1, 1, 1, 1, 1, 1, 8], 93 triple types, 8526 unknowns (kernels 6321, shares 1392)
+   {"round": 0, "rows": 59761, "why": "above", "val": 0.0123417, "val_after": -0.4437968, "worst": -0.0017996, "nadd": 5279, "steps": 96, "solve_s": 1369.9, "check_s": 6.4}
+   {"round": 1, "rows": 66546, "why": "gap", "val": 0.0069704, "val_after": -0.2166463, "worst": -0.0018717, "nadd": 6785, "steps": 102, "solve_s": 1731.8, "check_s": 7.4}
+   {"round": 2, "rows": 66546, "why": "low", "val": -0.0009225, "steps": 206, "solve_s": 4164.3}
+RESULT 8.00000011.44cc342a0d0ae74 K=8 d=2: Barrier:low, value by round [0.01234, 0.00697, -0.00092], last value -0.000922, safe -inf, 3 rounds, 404 steps, 66546 rows, 7282 s

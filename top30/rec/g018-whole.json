@@ -1,0 +1,31 @@
+{
+ "name": "g018-whole",
+ "D": 6,
+ "zonal": 12,
+ "threads": 4,
+ "tol": 1e-08,
+ "status": "Solved@1e-08",
+ "iterations": 40,
+ "minus_ref": 0.009322729731181312,
+ "safe_minus_ref": 0.009294925196968506,
+ "primal_minus_ref": 0.009322862038374069,
+ "st": "X",
+ "note": "ok",
+ "build_s": 36.8,
+ "solve_s": 4269.6,
+ "equations": 51000,
+ "psd_scalar": 374688,
+ "maxrss_mb": 13700.6,
+ "wall_s": 4306.7,
+ "meta": {
+  "key": "16.1111111111111111.6a80198190c20380a604d116210c34e804704818e035802e405b00a308411e",
+  "eps": 0.013660379816869295,
+  "theta": "3/10",
+  "top": "19/25",
+  "mode": "whole",
+  "rank": 18,
+  "Estar": 92.91165530254494
+ },
+ "date": "2026-12-02T02:46:50",
+ "sol": "/home/lukas/Extrapolation/N16/top30/sol/g018-whole.npz"
+}

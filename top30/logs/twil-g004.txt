@@ -1,0 +1,8 @@
+graph of rank 4: 40 edges, 16 automorphisms, least energy of the whole cell 0.0087; theta 0.3, s 0.4
+   H (every edge at least s): 0.0087
+   edge (value in the minimiser)  orbit  stabiliser   W_e      Q_i (edges above it in the list at least s)
+   ( 1, 2)  0.6411                   8     2        0.0898   0.0898
+   ( 0, 4)  0.6156                   8     2        0.0679   0.0679
+   ( 0, 2)  0.5841                  16     1        0.0307   0.0307
+   ( 0, 1)  0.4536                   8     2        0.0094   0.0094
+   cells: 1 + 4 up to the automorphisms of the graph (41 without them)

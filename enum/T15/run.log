@@ -1,0 +1,29 @@
+11-29 09:50:28 enum16run {'work': '/home/lukas/Extrapolation/N16/enum/T15', 'rec': '../rec/enum16/T15', 'threads': 7, 'maxlevel': 7, 'D': 4, 'zonal': 12, 'theta': '3/20', 'D2': 6, 'two_from': 1, 'rank2': 3, 'mem_gb': 0.0, 'solves_read': '', 'small_D': 4, 'small_n': 0, 'tol': 1e-08, 'gap': 2, 'gap_big': 3, 'gap_from': 10, 'mincap': 10, 'minlevel': 99, 'postcap': 11, 'sample': {}, 'tasks_per_child': 20, 'log_every': 120.0, 'redo_from': 99, 'root_mindeg': True, 'base': 0, 'thin': {}, 'salt': '', 'base_rec': '../rec/enum16/T15', 'solves': '../rec/enum16/solves.jsonl', 'cpu_cap': 1000000000.0, 'dry': False, 'stub': False}
+11-29 09:50:28 read 1501 solves and 0 of degree 6: 585 stored excluded patterns
+11-29 09:50:28 level 1: 0 parents, 0 extensions, 0 contain a stored pattern, 1 candidate states, 1 candidate patterns
+11-29 09:50:28 level 1 done: kept 1 states / 1 (graph, closed, current) / 1 patterns / 1 graphs; 1 solves, 0.0 CPU-h (degree 6: 1 solves, 0.0 CPU-h), wall 0.2 s; stored patterns 585
+11-29 09:50:28 level 2: 1 parents, 1 extensions, 0 contain a stored pattern, 1 candidate states, 1 candidate patterns
+11-29 09:50:28 level 2 done: kept 1 states / 1 (graph, closed, current) / 1 patterns / 1 graphs; 1 solves, 0.0 CPU-h (degree 6: 1 solves, 0.0 CPU-h), wall 0.3 s; stored patterns 585
+11-29 09:50:28 level 3: 1 parents, 2 extensions, 0 contain a stored pattern, 2 candidate states, 2 candidate patterns
+11-29 09:50:29 level 3 done: kept 2 states / 2 (graph, closed, current) / 2 patterns / 2 graphs; 2 solves, 0.0 CPU-h (degree 6: 2 solves, 0.0 CPU-h), wall 0.8 s; stored patterns 585
+11-29 09:50:29 level 4: 2 parents, 8 extensions, 0 contain a stored pattern, 4 candidate states, 4 candidate patterns
+11-29 09:50:32 level 4 done: kept 4 states / 4 (graph, closed, current) / 4 patterns / 4 graphs; 4 solves, 0.002 CPU-h (degree 6: 4 solves, 0.002 CPU-h), wall 2.3 s; stored patterns 585
+11-29 09:50:32 level 5: 4 parents, 32 extensions, 0 contain a stored pattern, 11 candidate states, 11 candidate patterns
+11-29 09:50:57 level 5 done: kept 19 states / 19 (graph, closed, current) / 19 patterns / 11 graphs; 21 solves, 0.036 CPU-h (degree 6: 21 solves, 0.036 CPU-h), wall 25.9 s; stored patterns 587
+11-29 09:50:57 level 6: 19 parents, 240 extensions, 23 contain a stored pattern, 67 candidate states, 64 candidate patterns
+11-29 09:52:28   level 6: kept 24  running 7 (3 GB)  queued {'D2:6': 42}  solves this session 60  stored 595  cpu-h this level 0.16, in all 3.52
+11-29 09:54:28   level 6: kept 59  running 7 (3 GB)  queued {'D2:6': 17}  solves this session 94  stored 604  cpu-h this level 0.38, in all 3.74
+11-29 09:56:28   level 6: kept 95  running 4 (2 GB)  queued {}  solves this session 123  stored 608  cpu-h this level 0.61, in all 3.97
+11-29 09:56:33 level 6 done: kept 98 states / 95 (graph, closed, current) / 92 patterns / 44 graphs; 98 solves, 0.635 CPU-h (degree 6: 98 solves, 0.635 CPU-h), wall 335.9 s; stored patterns 608
+11-29 09:56:33 level 7: 98 parents, 1880 extensions, 588 contain a stored pattern, 456 candidate states, 428 candidate patterns
+11-29 09:58:28   level 7: kept 5  running 7 (4 GB)  queued {'D2:7': 412}  solves this session 140  stored 617  cpu-h this level 0.20, in all 4.19
+11-29 10:00:28   level 7: kept 16  running 7 (4 GB)  queued {'D2:7': 401}  solves this session 156  stored 624  cpu-h this level 0.41, in all 4.40
+11-29 10:02:28   level 7: kept 33  running 7 (4 GB)  queued {'D2:7': 391}  solves this session 173  stored 630  cpu-h this level 0.65, in all 4.64
+11-29 10:04:28   level 7: kept 51  running 7 (4 GB)  queued {'D2:7': 378}  solves this session 190  stored 636  cpu-h this level 0.87, in all 4.87
+11-29 10:06:28   level 7: kept 58  running 7 (4 GB)  queued {'D2:7': 363}  solves this session 209  stored 648  cpu-h this level 1.11, in all 5.10
+11-29 10:08:28   level 7: kept 69  running 7 (4 GB)  queued {'D2:7': 350}  solves this session 231  stored 659  cpu-h this level 1.35, in all 5.34
+11-29 10:10:28   level 7: kept 77  running 7 (4 GB)  queued {'D2:7': 340}  solves this session 248  stored 668  cpu-h this level 1.56, in all 5.55
+11-29 10:12:28   level 7: kept 90  running 7 (4 GB)  queued {'D2:7': 328}  solves this session 269  stored 676  cpu-h this level 1.83, in all 5.83
+11-29 10:14:15 stopping: file STOP; waiting for 7 running solves
+11-29 10:14:28   level 7: kept 98  running 6 (4 GB)  queued {'D2:7': 320}  solves this session 283  stored 682  cpu-h this level 2.03, in all 6.03
+11-29 10:15:05 stopped (file STOP) with 322 requests queued at level 7; start again to continue

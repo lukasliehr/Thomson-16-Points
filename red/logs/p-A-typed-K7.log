@@ -1,0 +1,6 @@
+cell: sizes [1, 1, 1, 1, 1, 11], 26 triple types, 16 pair types, 1412 unknowns
+   {"round": 0, "rows": 15031, "nvar": 1412, "status": "AlmostSolved", "iters": 45, "b": 0.1846964675665248, "safe": -0.1648170463340648, "worst": -0.00864899396867913, "nadd": 2895, "build_s": 0.2, "solve_s": 58.5, "check_s": 0.1}
+   {"round": 1, "rows": 17926, "nvar": 1412, "status": "AlmostSolved", "iters": 46, "b": 0.154137060684846, "safe": 0.040970466789445936, "worst": -0.001344202692830982, "nadd": 1020, "build_s": 0.2, "solve_s": 75.1, "check_s": 0.1}
+   {"round": 2, "rows": 18946, "nvar": 1412, "status": "AlmostSolved", "iters": 49, "b": 0.14965596780734813, "safe": 0.07166400938322681, "worst": -0.0006683899234721374, "nadd": 513, "build_s": 0.2, "solve_s": 85.7, "check_s": 0.1}
+   {"round": 3, "rows": 19459, "nvar": 1412, "status": "AlmostSolved", "iters": 49, "b": 0.1467941421493748, "safe": 0.11914895639311851, "worst": -0.00028637312370867593, "nadd": 358, "build_s": 0.2, "solve_s": 90.2, "check_s": 0.1}
+RESULT key 5.00011.2ce2ce theta=3/10 K=7 L=16 dh=6 groups=typed: bound - E* = 0.146794, corrected 0.119149, status AlmostSolved, 4 rounds, 311 s

@@ -1,0 +1,2 @@
+onion-th3_10-b25_W-p0_1-hi-near-0.03: model 51000 equations, 4796 PSD blocks, 374688 PSD scalars; status loaded; float bound 92.922792905247; max |residual| 3.895e-08
+written ../top30/cert/onion-th3_10-b25_W-p0_1-hi-near-0.03.cert.json.gz: 708608 integers, 5532095 bytes; build+solve 32.7 s, refine 0.2 s, write 1.0 s, peak 686 MB

@@ -1,0 +1,35 @@
+certificate certs/ext8-002.cert.json
+  sha256 c85498adf21e3846336d69d7d08022d4ea8cf6868934f3438ab0dee34cb8ec22
+  name ext8-002; 16 points in 10 classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 7]; 46 pair types, 130 triple types
+  arithmetic: gmpy2.mpq 2.3.2; checker sha256 e6e43afe0635e6fd1c6098d177f80df48782ff9bc56e3765e3d226b600fa04b0
+  no added polynomials: the bound is a bound for the energy E
+  sum of the constants of the triple types      95.905899478007624   (non-constant parts absorbed: 5.160142e-14, largest 6.266272e-16)
+  minus rooted diagonal terms                   0.005598706431094
+  minus two-point terms (trace)                 2.945393972842907
+  minus minorant corrections                    0.000000000000403   (largest eps 4.338720e-15)
+CERTIFIED LOWER BOUND  B >= 92.954906798733222
+  upper 92911655303/1000000000:  upper - B <= -0.043251495733222480  (-4.325150e-02)
+  time: read 0.0 s, check 0.1 s; peak memory 32 MB
+	Command being timed: "nice -n 19 /home/lukas/N16/env/py/bin/python -B check16.py certs/ext8-002.cert.json --upper 92911655303/1000000000"
+	User time (seconds): 0.16
+	System time (seconds): 0.00
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.17
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 32768
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 5597
+	Voluntary context switches: 1
+	Involuntary context switches: 4
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

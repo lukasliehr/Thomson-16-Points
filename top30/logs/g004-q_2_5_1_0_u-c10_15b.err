@@ -1,0 +1,28 @@
+   group of order 2; 51000 equations in 26058 orbits; 2536 of 4796 PSD blocks; 5970 of 11600 free columns
+g004-q_2_5_1_0_u-c10_15b: clarabel 0.11.1 status NumericalError, 39 iterations, 1745.4 s; moment side -4.405e-04, certificate side -4.411e-04 (minus reference)
+   refine 0: max |residual| 1.061e-07, sum 7.591e-05, objective 92.911214188144
+   expanded to 4796 PSD blocks (276 with a stabilizer) and 1680 shares
+written ../top30/cert/g004-q_2_5_1_0_u-c10_15b.cert.json.gz: 708608 integers, 5153945 bytes; build 164.5 s, solve 1745.4 s, refine 0.2 s, expand and write 1.2 s, peak 6051 MB; after repair -4.411e-04 (minus reference)
+	Command being timed: "nice -n 19 /home/lukas/N16/env/py/bin/python -B ../top30/symcert2.py ../top30/cfg/g004-q_2_5_1_0_u-c10_15b.json ../top30/cert/g004-q_2_5_1_0_u-c10_15b.cert.json.gz --refine 0 --threads 2"
+	User time (seconds): 3280.58
+	System time (seconds): 28.79
+	Percent of CPU this job got: 173%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 31:51.67
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 6196208
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 6689065
+	Voluntary context switches: 2847557
+	Involuntary context switches: 1132355
+	Swaps: 0
+	File system inputs: 8
+	File system outputs: 10104
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

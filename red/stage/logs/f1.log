@@ -1,0 +1,12 @@
+cell: sizes [1, 1, 1, 1, 1, 11], 26 triple types, 1196 unknowns
+   {"round": 0, "rows": 18706, "why": "gap", "val": 0.1484167, "val_after": -0.2129086, "worst": -0.0041776, "nadd": 2377, "steps": 81, "solve_s": 6.0, "check_s": 0.1}
+   {"round": 1, "rows": 19649, "why": "gap", "val": 0.1240136, "val_after": 0.011543, "worst": -0.0021548, "nadd": 943, "steps": 66, "solve_s": 5.2, "check_s": 0.1}
+   {"round": 2, "rows": 20118, "why": "gap", "val": 0.1197799, "val_after": 0.0773566, "worst": -0.0011486, "nadd": 469, "steps": 74, "solve_s": 6.1, "check_s": 0.1}
+   {"round": 3, "rows": 20406, "why": "gap", "val": 0.1179088, "val_after": 0.08262, "worst": -0.0007489, "nadd": 288, "steps": 68, "solve_s": 5.6, "check_s": 0.1}
+   {"round": 4, "rows": 20630, "why": "gap", "val": 0.1164015, "val_after": 0.0843568, "worst": -0.0013838, "nadd": 224, "steps": 71, "solve_s": 5.9, "check_s": 0.1}
+   {"round": 5, "rows": 20850, "why": "gap", "val": 0.1153107, "val_after": 0.0872927, "worst": -0.0005188, "nadd": 220, "steps": 66, "solve_s": 5.5, "check_s": 0.1}
+   {"round": 6, "rows": 21006, "why": "gap", "val": 0.114526, "val_after": 0.0916648, "worst": -0.0005722, "nadd": 156, "steps": 61, "solve_s": 5.1, "check_s": 0.1}
+   {"round": 7, "rows": 21163, "why": "gap", "val": 0.1139855, "val_after": 0.1011811, "worst": -0.0002769, "nadd": 157, "steps": 59, "solve_s": 5.0, "check_s": 0.1}
+   {"round": 8, "rows": 21291, "why": "gap", "val": 0.1135624, "val_after": 0.1006026, "worst": -0.0002509, "nadd": 128, "steps": 46, "solve_s": 3.9, "check_s": 0.1}
+   {"round": 9, "rows": 21381, "why": "gap", "val": 0.1131866, "val_after": 0.1031124, "worst": -0.0002158, "nadd": 90, "steps": 62, "solve_s": 5.3, "check_s": 0.1}
+RESULT 5.00011.2ce2ce K=6: Barrier:gap, value - E* = +0.103112, safe +0.078378, 10 rounds, 654 Newton steps, 21381 rows, 55 s

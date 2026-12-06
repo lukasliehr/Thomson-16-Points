@@ -1,0 +1,16 @@
+Sun Nov 29 08:38:55 PM CET 2026 asked thinT30 (pid 2407636) to stop
+Sun Nov 29 08:40:05 PM CET 2026 pid 2407636 is gone
+Sun Nov 29 08:40:05 PM CET 2026 running: env ENUM16_SOLDIR=/home/lukas/Extrapolation/N16/sol run/enum16-side/scan2.sh T30 3/10 6 10 7:1.0,8:0.07,9:0.5 --tau-lo -0.04 --tau-hi -0.02 --mem-gb 10
+started thinT30 pid 2410385
+Sun Nov 29 09:07:53 PM CET 2026 asked thinT30 (pid 2410385) to stop
+Sun Nov 29 09:09:23 PM CET 2026 pid 2410385 is gone
+Sun Nov 29 09:09:23 PM CET 2026 running: env ENUM16_SOLDIR=/home/lukas/Extrapolation/N16/sol run/enum16-side/scan2.sh T30 3/10 12 10 7:1.0,8:0.07,9:0.5 --tau-lo -0.04 --tau-hi -0.02 --mem-gb 24
+started thinT30 pid 2415738
+Mon Nov 30 02:55:25 AM CET 2026 asked thinT30 (pid 2456126) to stop
+Mon Nov 30 03:05:40 AM CET 2026 pid 2456126 is gone
+Mon Nov 30 03:05:40 AM CET 2026 running: env ENUM16_SOLDIR=/home/lukas/Extrapolation/N16/sol run/enum16-side/scan2.sh T30 3/10 32 13 7:1.0,8:0.07,9:0.5 --tau-lo -0.04 --tau-hi -0.02 --mem-gb 80 --big-threads 4 --big-gb 4.5
+started thinT30 pid 2464434
+Mon Nov 30 06:46:34 AM CET 2026 asked thinT30 (pid 2464434) to stop
+Mon Nov 30 06:46:49 AM CET 2026 pid 2464434 is gone
+Mon Nov 30 06:46:49 AM CET 2026 running: env ENUM16_SOLDIR=/home/lukas/Extrapolation/N16/sol run/enum16-side/scan2.sh T30 3/10 42 13 7:1.0,8:0.07,9:0.5 --tau-lo 8:-0.04,11:none,12:-0.05 --tau-hi -0.02 --mem-gb 94 --big-threads 3:2,6.5:3 --redo-from 11
+started thinT30 pid 2490144

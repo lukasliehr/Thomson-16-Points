@@ -1,0 +1,15 @@
+certificate ../top30/cert/onion-th3_10-b15_20-p0_10-hi.cert.json.gz
+  sha256 b31c0335e57863729ff40badc5dcef40b69022dd0a55058b697a0380b3d0e327
+  name onion-th3_10-b15_20-p0_10-hi; 16 points in 16 classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]; 120 pair types, 560 triple types
+  arithmetic: gmpy2.mpq 2.3.2; checker sha256 3bef06c3ffa64e29ff996b15da5734f125512fa75f81bbc1eb62890bef19e058
+  no added polynomials: the bound is a bound for the energy E
+  cell compared with ../top30/cfg/onion-th3_10-b15_20-p0_10-hi.json (onion-th3_10-b15_20-p0_10-hi): class sizes and intervals equal; added polynomials differ by at most 0.000e+00 in a coefficient
+  cell file sha256 c500389c4a1229b0b6c31199081c076152458631f5368eb1c416f5428d5a7765
+  sum of the constants of the triple types      93.137437645830555   (non-constant parts absorbed: 2.664823e-05, largest 9.340208e-08)
+  minus rooted diagonal terms                   0.000167618015295
+  minus two-point terms (trace)                 0.156552324093722
+  minus minorant corrections                    0.000006699408365   (largest eps 1.273482e-07)
+CERTIFIED LOWER BOUND  B >= 92.980711004313175
+  upper 92911655303/1000000000:  upper - B <= -0.069055701313175627  (-6.905570e-02)
+  target 92911655303/1000000000:  B - target >= 0.069055701313175627  (6.905570e-02)   B > target: PROVED
+  time: read 0.4 s, check 1.7 s; peak memory 89 MB

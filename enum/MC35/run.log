@@ -1,0 +1,25 @@
+11-29 09:06:41 enum16run {'work': '/home/lukas/Extrapolation/N16/enum/MC35', 'rec': '../rec/enum16/MC35', 'threads': 15, 'maxlevel': 7, 'D': 4, 'zonal': 12, 'theta': '7/20', 'small_D': 4, 'small_n': 0, 'tol': 1e-08, 'gap': 2, 'gap_big': 3, 'gap_from': 10, 'mincap': 10, 'minlevel': 99, 'postcap': 11, 'sample': {}, 'tasks_per_child': 20, 'log_every': 120.0, 'redo_from': 99, 'root_mindeg': True, 'base': 0, 'thin': {}, 'salt': '', 'base_rec': '../rec/enum16/MC35', 'solves': '../rec/enum16/solves.jsonl', 'cpu_cap': 1000000000.0, 'dry': False, 'stub': False}
+11-29 09:06:41 read 0 solves from ../rec/enum16/solves.jsonl: 0 stored excluded patterns
+11-29 09:06:41 level 1: 0 parents, 0 extensions, 0 contain a stored pattern, 1 candidate states, 1 candidate patterns
+11-29 09:06:41 level 1 done: kept 1 states / 1 (graph, closed, current) / 1 patterns / 1 graphs; 2 solves, 0.0 CPU-h, wall 0.3 s; stored patterns 1
+11-29 09:06:41 level 2: 1 parents, 1 extensions, 0 contain a stored pattern, 1 candidate states, 1 candidate patterns
+11-29 09:06:42 level 2 done: kept 1 states / 1 (graph, closed, current) / 1 patterns / 1 graphs; 2 solves, 0.0 CPU-h, wall 0.3 s; stored patterns 2
+11-29 09:06:42 level 3: 1 parents, 2 extensions, 0 contain a stored pattern, 2 candidate states, 2 candidate patterns
+11-29 09:06:42 level 3 done: kept 4 states / 4 (graph, closed, current) / 4 patterns / 2 graphs; 5 solves, 0.0 CPU-h, wall 0.7 s; stored patterns 3
+11-29 09:06:42 level 4: 4 parents, 12 extensions, 0 contain a stored pattern, 8 candidate states, 8 candidate patterns
+11-29 09:06:44 level 4 done: kept 16 states / 16 (graph, closed, current) / 16 patterns / 6 graphs; 21 solves, 0.002 CPU-h, wall 2.0 s; stored patterns 7
+11-29 09:06:44 level 5: 16 parents, 72 extensions, 0 contain a stored pattern, 44 candidate states, 44 candidate patterns
+11-29 09:06:55 level 5 done: kept 67 states / 67 (graph, closed, current) / 66 patterns / 16 graphs; 68 solves, 0.026 CPU-h, wall 11.1 s; stored patterns 21
+11-29 09:06:55 level 6: 67 parents, 474 extensions, 86 contain a stored pattern, 215 candidate states, 209 candidate patterns
+11-29 09:08:24 level 6 done: kept 300 states / 292 (graph, closed, current) / 285 patterns / 68 graphs; 317 solves, 0.345 CPU-h, wall 88.3 s; stored patterns 90
+11-29 09:08:24 level 7: 300 parents, 3384 extensions, 1279 contain a stored pattern, 1145 candidate states, 1080 candidate patterns
+11-29 09:08:41   level 7: kept 11  running 15  queued {7: 1067}  solves this session 436  stored 140  cpu-h this level 0.05, in all 0.42
+11-29 09:10:41   level 7: kept 101  running 15  queued {7: 1066}  solves this session 658  stored 215  cpu-h this level 0.55, in all 0.93
+11-29 09:12:41   level 7: kept 164  running 15  queued {7: 989}  solves this session 849  stored 287  cpu-h this level 1.04, in all 1.42
+11-29 09:14:41   level 7: kept 269  running 15  queued {7: 933}  solves this session 1046  stored 371  cpu-h this level 1.53, in all 1.91
+11-29 09:16:41   level 7: kept 429  running 15  queued {7: 843}  solves this session 1240  stored 443  cpu-h this level 2.03, in all 2.41
+11-29 09:18:41   level 7: kept 667  running 15  queued {7: 728}  solves this session 1432  stored 523  cpu-h this level 2.52, in all 2.90
+11-29 09:20:41   level 7: kept 700  running 15  queued {7: 594}  solves this session 1607  stored 602  cpu-h this level 3.02, in all 3.39
+11-29 09:22:41   level 7: kept 1033  running 15  queued {7: 382}  solves this session 1866  stored 725  cpu-h this level 3.53, in all 3.90
+11-29 09:23:55 level 7 done: kept 1196 states / 1144 (graph, closed, current) / 1106 patterns / 292 graphs; 1797 solves, 3.831 CPU-h, wall 931.3 s; stored patterns 542
+11-29 09:23:55 finished

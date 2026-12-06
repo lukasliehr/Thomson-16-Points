@@ -1,0 +1,53 @@
+\subsection{Separation from the moment matrices}
+\label{sec:pair-harmonic16}
+The moment argument gives a further restriction on low-energy configurations.
+
+\begin{lemma}\label{lem:pair-harmonic16}
+If $X\subset\Sph$ consists of sixteen points and $E(X)\le92.911655303$, then
+\[
+ x_i\cdot x_j<\frac45,\qquad
+ \norm{x_i-x_j}^2>\frac25\quad(i\ne j).
+\]
+\end{lemma}
+\begin{proof}
+Use the rational degree-eight lower certificate
+\path{cases/N16/certificates/lb_N16_D8.json}.
+Let $S$ be its complete SOS polynomial, let $F_k\succ0$ be its nine
+moment matrices, and put $\Delta=92.911655303-120c$.
+For the vectors $a_k$ in
+\path{cases/N16/proofs/pair_harmonic_witness.json}, define
+\[
+ p_k(z)=a_k^{\mathsf T}(1,z,\ldots,z^{8-k})^{\mathsf T},
+ \qquad q_k=a_k^{\mathsf T}F_k^{-1}a_k.
+\]
+Define $P_{16}$ by the displayed formula for $P$ in
+Lemma~\ref{lem:pair-harmonic14}, using the present $S,\Delta,p_k,q_k$
+and replacing each coefficient $4$ by $14/3$.
+This replacement follows directly from~\eqref{eq:summed}:
+the SOS coefficient is $3/14$, the moment coefficient remains $1/2$,
+and each distinguished pair has fourteen incident triangles.
+The tangent-frame and completion-of-squares argument therefore gives
+\[
+ \sum_{l\ne i,j}P_{16}(x_i\cdot x_l,x_j\cdot x_l,x_i\cdot x_j)\le0.
+\]
+
+The preceding separation lemma gives all pair inner products below
+$89/100$. Exact Bernstein arithmetic proves $P_{16}>0$ on
+\[
+ [-1,89/100]^2\times[4/5,89/100]\;\cap\;\{\Gamma\ge0\}.
+\]
+The complete cover has nineteen leaves, each with a strictly positive
+lower bound for $P_{16}$ or for $-\Gamma$. The latter leaves contain no
+actual triangle. A pair with inner product at least $4/5$ would thus
+make all fourteen terms in the preceding sum positive, a contradiction.
+The tangent-frame denominators are nonzero on the tested interval.
+
+The shared verifier \path{numerics/pair_harmonic_localization.py}
+freshly checks the preceding separation chain and its lower certificate,
+checks the nine rational linear solves, reconstructs $P_{16}$, and
+verifies the finite cover. Its report is
+\path{cases/N16/proofs/pair_harmonic_localization.report.json}.
+\end{proof}
+
+Consequently $4/5-u$ is a valid localizer on this energy sublevel.
+The argument does not prove global optimality.

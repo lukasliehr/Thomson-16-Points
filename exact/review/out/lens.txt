@@ -1,0 +1,10 @@
+t13 = 0.400: component has 3721 grid points (of 3721); least inner product of two points of one component 0.7840
+t13 = 0.445: component has 3721 grid points (of 3721); least inner product of two points of one component 0.7665
+t13 = 0.490: component has 3721 grid points (of 3721); least inner product of two points of one component 0.7459
+t13 = 0.535: component has 3721 grid points (of 3721); least inner product of two points of one component 0.7213
+t13 = 0.580: component has 3721 grid points (of 3721); least inner product of two points of one component 0.6914
+t13 = 0.625: component has 3721 grid points (of 3721); least inner product of two points of one component 0.6544
+t13 = 0.670: component has 3721 grid points (of 3721); least inner product of two points of one component 0.6073
+t13 = 0.715: component has 3721 grid points (of 3721); least inner product of two points of one component 0.5453
+t13 = 0.760: component has 3721 grid points (of 3721); least inner product of two points of one component 0.4600
+least value over the grid of t13: 0.4600  (above 2/5)

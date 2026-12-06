@@ -1,0 +1,10 @@
+../certs/near-r-30-d120-b120-D6-c0030.cert.json.gz: 16 points, classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]; certified B = 92.911655302545   [4.5 s]
+  start 0: value 92.911655302545, energy 92.911655302545, margin +1.03e-01, in the cell: True, value - B = +1.563194e-13   [4 s]
+  start 1: value 92.911655302545, energy 92.911655302545, margin +1.03e-01, in the cell: True, value - B = +1.563194e-13   [16 s]
+  start 2: value 92.911655302545, energy 92.911655302545, margin +1.03e-01, in the cell: True, value - B = +1.563194e-13   [19 s]
+  start 3: value 92.911655302545, energy 92.911655302545, margin +1.03e-01, in the cell: True, value - B = +1.705303e-13   [30 s]
+  start 4: value 92.911655302545, energy 92.911655302545, margin +1.03e-01, in the cell: True, value - B = +1.563194e-13   [42 s]
+  start 5: value 92.911655302545, energy 92.911655302545, margin +1.03e-01, in the cell: True, value - B = +1.563194e-13   [46 s]
+  start 6: value 92.911655302545, energy 92.911655302545, margin +1.03e-01, in the cell: True, value - B = +1.563194e-13   [49 s]
+  start 7: value 92.911655302545, energy 92.911655302545, margin +1.03e-01, in the cell: True, value - B = +1.563194e-13   [60 s]
+RESULT near-r-30-d120-b120-D6-c0030.cert.json.gz: 8 of 8 starts ended inside the cell; least value 92.911655302545 (energy 92.911655302545, margin 1.03e-01); least value - B = +1.563194e-13  ok: no configuration below the bound found

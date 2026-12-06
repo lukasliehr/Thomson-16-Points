@@ -1,0 +1,43 @@
+# Settings of the complete enumeration at the contact threshold 3/10 (run T30).  The copy that counts is
+# enum/campaign-T30/levels.conf on the server: run/enum16-side/campaign.sh reads it before every start of a level.
+# bash syntax.  A change takes effect at the next start of a level; to apply it to the level that is running:
+#     touch ~/Extrapolation/N16/enum/campaign-T30/RECONF      (the run stops gently and starts again)
+#
+# SOLDIR      the solutions of the excluding solves are kept there (exact certificates are made from them)
+# STARCHAIN   the states of the candidate; after each level the supervisor checks that they are among the kept states
+# COMMON      what every level has in common.  --tau-lo: a candidate whose bound of degree 4 is below E* + limit is kept
+#             without its solve of degree 6; limits by number of labelled points (8.4 of STRATEGY.md; from 12 points
+#             on -0.05: of 8 patterns between -0.05 and -0.04 at 12 points degree 6 excluded 1)
+#             From 14 points on every candidate gets its solve (none): a graph kept at level 16 without it would
+#             cost its whole cover at the top (10.7 of STRATEGY.md; changed on 1 December, before any such level).
+SOLDIR=$HOME/Extrapolation/N16/sol
+STARCHAIN=rec/enum16/starchain.json
+COMMON="--theta 3/10 --root-mindeg --D2 6 --tau-lo 8:-0.025,9:-0.03,10:-0.035,11:-0.04,12:-0.05,14:none --tau-hi -0.02 --mincap 7 --postcap 8"
+
+# Per level:
+#   PROCS   size of the pool, and the number of cores that the running solves may use together (the machine does
+#           most with 32 to 48 single-thread solves; 8.4)
+#   MEM     cap of the estimated memory of the running solves, in GB.  Measured memory of a solve of degree 6 (GB):
+#           9 points 1.43, 10: 2.19, 11: 3.20, 12: 4.98, 13: 6.88; the driver reckons with 1.4, 2.3, 3.3, 5.1, 6.9,
+#           and with 8.9, 10.9, 12.8 for 14, 15, 16 points (14 and 15 interpolated: hence the lower caps there, to be
+#           raised when the first such solves are on record).  The owner's limit for all N = 16 work is 115 GB; the
+#           supervisor ends the master at 114.
+#   TPC     tasks per worker process.  1: every solve gets a fresh process (0.4 s), and an idle worker holds 0.06 GB
+#           in place of the 0.3 to 0.6 GB that a large solve leaves behind
+#   BIG     threads of a solve by its estimated memory, "GB:threads,..." (1: one thread for every solve).  More
+#           threads help only where cores stand free, that is where memory limits the number of solves (8.4)
+BIGT=4.5:2,6.5:3,8.5:4,10.5:5,12.5:6
+PROCS[9]=46;  MEM[9]=98;   TPC[9]=20; BIG[9]=1          # 46 solves of 1.4 GB: cores limit
+PROCS[10]=46; MEM[10]=62;  TPC[10]=1; BIG[10]=1         # 27 solves of 2.3 GB at a time WHILE CELLS OF top30 RUN (three at a
+                                                        # time, 14 GB each: top30/queue.sh reckons 3 GB more than this cap
+                                                        # for the enumeration); without them: MEM[10]=100 (43 solves at a
+                                                        # time).  Set on 1 December, 04:51; to change it while level 10
+                                                        # runs: edit, then touch RECONF
+PROCS[11]=46; MEM[11]=103; TPC[11]=1; BIG[11]=$BIGT     # 31 solves of 3.3 GB, one thread each
+PROCS[12]=46; MEM[12]=103; TPC[12]=1; BIG[12]=$BIGT     # 20 solves of 5.1 GB, two threads each
+PROCS[13]=46; MEM[13]=103; TPC[13]=1; BIG[13]=$BIGT     # 14 solves of 6.9 GB, three threads each
+PROCS[14]=46; MEM[14]=90;  TPC[14]=1; BIG[14]=$BIGT     # 10 solves of 8.9 GB (interpolated), four threads each
+PROCS[15]=46; MEM[15]=90;  TPC[15]=1; BIG[15]=$BIGT     # 8 solves of 10.9 GB (interpolated), five threads each
+PROCS[16]=46; MEM[16]=90;  TPC[16]=1; BIG[16]=$BIGT     # 7 solves of 12.8 GB, six threads each
+# STALLSEC[L]: seconds without a recorded solve after which the master is ended and started again
+# (default: 7200 up to level 11, 12600 above; a solve ends itself after three hours)

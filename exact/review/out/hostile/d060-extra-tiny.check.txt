@@ -1,0 +1,15 @@
+certificate review/out/hostile/d060-extra-tiny.cert.json.gz
+  sha256 a0cadfb98ad63f4982525c2a5bd110f303e3687af615768f4d298287e9428a03
+  name box-star-d060-D6-c0150; 16 points in 16 classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]; 120 pair types, 560 triple types
+  arithmetic: fractions.Fraction; checker sha256 615fdc6ab1bd60d1f5289d02f2e58995b84f89b95159ab2b534cc028ed37f3e2
+  some pair types have an added polynomial: the bound is a bound for the sum of f + extra
+  cell compared with ../cfg/box-star-d060-D6-c0150.json (box-star-d060-D6-c0150): class sizes and intervals equal; added polynomials differ by at most 1.401e-11 in a coefficient
+  sum of the constants of the triple types      92.911659278560590   (non-constant parts absorbed: 3.070318e-14, largest 4.516575e-16)
+  minus rooted diagonal terms                   0.000003974335670
+  minus two-point terms (trace)                 0.000000000000000
+  minus minorant corrections                    0.000000000000074   (largest eps 8.538811e-16)
+CERTIFIED LOWER BOUND  B >= 92.911655304224846
+  upper 92911655303/1000000000:  upper - B <= -0.000000001224846287  (-1.224846e-09)
+  target 92911655303/1000000000:  B - target >= 0.000000001224846287  (1.224846e-09)   B > target: PROVED
+  time: read 0.6 s, check 7.3 s; peak memory 82 MB
+exit status 0
