@@ -1,35 +1,31 @@
-# Lean and Lake
+# Lean build output and downloaded dependencies
 .lake/
-*.olean
-*.ilean
-*.trace
-# Earlier working tree, research archives and local logs
-.research/
-*.part
-__pycache__/
-.DS_Store
-/BuildLogs/
-/scripts/graph/run/*.log
-/scripts/graph/tail/*.log
-# Reconstructed by Certificates/unpack.py
-/Certificates/Zonal/Cases/B*.lean
-/Certificates/Zonal/Groups/*.lean
-/Certificates/Typed/Data/*.lean
-/Certificates/Cones/Data/*.lean
-/Certificates/Inner/Data.lean
-/Certificates/Patches/Data/*.lean
-/Certificates/Graph/Prefix*/**/Slice*.lean
-/Certificates/Estimates/*/Box*.lean
-/Certificates/Separation/Degree3/T*.lean
-/Certificates/Fan/Short/*.lean
-/Certificates/Fan/Long/*.lean
-/tmp/
-/Challenge.lean
-# Document builds
+
+# LaTeX build output
 *.aux
 *.bbl
 *.blg
 *.fdb_latexmk
 *.fls
+*.log
+*.out
 *.synctex.gz
 *.toc
+
+# Local files
+__pycache__/
+.DS_Store
+
+# Data modules of the certificates, unpacked from the .lean.xz files by Certificates/unpack.py.
+# (The statement modules in these folders are tracked.)
+/Certificates/Cones/Data/*.lean
+/Certificates/Estimates/*/Box*.lean
+/Certificates/Fan/Long/*.lean
+/Certificates/Fan/Short/*.lean
+/Certificates/Inner/Data.lean
+/Certificates/Patches/Data/*.lean
+/Certificates/Separation/Degree3/T*.lean
+/Certificates/Typed/Data/*.lean
+/Certificates/Zonal/Cases/*.lean
+/Certificates/Zonal/Groups/*.lean
+/Certificates/**/*.lean.part

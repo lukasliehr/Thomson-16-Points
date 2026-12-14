@@ -1,86 +1,118 @@
 #!/usr/bin/env python3
-"""Check or unpack the Lean certificate modules with Python's standard library.
+"""Unpack the certificate modules and compare them with the manifest.
 
-The SHA256 digest covers the exact source Lean reads. Unpacking refuses
-to overwrite a modified source. The --pack option is for maintainers.
+    python3 Certificates/unpack.py            unpack every `*.lean.xz` below Certificates/, then check all modules
+    python3 Certificates/unpack.py --check    only check the modules against Certificates/MANIFEST.sha256
+    python3 Certificates/unpack.py --clean    remove the unpacked modules again
+
+The data modules of the certificates are stored as `<name>.lean.xz`. Lean needs them as `<name>.lean` in the
+same folder; this program writes these files. `MANIFEST.sha256` holds the SHA-256 of every Lean module below
+`Certificates/` (of a data module in its unpacked form), in the format of `sha256sum`. The program needs
+Python 3 and its standard library only. The option `--jobs N` sets the number of processes (default: all cores).
 """
-from pathlib import Path
-from concurrent.futures import ThreadPoolExecutor
-from tempfile import NamedTemporaryFile
-import argparse,hashlib,lzma,os
+import argparse
+import hashlib
+import lzma
+import os
+import sys
+from concurrent.futures import ProcessPoolExecutor
 
-HERE=Path(__file__).resolve().parent
-MANIFEST=HERE/'LEAN-SHA256SUMS'
-PATTERNS=['Zonal/Cases/B*.lean','Zonal/Groups/*.lean','Typed/Data/*.lean','Cones/Data/*.lean',
-          'Inner/Data.lean','Patches/Data/*.lean','Graph/Prefix*/**/Slice*.lean',
-          'Estimates/*/Box*.lean','Separation/Degree3/T*.lean',
-          'Fan/Short/*.lean','Fan/Long/*.lean']
+ROOT = os.path.dirname(os.path.abspath(__file__))
+MANIFEST = os.path.join(ROOT, "MANIFEST.sha256")
 
-def digest(b):
-    return hashlib.sha256(b).hexdigest()
-
-def atomic(p,b):
-    p.parent.mkdir(parents=True,exist_ok=True)
-    with NamedTemporaryFile(dir=p.parent,prefix='.'+p.name,suffix='.part',delete=False)as f:
-        f.write(b)
-    temp=Path(f.name)
-    temp.chmod(0o644)
-    temp.replace(p)
 
 def read_manifest():
-    result={}
-    for line in MANIFEST.read_text(encoding='ascii').splitlines():
-        h,s=line.split('  ',1)
-        if len(h)!=64 or not s.endswith('.lean') or not (HERE/s).resolve().is_relative_to(HERE) or s in result:
-            raise ValueError(f'Invalid manifest record for {s}')
-        result[s]=h
-    return result
+    entries = {}
+    with open(MANIFEST, encoding="utf-8") as f:
+        for line in f:
+            line = line.rstrip("\n")
+            if line:
+                digest, path = line.split("  ", 1)
+                entries[path] = digest
+    return entries
 
-def work(job):
-    mode,s,h=job
-    p=HERE/s
-    z=p.with_suffix('.lean.xz')
-    if mode=='pack':
-        data=p.read_bytes()
-        new=digest(data)
-        if new!=h or not z.exists():
-            buf=lzma.compress(data,preset=1)
-            if lzma.decompress(buf)!=data:raise ValueError(f'Round trip failed for {s}')
-            atomic(z,buf)
-        return s,new,len(data),z.stat().st_size
-    if mode=='check' or not p.exists():
-        data=lzma.decompress(z.read_bytes())
-        if digest(data)!=h:raise ValueError(f'Incorrect packed data for {s}')
-        if not p.exists()and mode!='check':
-            atomic(p,data)
-    if p.exists():
-        data=p.read_bytes()
-        if digest(data)!=h:raise ValueError(f'Local source differs from the checked digest at {p}')
-    return s,h,len(data),z.stat().st_size
+
+def sha256_of(path):
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        for chunk in iter(lambda: f.read(1 << 20), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def unpack_one(job):
+    """Write the module of one `.lean.xz` file unless it is there with the digest of the manifest."""
+    rel, digest = job
+    target = os.path.join(ROOT, rel)
+    if os.path.exists(target) and sha256_of(target) == digest:
+        return rel, "kept"
+    with lzma.open(target + ".xz", "rb") as f:
+        data = f.read()
+    if hashlib.sha256(data).hexdigest() != digest:
+        return rel, "MISMATCH"
+    tmp = target + ".part"
+    with open(tmp, "wb") as f:
+        f.write(data)
+    os.replace(tmp, target)
+    return rel, "unpacked"
+
+
+def check_one(job):
+    rel, digest = job
+    target = os.path.join(ROOT, rel)
+    if not os.path.exists(target):
+        return rel, "MISSING"
+    return rel, "ok" if sha256_of(target) == digest else "MISMATCH"
+
 
 def main():
-    parser=argparse.ArgumentParser(description=__doc__)
-    modes=parser.add_mutually_exclusive_group()
-    modes.add_argument('--pack',dest='mode',action='store_const',const='pack')
-    modes.add_argument('--check',dest='mode',action='store_const',const='check')
-    parser.add_argument('-j',type=int,default=min(os.cpu_count()or 1,4))
-    parser.add_argument('--candidate',action='store_true',help='Only the inner and 96 outer witnesses')
-    parser.set_defaults(mode='unpack')
-    args=parser.parse_args()
-    known=read_manifest()if args.mode!='pack' or MANIFEST.exists()else {}
-    if args.mode=='pack':
-        paths={p.relative_to(HERE).as_posix()for pat in PATTERNS for p in HERE.glob(pat)}
-        if not set(known)<=paths:raise ValueError('Unpack all existing certificates first')
-    else:paths=set(known)
-    if args.candidate:
-        if args.mode=='pack':parser.error('Regenerate the manifest with the entire source tree')
-        paths={s for s in paths if s=='Inner/Data.lean' or s.startswith('Typed/Data/Outer')}
-        if len(paths)!=97:raise ValueError('Incomplete candidate witness list')
-    if not paths:raise ValueError('No certificates found')
-    with ThreadPoolExecutor(max_workers=args.j)as pool:
-        results=list(pool.map(work,[(args.mode,s,known.get(s))for s in sorted(paths)]))
-    if args.mode=='pack':
-        atomic(MANIFEST,''.join(f'{h}  {s}\n' for s,h,_,_ in results).encode('ascii'))
-    print(f'{args.mode} succeeded for {len(results):,} files, {sum(x[2] for x in results):,} source bytes, {sum(x[3] for x in results):,} compressed bytes')
+    ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    ap.add_argument("--check", action="store_true", help="only compare the modules with the manifest")
+    ap.add_argument("--clean", action="store_true", help="remove the unpacked modules")
+    ap.add_argument("--jobs", type=int, default=os.cpu_count() or 1, help="number of processes")
+    args = ap.parse_args()
 
-if __name__=='__main__':main()
+    manifest = read_manifest()
+    packed = sorted(rel for rel in manifest if os.path.exists(os.path.join(ROOT, rel + ".xz")))
+
+    if args.clean:
+        removed = 0
+        for rel in packed:
+            target = os.path.join(ROOT, rel)
+            if os.path.exists(target):
+                os.remove(target)
+                removed += 1
+        print(f"removed {removed} unpacked modules")
+        return 0
+
+    bad = []
+    with ProcessPoolExecutor(max_workers=max(1, args.jobs)) as pool:
+        if not args.check:
+            counts = {}
+            jobs = [(rel, manifest[rel]) for rel in packed]
+            for k, (rel, state) in enumerate(pool.map(unpack_one, jobs, chunksize=8), 1):
+                counts[state] = counts.get(state, 0) + 1
+                if state == "MISMATCH":
+                    bad.append((rel, state))
+                if k % 500 == 0 or k == len(jobs):
+                    print(f"  {k} of {len(jobs)} data modules", flush=True)
+            print("data modules: " + ", ".join(f"{v} {k}" for k, v in sorted(counts.items())))
+        jobs = sorted(manifest.items())
+        ok = 0
+        for rel, state in pool.map(check_one, jobs, chunksize=8):
+            if state == "ok":
+                ok += 1
+            else:
+                bad.append((rel, state))
+    print(f"modules of the manifest: {len(manifest)}; with the digest of the manifest: {ok}")
+    for rel, state in bad[:20]:
+        print(f"  {state}: {rel}", file=sys.stderr)
+    if bad:
+        print(f"FAILED: {len(bad)} modules are missing or differ from the manifest", file=sys.stderr)
+        return 1
+    print("all modules agree with the manifest")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
