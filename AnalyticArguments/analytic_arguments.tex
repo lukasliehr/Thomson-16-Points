@@ -24,6 +24,8 @@
 \newcommand{\file}[1]{\nolinkurl{#1}}
 \newcommand{\cT}{\mathcal{T}}
 \newcommand{\cN}{\mathcal{N}}
+\newcommand{\cP}{\mathcal{P}}
+\newcommand{\cF}{\mathcal{F}}
 \newcommand{\ip}[2]{\langle #1,#2\rangle}
 \newcommand{\Xs}{X^*}
 \newcommand{\tr}{\operatorname{tr}}
@@ -35,7 +37,7 @@
 \date{December 2026}
 
 \begin{abstract}
-Four vertices of a regular tetrahedron and the orbit of a further point under the rotations of the tetrahedron give the unique minimizer, up to orthogonal maps and relabelling, of the Coulomb energy of sixteen points on the sphere. We give the arguments of the proof verified in Lean. They include the use of the equilibrium equations in the energy bounds, a count of the triangles of a contact graph, the enumeration of the graphs, and the proof that a configuration of the indicated form minimizes the energy. We state what is checked by the certificates and give the names of the corresponding theorems of Lean.
+Four vertices of a regular tetrahedron and the orbit of a further point under the rotations of the tetrahedron give the unique minimizer, up to orthogonal maps and relabelling, of the Coulomb energy of sixteen points on the sphere. Its symmetry group is the rotation group of the tetrahedron, and its convex hull is a polyhedron with $42$ edges and $28$ triangular faces. We give the arguments of the proof verified in Lean. They include the use of the equilibrium equations in the energy bounds, a count of the triangles of a contact graph, the enumeration of the graphs, and the proof that a configuration of the indicated form minimizes the energy. We state what is checked by the certificates and give the names of the corresponding theorems of Lean.
 \end{abstract}
 
 \maketitle
@@ -46,7 +48,7 @@ Let $x=(x_0,\dots,x_{15})$ be a configuration of sixteen distinct points on the 
 \[
  E(x)=\sum_{i<j}\frac{1}{|x_i-x_j|}.
 \]
-We number the points from $0$ to $15$, as in the Lean files. Two configurations $x$ and $y$ are \emph{congruent} if there are an orthogonal map $U$ of $\R^3$ and a permutation $\sigma$ of the sixteen labels with $y_i=Ux_{\sigma(i)}$ for all $i$. A symmetry of $x$ is an orthogonal map that maps the set of its points onto itself.
+We number the points from $0$ to $15$, as in the Lean files. Two configurations $x$ and $y$ are \emph{congruent} if there are an orthogonal map $U$ of $\R^3$ and a permutation $\sigma$ of the sixteen labels with $y_i=Ux_{\sigma(i)}$ for all $i$. A \emph{symmetry} of $x$ is an orthogonal map that maps the set of its points onto itself. The symmetries of a configuration form a group, its \emph{symmetry group}. A \emph{face} of $x$ is a set $S\neq\emptyset$ of labels for which there are a vector $u\neq0$ and a number $c$ such that $\ip{u}{x_i}\leq c$ for all $i$ and $\ip{u}{x_i}=c$ exactly for $i\in S$: the plane $\ip{u}{y}=c$ has all points of $x$ on one side and contains those with a label in $S$. The points with the labels of a face are the points of $x$ in a proper face of the convex hull of $x$, the intersection of the convex hull with a supporting plane.
 
 Put $d=\sqrt{1/3}$. The four points
 \[
@@ -57,23 +59,25 @@ are the vertices of a regular tetrahedron. Its rotation group $\cT$ consists of 
 \begin{table}[ht]
 \centering
 \small
-\begin{tabular}{@{}rrrr@{\qquad\qquad}rrrr@{}}
+\begin{tabular}{@{}rrrrr@{\qquad\qquad}rrrrr@{}}
 \toprule
-$i$&\multicolumn{3}{c}{coordinates of $X_i$}&$i$&\multicolumn{3}{c}{coordinates of $X_i$}\\
+$i$&$i'$&\multicolumn{3}{c}{coordinates of $X_i$}&$i$&$i'$&\multicolumn{3}{c}{coordinates of $X_i$}\\
 \midrule
-$0$&$-a$&$b$&$-c$&$8$&$b$&$-c$&$-a$\\
-$1$&$-b$&$c$&$-a$&$9$&$a$&$-b$&$-c$\\
-$2$&$d$&$d$&$d$&$10$&$c$&$a$&$b$\\
-$3$&$d$&$-d$&$-d$&$11$&$-c$&$-a$&$b$\\
-$4$&$-d$&$-d$&$d$&$12$&$-b$&$-c$&$a$\\
-$5$&$a$&$b$&$c$&$13$&$-a$&$-b$&$c$\\
-$6$&$-c$&$a$&$-b$&$14$&$-d$&$d$&$-d$\\
-$7$&$c$&$-a$&$-b$&$15$&$b$&$c$&$a$\\
+$0$&$6$&$-a$&$b$&$-c$&$8$&$9$&$b$&$-c$&$-a$\\
+$1$&$10$&$-b$&$c$&$-a$&$9$&$5$&$a$&$-b$&$-c$\\
+$2$&$0$&$d$&$d$&$d$&$10$&$12$&$c$&$a$&$b$\\
+$3$&$1$&$d$&$-d$&$-d$&$11$&$15$&$-c$&$-a$&$b$\\
+$4$&$3$&$-d$&$-d$&$d$&$12$&$11$&$-b$&$-c$&$a$\\
+$5$&$4$&$a$&$b$&$c$&$13$&$7$&$-a$&$-b$&$c$\\
+$6$&$14$&$-c$&$a$&$-b$&$14$&$2$&$-d$&$d$&$-d$\\
+$7$&$13$&$c$&$-a$&$-b$&$15$&$8$&$b$&$c$&$a$\\
 \bottomrule
 \end{tabular}
 \medskip
-\caption{The configuration $X=X(a,b,c)$.}\label{tab:shape}
+\caption{The configuration $X=X(a,b,c)$: the label $i$ of a point in the proof, its label $i'$ in the statement of \file{Showcase.lean}, and its coordinates.}\label{tab:shape}
 \end{table}
+
+\emph{Two numberings.} The label $i$ of Table~\ref{tab:shape} is the one of the certificates and of the Lean files of the proof; this note uses it everywhere except in Section~\ref{sec:polyhedron}. The statement of \file{Showcase.lean} lists the points in another order: first the four vertices with the signs $(+,+,+)$, $(+,-,-)$, $(-,+,-)$, $(-,-,+)$, then the points that arise from $(a,b,c)$, from $(b,c,a)$ and from $(c,a,b)$ by these four changes of signs. The label of a point in this order is the number $i'$ of the table. Assertions (c) and (d) of the theorem below do not depend on the numbering; assertion (e) refers to the labels $i'$.
 
 The following decimals specify a neighbourhood of the point with label $5$ and an interval for the minimum of the energy. The two lines of digits of $E_0$ are to be read as one number.
 \begingroup\small
@@ -92,16 +96,19 @@ There are numbers $a,b,c$ such that $\Xs=X(a,b,c)$ consists of sixteen distinct 
 \item[(a)] $|a-a_0|,\ |b-b_0|,\ |c-c_0|\leq 10^{-55}$.
 \item[(b)] $E_0<E(\Xs)<E_0+10^{-100}$.
 \item[(c)] For every configuration $x$ of sixteen distinct points of $\Sph^2$ we have $E(x)\geq E(\Xs)$. Equality holds if and only if $x$ is congruent to $\Xs$.
-\item[(d)] The symmetry group of $\Xs$ is $\cT$.
+\item[(d)] The symmetry group of $\Xs$ is $\cT$: the twelve maps of $\cT$ are symmetries of $\Xs$, and every symmetry of $\Xs$ is one of them.
+\item[(e)] With the labels $i'$ of Table~\ref{tab:shape}, the faces of $\Xs$ are the sixteen sets $\{i\}$, the $42$ sets $\{i,j\}$ of the pairs of the list \eqref{eq:edges} and the $28$ sets $\{i,j,k\}$ of the triples of the list \eqref{eq:tri} of Section~\ref{sec:polyhedron}.
 \end{enumerate}
 \end{theorem}
 
-In particular the symmetry group contains no reflection. In (c) it is essential that one may use all orthogonal maps. The mirror image of $\Xs$ has its energy, and no rotation carries the set of points of $\Xs$ onto its mirror image. Otherwise composition with the reflection would give an orientation reversing symmetry of $\Xs$.
+In particular the symmetry group contains no reflection. In (c) it is essential that one may use all orthogonal maps. The mirror image of $\Xs$ has its energy, and no rotation carries the set of points of $\Xs$ onto its mirror image. Otherwise composition with the reflection would give an orientation reversing symmetry of $\Xs$. By (c) a minimizer $x$ has the form $x_i=U\Xs_{\sigma(i)}$, and its symmetry group consists of the maps $USU^{-1}$ for the twelve symmetries $S$ of $\Xs$.
 
-In Lean the theorem is \lean{Thomson16.thomson\_16\_points}. The proposition \lean{Thomson16.Solution} in \file{Showcase.lean} states all four assertions with Mathlib alone. The proof in \file{Showcase_WithProofs.lean} uses no hypothesis on the points of a minimizer other than that they are distinct and lie on the unit sphere.
+By (e) the convex hull of $\Xs$ is a polyhedron whose vertices are the sixteen points, with $42$ edges and $28$ faces, all of which are triangles. The edges are the sides of the triangles. The four vertices of the tetrahedron lie on six of them and the other twelve points on five.
+
+{\sloppy In Lean the theorem is \lean{Thomson16.thomson\_16\_points}. The file \file{Showcase.lean} states it with Mathlib alone: the Euclidean space $\R^3$ with its norm and inner product, finite sums, linear isometries and permutations. The file \file{Showcase_WithProofs.lean} contains the same statement with its proof. The proof uses no hypothesis on the points of a minimizer other than that they are distinct and lie on the unit sphere. The library states the theorem as the proposition \lean{N16.Thomson16Structure} of the file \file{LeanCode/N16/Structure.lean}, for the family \lean{N16.orbit}, which is $X(a,b,c)$ with the labels $i'$. The theorem \lean{N16.thomson16Structure} of the file \file{Certificates/Theorem/Thomson16.lean} is a proof of this proposition, and \mbox{\file{Showcase_WithProofs.lean}} passes from it to the form of \file{Showcase.lean}.\par}
 
 \emph{The two parts of the proof.}
-An inequality for the energy in a box of inner products singles out a small neighbourhood of one configuration. We prove that the minimum in the box is attained in its interior and that two critical points in the neighbourhood are congruent. The symmetry follows from uniqueness. This part of the proof also gives the precision in (a) and (b).
+An inequality for the energy in a box of inner products singles out a small neighbourhood of one configuration. We prove that the minimum in the box is attained in its interior and that two critical points in the neighbourhood are congruent. The symmetry follows from uniqueness. This part of the proof also gives the precision in (a) and (b). Assertion (e) follows from (a) alone: it holds for every configuration near a table of decimal numbers (Section~\ref{sec:polyhedron}).
 
 For the other part we have to find every global minimizer in the same neighbourhood after relabelling. The equilibrium equations give identities which can be added to an inequality for the energy. We use them first for two marked points and then for counts of pairs and triples. The resulting restrictions on a graph of the sixteen points make a finite enumeration possible. Energy estimates for the graphs that remain give precisely the assertion about the neighbourhood. In particular we need this assertion only for a minimizer. An arbitrary configuration with energy close to the minimum need not satisfy the identities used to prove it.
 
@@ -494,6 +501,8 @@ By \eqref{eq:symm} every element of $\cT$ is a symmetry. To see the converse, co
 Two facts suffice. No entry equals $-1/3$, and each of the entries at labels $2,3,4,14$ occurs only once. Both facts follow already from the indicated values with errors less than $0.001$. In Lean \eqref{eq:gramfine} and the integer comparisons in \file{N16/Symmetry/Row.lean} prove them.
 
 Let $U$ be a symmetry. Each tetrahedron vertex has a partner with product $-1/3$, so $U\Xs_5$ is one of the twelve points in the orbit of $\Xs_5$. Choose $V\in\cT$ with this same image of $\Xs_5$. Then $V^{-1}U$ fixes $\Xs_5$ and must preserve its row of products. It therefore fixes the four tetrahedron vertices individually. They span $\R^3$, so $U=V$. This proves \lean{N16.Symmetry.group} and completes the proof of Theorem~\ref{thm:local}.
+
+The theorem \lean{N16.Symmetry.group} is stated for an orthogonal map $U$ with a permutation $\sigma$ of the labels such that $U\Xs_i=\Xs_{\sigma(i)}$ for all $i$. A symmetry in the sense of Section~\ref{sec:theorem} is such a map: it is injective, so it permutes the sixteen distinct points of $\Xs$ (\lean{N16.perm\_of\_isSymmetry}). Conversely a map that permutes the points maps their set onto itself. This gives (d) in the form of the definition \lean{Thomson16.HasSymmetryGroupT} of \file{Showcase.lean}; in the library it is \lean{N16.HasRotationGroup}, proved by \lean{N16.hasRotationGroup\_orbit}.
 
 \section{Bounds for the energy on a cell}\label{sec:bounds}
 
@@ -1313,7 +1322,79 @@ For each of the $96$ other boxes a three-point bound gives $E>U_0$ without assum
 Let $x$ be a global minimizer. By Theorem~\ref{thm:enum} it has a numbering in the catalogue. The exclusions just proved leave only the cell $K^+$. The cover of that cell and the $96$ further exclusions give a permutation $\sigma$ such that $y=(x_{\sigma(i)})_i$ lies in $K$. Since $E(y)=E(x)$, inequality \eqref{eq:inner} is the assertion of the theorem.
 \end{proof}
 
-This proves Theorem~\ref{thm:main}. For $x\in K^+$ with $E(x)\leq E(\Xs)$ the cover alone gives membership in $K$ after relabelling. By Theorem~\ref{thm:local}, $x$ is congruent to $\Xs$. This gives the separate result \lean{Thomson16.thomson\_16\_candidate}.
+This proves Theorem~\ref{thm:main}. For $x\in K^+$ with $E(x)\leq E(\Xs)$ the cover alone gives membership in $K$ after relabelling. By Theorem~\ref{thm:local}, $x$ is congruent to $\Xs$. This gives the separate result \lean{N16.Precision.branch}, which does not use the enumeration.
+
+\section{The polyhedron}\label{sec:polyhedron}
+
+This section contains the proof of (e) of Theorem~\ref{thm:main}. It uses (a) and nothing else: the statement holds for every configuration near a table of decimal numbers, and its proof needs no certificate. In this section the points carry the labels of the statement of \file{Showcase.lean}, the numbers $i'$ of Table~\ref{tab:shape}, and $i,j,k,l$ denote such labels.
+
+Let
+\begin{align*}
+ d^\circ&=0.577350269189626, & a^\circ&=0.910191940521804,\\
+ b^\circ&=0.335122318655295, & c^\circ&=-0.243400211479473,
+\end{align*}
+and let $X^\circ$ be the configuration of Table~\ref{tab:shape} with these four numbers in place of $d,a,b,c$, in the labels of the statement. Thus $X^\circ_0,\dots,X^\circ_3$ are the points $(d^\circ,d^\circ,d^\circ)$, $(d^\circ,-d^\circ,-d^\circ)$, $(-d^\circ,d^\circ,-d^\circ)$, $(-d^\circ,-d^\circ,d^\circ)$, and $X^\circ_{4+4k+s}$ arises from $(a^\circ,b^\circ,c^\circ)$ by the cyclic permutation of the coordinates by $k$ places and the change of signs with the number $s$ in this order. Let $\cP$ be the set of the $42$ pairs
+\begin{equation}\label{eq:edges}
+\begin{gathered}
+(0,4),\ (0,5),\ (0,8),\ (0,11),\ (0,12),\ (0,14),\ (1,4),\ (1,5),\ (1,9),\ (1,10),\ (1,13),\\
+(1,15),\ (2,6),\ (2,7),\ (2,9),\ (2,10),\ (2,12),\ (2,14),\ (3,6),\ (3,7),\ (3,8),\ (3,11),\\
+(3,13),\ (3,15),\ (4,5),\ (4,9),\ (4,14),\ (5,8),\ (5,15),\ (6,7),\ (6,11),\ (6,12),\ (7,10),\\
+(7,13),\ (8,11),\ (8,15),\ (9,10),\ (9,14),\ (10,13),\ (11,12),\ (12,14),\ (13,15)
+\end{gathered}
+\end{equation}
+and $\cF$ the set of the $28$ triples
+\begin{equation}\label{eq:tri}
+\begin{gathered}
+(0,4,5),\ (0,4,14),\ (0,5,8),\ (0,8,11),\ (0,11,12),\ (0,12,14),\ (1,4,5),\ (1,4,9),\\
+(1,5,15),\ (1,9,10),\ (1,10,13),\ (1,13,15),\ (2,6,7),\ (2,6,12),\ (2,7,10),\ (2,9,10),\\
+(2,9,14),\ (2,12,14),\ (3,6,7),\ (3,6,11),\ (3,7,13),\ (3,8,11),\ (3,8,15),\ (3,13,15),\\
+(4,9,14),\ (5,8,15),\ (6,11,12),\ (7,10,13).
+\end{gathered}
+\end{equation}
+
+\begin{theorem}\label{thm:poly}
+Let $x$ be a configuration of sixteen points of $\R^3$ with $|x_{i,k}-X^\circ_{i,k}|\leq10^{-10}$ for all $i$ and $k$, where $x_{i,k}$ and $X^\circ_{i,k}$ denote the $k$-th coordinates of the points $x_i$ and $X^\circ_i$. Then the faces of $x$ are the sixteen sets $\{i\}$, the $42$ sets $\{i,j\}$ with $(i,j)\in\cP$ and the $28$ sets $\{i,j,k\}$ with $(i,j,k)\in\cF$. Moreover $0.472\leq\ip{x_i}{x_j}\leq0.657$ for $(i,j)\in\cP$, and $\ip{x_i}{x_j}\leq0.002$ for the other pairs $i<j$.
+\end{theorem}
+
+\begin{proof}[Proof of \textup{(e)} of Theorem~\ref{thm:main}]
+The configuration $\Xs$ with the labels of the statement satisfies the hypothesis of Theorem~\ref{thm:poly}. In fact $a$, $b$, $c$ differ from $a_0$, $b_0$, $c_0$ by at most $10^{-55}$ by (a), these differ from $a^\circ$, $b^\circ$, $c^\circ$ by less than $10^{-15}$, and $0.57735026918\leq d\leq0.57735026919$ by comparison of squares. This is \lean{N16.orbitRows\_close}.
+\end{proof}
+
+{\sloppy In Lean the two statements of Theorem~\ref{thm:poly} are the propositions \lean{N16.Polyhedron} and \lean{N16.EdgeAngles} of the file \file{LeanCode/N16/Polyhedron.lean}, with the proofs \lean{polyhedron\_of\_close} and \lean{edgeAngles\_of\_close} of the file \file{LeanCode/N16/Analytic/Polyhedron.lean}. For points of the unit sphere the bounds for the inner products say that the two points of an edge have an angular distance between $48^{\circ}$ and $62^{\circ}$, and that the points of every other pair are more than $89^{\circ}$ apart. Thus the edges of the polyhedron are the $42$ contacts of $\Xs$ of Section~\ref{sec:catalogue}. Every edge is a side of exactly two of the triangles (\lean{edge\_two\_triangles}). The four vertices of the tetrahedron lie on six edges and the other points on five (\lean{polyDegrees}). The proof is the one for thirteen points \cite{T13}, with the table and the two lists of this section.\par}
+
+\begin{proof}[Proof of Theorem~\ref{thm:poly}]
+\emph{Orientations.} For four labels let
+\[
+ [i,j,k,l]=\det\bigl(x_j-x_i,\ x_k-x_i,\ x_l-x_i\bigr)=\bigl\langle(x_j-x_i)\times(x_k-x_i),\ x_l-x_i\bigr\rangle ,
+\]
+six times the oriented volume of the tetrahedron with these corners. Its sign is the side of the point $x_l$ with respect to the plane through $x_i$, $x_j$ and $x_k$. For the table $X^\circ$ the number $[i,j,k,l]$ is an integer in units of $10^{-45}$, which the kernel computes. For $x$ it differs from the number of the table by at most $10^{-7}$: the determinant is linear in each of its three vectors, their coordinates are at most $3$ in absolute value, and they differ from those of the table by at most $2\cdot10^{-10}$. Every determinant whose sign the proof uses is at least $\tfrac1{10}$ in absolute value for the table, so that it has the same sign for $x$. For a triangle of $\cF$ and a further point the least absolute value is $0.2205$.
+
+\emph{The triangles are faces.} For each triple $(i,j,k)\in\cF$ the thirteen numbers $[i,j,k,l]$, $l\notin\{i,j,k\}$, have the same sign $\epsilon$; the kernel checks this for the table. Let $u=-\epsilon\,(x_j-x_i)\times(x_k-x_i)$ and $c=\ip{u}{x_i}$. Then $\ip{u}{x_l}-c=-\epsilon\,[i,j,k,l]$, which is $0$ for $l\in\{i,j,k\}$ and negative for every other $l$. So $\{i,j,k\}$ is a face.
+
+\emph{Edges and vertices are faces.} Let $S$ and $T$ be faces, with the vectors $u$, $v$ and the numbers $c$, $d$, and let $S\cap T\neq\emptyset$. Then $S\cap T$ is a face: we have $\ip{u+v}{x_l}\leq c+d$ for all $l$, with equality exactly for $l\in S\cap T$, and if $u+v=0$, then equality holds for all $l$, so that $S\cap T=S$. Every pair of $\cP$ is the intersection of two triples of $\cF$, and so is every single label; these are two checks of the kernel.
+
+\emph{There are no other faces.} Let $S$ be a face with the vector $u\neq0$ and the number $c$, and let $a_l=\ip{u}{x_l}-c$. Then $a_l\leq0$ for all $l$, and $a_l=0$ exactly for $l\in S$.
+
+Let $i<j$ be labels of $S$. We claim that $(i,j)\in\cP$. Otherwise there are labels $p,q,r$ with
+\[
+ [i,p,q,r]>0,\qquad[i,j,q,r]>0,\qquad[i,p,j,r]>0,\qquad[i,p,q,j]>0 ;
+\]
+a list of such labels for the $78$ pairs outside $\cP$ is part of the proof (\lean{nonEdgeCert}). By Cramer's rule
+\[
+ [i,p,q,r]\,(x_j-x_i)=[i,j,q,r]\,(x_p-x_i)+[i,p,j,r]\,(x_q-x_i)+[i,p,q,j]\,(x_r-x_i) ,
+\]
+so that the vector from $x_i$ to $x_j$ is a combination with positive coefficients of three vectors to other points. The inner product with $u$ gives $0=[i,j,q,r]\,a_p+[i,p,j,r]\,a_q+[i,p,q,j]\,a_r$, since $a_i=a_j=0$. No term on the right is positive, hence $a_p=a_q=a_r=0$. So $u$ is orthogonal to three vectors with the determinant $[i,p,q,r]\neq0$, and $u=0$, a contradiction.
+
+Let $i<j<k$ be labels of $S$, and let $n=(x_j-x_i)\times(x_k-x_i)$. The vector $u$ is orthogonal to $x_j-x_i$ and to $x_k-x_i$, which gives the identity
+\[
+ |n|^2\,a_l=\ip{u}{n}\,[i,j,k,l]\qquad\text{for all }l .
+\]
+If $[i,j,k,l]\neq0$ for some $l$, then $n\neq0$, and $\ip{u}{n}\neq0$: otherwise $a_l=0$ for all $l$, and $u$ would be orthogonal to three vectors with a determinant other than $0$. Since $a_l\leq0$ for all $l$, the numbers $[i,j,k,l]$ then have no two opposite signs. For a triple $i<j<k$ outside $\cF$ there are labels $l$, $l'$ with $[i,j,k,l]>0>[i,j,k,l']$; the kernel finds them for each of the $532$ triples. So $(i,j,k)\in\cF$. Then $[i,j,k,l]\neq0$ for all $l\notin\{i,j,k\}$, hence $a_l\neq0$, and $S=\{i,j,k\}$.
+
+So $S$ has one label, or two labels that form a pair of $\cP$, or three labels that form a triple of $\cF$.
+
+\emph{The inner products.} The inner product of two points of $x$ differs from that of the table by at most $10^{-9}$. For the table the inner products lie between $0.4725$ and $0.6569$ for the pairs of $\cP$ and are at most $0.00192$ for the other pairs; this is one check of the kernel.
+\end{proof}
 
 \section{The proof in Lean}\label{sec:lean}
 
@@ -1321,7 +1402,9 @@ The methods of the local comparison and of the circular kernels follow the proof
 
 The Lean files for the comparison at a critical point are in the folder \file{Analytic/} under \file{LeanCode/N16/}, and those for the two forms in \file{Local/}. The estimates at a point with small tangential force are in \file{LeanCode/N16/Precision/}. The theorem \lean{N16.Precision.solution} takes as its hypothesis the assertion that every global minimizer belongs to $\cN$ after relabelling. The theorem \lean{N16.Symmetry.group} then identifies the symmetry group of the particular representative.
 
-The files for separation, crossings and counts in \file{LeanCode/N16/} give the hypotheses on a minimizing graph, including the use of \eqref{eq:stationary}. The theorem \lean{N16.Minimum.aggregate} of \file{Certificates/Reduction.lean} gives Table~\ref{tab:counts}. The file \file{Certificates/Fan/Assembly/All.lean} joins the five lists of continuations. Their conclusion is used by \lean{N16.penalty\_of\_enumeration} in \file{Certificates/Localization.lean}. This is Theorem~\ref{thm:global} with the catalogue assertion as hypothesis. The implication from that theorem to membership in $\cN$ is \lean{N16.localization\_of\_penalty}. The public theorem applies \lean{Thomson16.thomson\_16\_of\_census} to the proved \lean{N16.Graph.Fan.census}.
+The files for separation, crossings and counts in \file{LeanCode/N16/} give the hypotheses on a minimizing graph, including the use of \eqref{eq:stationary}. The theorem \lean{N16.Minimum.aggregate} of \file{Certificates/Reduction.lean} gives Table~\ref{tab:counts}. The file \file{Certificates/Fan/Assembly/All.lean} joins the five lists of continuations. Their conclusion is used by \lean{N16.penalty\_of\_enumeration} in \file{Certificates/Localization.lean}. This is Theorem~\ref{thm:global} with the catalogue assertion as hypothesis. The implication from that theorem to membership in $\cN$ is \lean{N16.localization\_of\_penalty}.
+
+The file \file{Certificates/Theorem/Thomson16.lean} joins the two parts. Its theorem \lean{N16.localization} is the assertion that every global minimizer belongs to $\cN$ after relabelling, obtained from \lean{N16.Graph.Fan.covered}. Its theorem \lean{N16.thomson16Structure} applies \lean{N16.thomson16Structure\_of} of \file{LeanCode/N16/Structure.lean} to this assertion. That theorem takes (a) to (d) of Theorem~\ref{thm:main} from \lean{N16.Precision.solution} and \lean{N16.Symmetry.group}, passes to the labels of the statement by the permutation \lean{N16.toProof} of Table~\ref{tab:shape}, and obtains (e) from Theorem~\ref{thm:poly}. The file of Theorem~\ref{thm:poly} uses the table $X^\circ$ and no generated module: eleven evaluations of the kernel in integers establish its facts about the table and the two lists. Finally \file{Showcase_WithProofs.lean} passes to the definitions of \file{Showcase.lean}: the family, the twelve rotations and the faces are the same objects under other names.
 
 The certificates consist of integers, lists of cases and instructions for checking them. The general theorems about the checks are proved separately. The kernel evaluates the checks on the particular data and those theorems give the required statements over the reals and over finite graphs. The programs that find the data have no part in this deduction. In particular the separate computer-assisted proof in \file{Certificates/Reference/} is not a premise of the Lean proof. The theorem \lean{Thomson16.thomson\_16\_points} depends only on the three standard axioms \lean{propext}, \lean{Classical.choice} and \lean{Quot.sound}.
 
