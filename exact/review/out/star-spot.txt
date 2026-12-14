@@ -1,9 +1,0 @@
-box-star-d060-D6-c0150.cert.json.gz: c = 3/200; configuration built from tau: energy 92.91165530254494369072369, value 92.91165530254494369072369, least distance to an end of an interval 0.0600; B = 92.91165530254484556607040; value - B = +9.8125e-14  ok
-box-star-d060-D6-c0150.cert.json.gz: c = 3/200; after minimizing the energy: energy 92.91165530254494369072369, value 92.91165530254494369072369, least distance to an end of an interval 0.0600; B = 92.91165530254484556607040; value - B = +9.8125e-14  ok
-    (Gram error of the built configuration 1.2e-12; gradient after 137 iterations 2.8e-13; largest |Gram - tau| after minimizing 7.0e-13)
-box-star-d120-D6-c0030.cert.json.gz: c = 3/1000; configuration built from tau: energy 92.91165530254494369072369, value 92.91165530254494369072369, least distance to an end of an interval 0.1031; B = 92.91165530254480259256417; value - B = +1.4110e-13  ok
-box-star-d120-D6-c0030.cert.json.gz: c = 3/1000; after minimizing the energy: energy 92.91165530254494369072369, value 92.91165530254494369072369, least distance to an end of an interval 0.1031; B = 92.91165530254480259256417; value - B = +1.4110e-13  ok
-    (Gram error of the built configuration 1.2e-12; gradient after 137 iterations 2.8e-13; largest |Gram - tau| after minimizing 7.0e-13)
-near-r-30-d120-b120-D6-c0030.cert.json.gz: c = 3/1000; configuration built from tau: energy 92.91165530254494369072369, value 92.91165530254494369072369, least distance to an end of an interval 0.1031; B = 92.91165530254478105552246; value - B = +1.6264e-13  ok
-near-r-30-d120-b120-D6-c0030.cert.json.gz: c = 3/1000; after minimizing the energy: energy 92.91165530254494369072369, value 92.91165530254494369072369, least distance to an end of an interval 0.1031; B = 92.91165530254478105552246; value - B = +1.6264e-13  ok
-    (Gram error of the built configuration 1.2e-12; gradient after 137 iterations 2.8e-13; largest |Gram - tau| after minimizing 7.0e-13)

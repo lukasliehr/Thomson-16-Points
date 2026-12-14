@@ -1,0 +1,373 @@
+module
+public import N16.Typed.Bank
+public import Certificates.Graph.Prefix11.R7
+public import Certificates.Cones.Proofs.Cone03
+public import Certificates.Cones.Proofs.Cone05
+public import Certificates.Cones.Proofs.Cone10
+public import Certificates.Cones.Proofs.Cone11
+public import Certificates.Cones.Proofs.Cone12
+public import Certificates.Cones.Proofs.Cone17
+public import Certificates.Cones.Proofs.Cone21
+public import Certificates.Cones.Proofs.Cone29
+public import Certificates.Cones.Proofs.Cone33
+public import Certificates.Cones.Proofs.Cone34
+public import Certificates.Patches.Proofs.Later0066
+public import Certificates.Patches.Proofs.Later0068
+public import Certificates.Patches.Proofs.Later0082
+public import Certificates.Patches.Proofs.Later0093
+public import Certificates.Patches.Proofs.Later0094
+public import Certificates.Patches.Proofs.Later0103
+public import Certificates.Patches.Proofs.Later0104
+public import Certificates.Patches.Proofs.Later0118
+public import Certificates.Patches.Proofs.Later0123
+public import Certificates.Patches.Proofs.Later0126
+public import Certificates.Patches.Proofs.Later0136
+public import Certificates.Patches.Proofs.Later0169
+public import Certificates.Patches.Proofs.Later0193
+public import Certificates.Patches.Proofs.Later0199
+public import Certificates.Patches.Proofs.Later0227
+public import Certificates.Patches.Proofs.Later0241
+public import Certificates.Patches.Proofs.Later0249
+public import Certificates.Patches.Proofs.Later0254
+public import Certificates.Patches.Proofs.Later0267
+public import Certificates.Patches.Proofs.Later0269
+public import Certificates.Patches.Proofs.Later0283
+public import Certificates.Patches.Proofs.Later0295
+public import Certificates.Patches.Proofs.Later0296
+public import Certificates.Patches.Proofs.Later0314
+public import Certificates.Patches.Proofs.Later0334
+public import Certificates.Patches.Proofs.Later0346
+public import Certificates.Patches.Proofs.Later0381
+public import Certificates.Patches.Proofs.Later0399
+public import Certificates.Patches.Proofs.Later0402
+public import Certificates.Patches.Proofs.Later0406
+public import Certificates.Patches.Proofs.Later0416
+public import Certificates.Patches.Proofs.Later0418
+public import Certificates.Patches.Proofs.Later0420
+public import Certificates.Patches.Proofs.Later0421
+public import Certificates.Patches.Proofs.Later0451
+public import Certificates.Patches.Proofs.Later0452
+public import Certificates.Patches.Proofs.Later0453
+public import Certificates.Patches.Proofs.Later0484
+public import Certificates.Patches.Proofs.Later0486
+public import Certificates.Patches.Proofs.Later0503
+public import Certificates.Patches.Proofs.Later0506
+public import Certificates.Patches.Proofs.Later2728
+public import Certificates.Patches.Proofs.Later2730
+public import Certificates.Patches.Proofs.Later2733
+public import Certificates.Patches.Proofs.Later2734
+public import Certificates.Patches.Proofs.Later2735
+public import Certificates.Patches.Proofs.Later2737
+public import Certificates.Patches.Proofs.Later2739
+public import Certificates.Patches.Proofs.Later2740
+public import Certificates.Patches.Proofs.Later2741
+public import Certificates.Patches.Proofs.Later2743
+public import Certificates.Patches.Proofs.Later2744
+public import Certificates.Patches.Proofs.Later2746
+public import Certificates.Patches.Proofs.Later2747
+public import Certificates.Patches.Proofs.Later5835
+public import Certificates.Patches.Proofs.Later5887
+public import Certificates.Patches.Proofs.Later5910
+public import Certificates.Patches.Proofs.Later5952
+public import Certificates.Patches.Proofs.Later5973
+public import Certificates.Patches.Proofs.Later5974
+public import Certificates.Patches.Proofs.Later5977
+public import Certificates.Patches.Proofs.Later5994
+public import Certificates.Patches.Proofs.Later6029
+public import Certificates.Patches.Proofs.Later6049
+public import Certificates.Patches.Proofs.Later6163
+public import Certificates.Patches.Proofs.Later6168
+public import Certificates.Patches.Proofs.Later6170
+public import Certificates.Patches.Proofs.Later6203
+public import Certificates.Patches.Proofs.Later6231
+public import Certificates.Patches.Proofs.Later6232
+public import Certificates.Patches.Proofs.Later6238
+public import Certificates.Patches.Proofs.Later6239
+public import Certificates.Patches.Proofs.Later6248
+public import Certificates.Patches.Proofs.Later6268
+public import Certificates.Patches.Proofs.Later6274
+public import Certificates.Patches.Proofs.Later6284
+public import Certificates.Patches.Proofs.Later6290
+public import Certificates.Patches.Proofs.Later6292
+public import Certificates.Patches.Proofs.Later6317
+public import Certificates.Patches.Proofs.Later6362
+public import Certificates.Patches.Proofs.Later6385
+public import Certificates.Patches.Proofs.Later6394
+public import Certificates.Patches.Proofs.Later6463
+public import Certificates.Patches.Proofs.Later6581
+public import Certificates.Patches.Proofs.Later6582
+public import Certificates.Patches.Proofs.Patch0004
+public import Certificates.Patches.Proofs.Patch0009
+public import Certificates.Patches.Proofs.Patch0020
+public import Certificates.Patches.Proofs.Patch0022
+public import Certificates.Patches.Proofs.Patch0023
+public import Certificates.Patches.Proofs.Patch0024
+public import Certificates.Patches.Proofs.Patch0025
+public import Certificates.Patches.Proofs.Patch0027
+public import Certificates.Patches.Proofs.Patch0028
+public import Certificates.Patches.Proofs.Patch0029
+public import Certificates.Patches.Proofs.Patch0031
+public import Certificates.Patches.Proofs.Patch0032
+public import Certificates.Patches.Proofs.Patch0034
+public import Certificates.Patches.Proofs.Patch0035
+public import Certificates.Patches.Proofs.Patch0036
+public import Certificates.Patches.Proofs.Patch0037
+public import Certificates.Patches.Proofs.Patch0038
+public import Certificates.Patches.Proofs.Patch0039
+public import Certificates.Patches.Proofs.Patch0040
+public import Certificates.Patches.Proofs.Patch0041
+public import Certificates.Patches.Proofs.Patch0042
+public import Certificates.Patches.Proofs.Patch0043
+public import Certificates.Patches.Proofs.Patch0059
+public import Certificates.Patches.Proofs.Patch0062
+public import Certificates.Patches.Proofs.Patch0065
+public import Certificates.Patches.Proofs.Patch0066
+public import Certificates.Patches.Proofs.Patch0067
+public import Certificates.Patches.Proofs.Patch0068
+public import Certificates.Patches.Proofs.Patch0070
+public import Certificates.Patches.Proofs.Patch0072
+public import Certificates.Patches.Proofs.Patch0073
+public import Certificates.Patches.Proofs.Patch0075
+public import Certificates.Patches.Proofs.Patch0077
+public import Certificates.Patches.Proofs.Patch0079
+public import Certificates.Patches.Proofs.Patch0083
+public import Certificates.Patches.Proofs.Patch0084
+public import Certificates.Patches.Proofs.Patch0085
+public import Certificates.Patches.Proofs.Patch0086
+public import Certificates.Patches.Proofs.Patch0088
+public import Certificates.Patches.Proofs.Patch0089
+public import Certificates.Patches.Proofs.Patch0092
+public import Certificates.Patches.Proofs.Patch0094
+public import Certificates.Patches.Proofs.Patch0097
+public import Certificates.Patches.Proofs.Patch0099
+public import Certificates.Patches.Proofs.Patch0100
+public import Certificates.Patches.Proofs.Patch0103
+public import Certificates.Patches.Proofs.Patch0126
+public import Certificates.Patches.Proofs.Patch0129
+public import Certificates.Patches.Proofs.Patch0133
+public import Certificates.Patches.Proofs.Patch0139
+public import Certificates.Patches.Proofs.Patch0144
+public import Certificates.Patches.Proofs.Patch0146
+public import Certificates.Patches.Proofs.Patch0147
+public import Certificates.Patches.Proofs.Patch0148
+public import Certificates.Patches.Proofs.Patch0169
+public import Certificates.Patches.Proofs.Patch0184
+public import Certificates.Patches.Proofs.Patch0188
+public import Certificates.Patches.Proofs.Patch0192
+public import Certificates.Patches.Proofs.Patch0193
+public import Certificates.Patches.Proofs.Patch0201
+public import Certificates.Patches.Proofs.Patch0205
+public import Certificates.Patches.Proofs.Patch0207
+public import Certificates.Patches.Proofs.Patch0208
+public import Certificates.Patches.Proofs.Patch0209
+public import Certificates.Patches.Proofs.Patch0210
+public import Certificates.Patches.Proofs.Patch0215
+public import Certificates.Patches.Proofs.Patch0226
+public import Certificates.Patches.Proofs.Patch0239
+public import Certificates.Patches.Proofs.Patch0312
+public import Certificates.Patches.Proofs.Patch0346
+public import Certificates.Patches.Proofs.Patch0352
+public import Certificates.Patches.Proofs.Patch0356
+public import Certificates.Patches.Proofs.Patch0420
+public import Certificates.Patches.Proofs.Patch0445
+public import Certificates.Patches.Proofs.Patch0500
+public import Certificates.Patches.Proofs.Patch0507
+public import Certificates.Patches.Proofs.Patch0515
+
+set_option maxHeartbeats 0
+set_option maxRecDepth 200000
+@[expose] public section
+namespace N16.Graph.Prefix11.R7
+open N16.Typed
+
+private theorem partial160 {x : Family} (hx : Minimum x) : Accounted x [⟨5, 863, 1⟩, ⟨5, 859, 1⟩, ⟨5, 591, 1⟩, ⟨5, 843, 1⟩, ⟨5, 587, 1⟩, ⟨6, 25951, 1⟩, ⟨6, 25947, 1⟩] bad 160 :=
+  (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step Accounted.start
+    (.earlierRoot (by simp only [List.mem_cons]; exact Or.inl rfl)))
+    (.earlierRoot (by simp only [List.mem_cons]; exact Or.inr (Or.inl rfl))))
+    (.earlierRoot (by simp only [List.mem_cons]; exact Or.inr (Or.inr (Or.inl rfl)))))
+    (.earlierRoot (by simp only [List.mem_cons]; exact Or.inr (Or.inr (Or.inr (Or.inl rfl))))))
+    (.earlierRoot (by simp only [List.mem_cons]; exact Or.inr (Or.inr (Or.inr (Or.inr (Or.inl rfl)))))))
+    (.earlierRoot (by simp only [List.mem_cons]; exact Or.inr (Or.inr (Or.inr (Or.inr (Or.inr (Or.inl rfl))))))))
+    (.earlierRoot (by simp only [List.mem_cons]; exact Or.inr (Or.inr (Or.inr (Or.inr (Or.inr (Or.inr (Or.inl rfl)))))))))
+    (.clique rfl))
+    (.threePages rfl))
+    (.degree (Or.inl ⟨by decide +kernel,by decide +kernel⟩)))
+    (.degree (Or.inl ⟨by decide +kernel,by decide +kernel⟩)))
+    (.degree (Or.inr ⟨by decide +kernel,by decide +kernel⟩)))
+    (.excluded (Cone05.exclusion hx)))
+    (.excluded (Patch0004.exclusion hx)))
+    (.excluded (Patch0009.exclusion hx)))
+    (.excluded (Patch0020.exclusion hx)))
+    (.excluded (Patch0022.exclusion hx)))
+    (.excluded (Patch0024.exclusion hx)))
+    (.excluded (Patch0025.exclusion hx)))
+    (.excluded (Patch0027.exclusion hx)))
+    (.excluded (Patch0028.exclusion hx)))
+    (.excluded (Patch0031.exclusion hx)))
+    (.excluded (Patch0032.exclusion hx)))
+    (.excluded (Patch0034.exclusion hx)))
+    (.excluded (Patch0036.exclusion hx)))
+    (.excluded (Patch0038.exclusion hx)))
+    (.excluded (Patch0039.exclusion hx)))
+    (.excluded (Patch0040.exclusion hx)))
+    (.excluded (Patch0041.exclusion hx)))
+    (.excluded (Patch0042.exclusion hx)))
+    (.excluded (Patch0043.exclusion hx)))
+    (.excluded (Patch0070.exclusion hx)))
+    (.excluded (Patch0073.exclusion hx)))
+    (.excluded (Patch0075.exclusion hx)))
+    (.excluded (Patch0077.exclusion hx)))
+    (.excluded (Patch0097.exclusion hx)))
+    (.excluded (Patch0100.exclusion hx)))
+    (.excluded (Patch0126.exclusion hx)))
+    (.excluded (Patch0129.exclusion hx)))
+    (.excluded (Patch0139.exclusion hx)))
+    (.excluded (Patch0144.exclusion hx)))
+    (.excluded (Patch0146.exclusion hx)))
+    (.excluded (Later5974.exclusion hx)))
+    (.excluded (Patch0147.exclusion hx)))
+    (.excluded (Patch0188.exclusion hx)))
+    (.excluded (Patch0192.exclusion hx)))
+    (.excluded (Patch0193.exclusion hx)))
+    (.excluded (Later6029.exclusion hx)))
+    (.excluded (Patch0201.exclusion hx)))
+    (.excluded (Patch0205.exclusion hx)))
+    (.excluded (Patch0207.exclusion hx)))
+    (.excluded (Patch0208.exclusion hx)))
+    (.excluded (Patch0209.exclusion hx)))
+    (.excluded (Patch0210.exclusion hx)))
+    (.excluded (Later6049.exclusion hx)))
+    (.excluded (Patch0215.exclusion hx)))
+    (.excluded (Patch0226.exclusion hx)))
+    (.excluded (Patch0239.exclusion hx)))
+    (.excluded (Later0066.exclusion hx)))
+    (.excluded (Later0068.exclusion hx)))
+    (.excluded (Later0082.exclusion hx)))
+    (.excluded (Later0093.exclusion hx)))
+    (.excluded (Later0094.exclusion hx)))
+    (.excluded (Later0103.exclusion hx)))
+    (.excluded (Later0104.exclusion hx)))
+    (.excluded (Later0118.exclusion hx)))
+    (.excluded (Later0123.exclusion hx)))
+    (.excluded (Later0126.exclusion hx)))
+    (.excluded (Later0136.exclusion hx)))
+    (.excluded (Later0169.exclusion hx)))
+    (.excluded (Later0193.exclusion hx)))
+    (.excluded (Later0199.exclusion hx)))
+    (.excluded (Later0227.exclusion hx)))
+    (.excluded (Later0241.exclusion hx)))
+    (.excluded (Later0249.exclusion hx)))
+    (.excluded (Later0254.exclusion hx)))
+    (.excluded (Later0267.exclusion hx)))
+    (.excluded (Later0269.exclusion hx)))
+    (.excluded (Later0283.exclusion hx)))
+    (.excluded (Later0295.exclusion hx)))
+    (.excluded (Later0296.exclusion hx)))
+    (.excluded (Later0314.exclusion hx)))
+    (.excluded (Later0334.exclusion hx)))
+    (.excluded (Later0346.exclusion hx)))
+    (.excluded (Later0381.exclusion hx)))
+    (.excluded (Later0399.exclusion hx)))
+    (.excluded (Later0402.exclusion hx)))
+    (.excluded (Later0406.exclusion hx)))
+    (.excluded (Later0416.exclusion hx)))
+    (.excluded (Later0418.exclusion hx)))
+    (.excluded (Later0420.exclusion hx)))
+    (.excluded (Later0421.exclusion hx)))
+    (.excluded (Later0451.exclusion hx)))
+    (.excluded (Later0452.exclusion hx)))
+    (.excluded (Later0453.exclusion hx)))
+    (.excluded (Later0484.exclusion hx)))
+    (.excluded (Later0486.exclusion hx)))
+    (.excluded (Later0503.exclusion hx)))
+    (.excluded (Later0506.exclusion hx)))
+    (.excluded (Later2728.exclusion hx)))
+    (.excluded (Later2730.exclusion hx)))
+    (.excluded (Later2733.exclusion hx)))
+    (.excluded (Later2734.exclusion hx)))
+    (.excluded (Later2735.exclusion hx)))
+    (.excluded (Later2737.exclusion hx)))
+    (.excluded (Later2739.exclusion hx)))
+    (.excluded (Later2740.exclusion hx)))
+    (.excluded (Later2741.exclusion hx)))
+    (.excluded (Later2743.exclusion hx)))
+    (.excluded (Later2744.exclusion hx)))
+    (.excluded (Later2746.exclusion hx)))
+    (.excluded (Later2747.exclusion hx)))
+    (.excluded (Cone03.exclusion hx)))
+    (.excluded (Cone10.exclusion hx)))
+    (.excluded (Cone11.exclusion hx)))
+    (.excluded (Cone12.exclusion hx)))
+    (.excluded (Cone17.exclusion hx)))
+    (.excluded (Cone21.exclusion hx)))
+    (.excluded (Patch0023.exclusion hx)))
+    (.excluded (Patch0029.exclusion hx)))
+    (.excluded (Later5835.exclusion hx)))
+    (.excluded (Patch0035.exclusion hx)))
+    (.excluded (Patch0037.exclusion hx)))
+    (.excluded (Cone29.exclusion hx)))
+    (.excluded (Patch0059.exclusion hx)))
+    (.excluded (Patch0062.exclusion hx)))
+    (.excluded (Patch0065.exclusion hx)))
+    (.excluded (Patch0066.exclusion hx)))
+    (.excluded (Patch0067.exclusion hx)))
+    (.excluded (Patch0068.exclusion hx)))
+    (.excluded (Patch0072.exclusion hx)))
+    (.excluded (Later5887.exclusion hx)))
+    (.excluded (Patch0079.exclusion hx)))
+    (.excluded (Patch0083.exclusion hx)))
+    (.excluded (Patch0084.exclusion hx)))
+    (.excluded (Patch0085.exclusion hx)))
+    (.excluded (Patch0086.exclusion hx)))
+    (.excluded (Patch0088.exclusion hx)))
+    (.excluded (Patch0089.exclusion hx)))
+    (.excluded (Patch0092.exclusion hx)))
+    (.excluded (Cone33.exclusion hx)))
+    (.excluded (Patch0094.exclusion hx)))
+    (.excluded (Cone34.exclusion hx)))
+    (.excluded (Later5910.exclusion hx)))
+    (.excluded (Patch0099.exclusion hx)))
+    (.excluded (Patch0103.exclusion hx)))
+    (.excluded (Later5952.exclusion hx)))
+    (.excluded (Patch0133.exclusion hx)))
+    (.excluded (Later5973.exclusion hx)))
+    (.excluded (Patch0148.exclusion hx)))
+    (.excluded (Later5977.exclusion hx)))
+    (.excluded (Later5994.exclusion hx)))
+    (.excluded (Patch0169.exclusion hx)))
+    (.excluded (Patch0184.exclusion hx)))
+    (.excluded (Later6163.exclusion hx)))
+    (.excluded (Patch0312.exclusion hx)))
+    (.excluded (Later6168.exclusion hx)))
+    (.excluded (Later6170.exclusion hx)))
+    (.excluded (Later6203.exclusion hx)))
+    (.excluded (Later6231.exclusion hx)))
+
+theorem accounted {x : Family} (hx : Minimum x) : Accounted x [⟨5, 863, 1⟩, ⟨5, 859, 1⟩, ⟨5, 591, 1⟩, ⟨5, 843, 1⟩, ⟨5, 587, 1⟩, ⟨6, 25951, 1⟩, ⟨6, 25947, 1⟩] bad 184 :=
+  (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (Accounted.step (partial160 hx)
+    (.excluded (Later6232.exclusion hx)))
+    (.excluded (Later6238.exclusion hx)))
+    (.excluded (Later6239.exclusion hx)))
+    (.excluded (Later6248.exclusion hx)))
+    (.excluded (Patch0346.exclusion hx)))
+    (.excluded (Patch0352.exclusion hx)))
+    (.excluded (Later6268.exclusion hx)))
+    (.excluded (Later6274.exclusion hx)))
+    (.excluded (Patch0356.exclusion hx)))
+    (.excluded (Later6284.exclusion hx)))
+    (.excluded (Later6290.exclusion hx)))
+    (.excluded (Later6292.exclusion hx)))
+    (.excluded (Later6317.exclusion hx)))
+    (.excluded (Later6362.exclusion hx)))
+    (.excluded (Later6385.exclusion hx)))
+    (.excluded (Later6394.exclusion hx)))
+    (.excluded (Patch0420.exclusion hx)))
+    (.excluded (Patch0445.exclusion hx)))
+    (.excluded (Later6463.exclusion hx)))
+    (.excluded (Patch0500.exclusion hx)))
+    (.excluded (Patch0507.exclusion hx)))
+    (.excluded (Patch0515.exclusion hx)))
+    (.excluded (Later6581.exclusion hx)))
+    (.excluded (Later6582.exclusion hx)))
+
+end N16.Graph.Prefix11.R7

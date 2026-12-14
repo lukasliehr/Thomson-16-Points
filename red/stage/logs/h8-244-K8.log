@@ -1,8 +1,0 @@
-cell: sizes [1, 1, 1, 1, 1, 1, 1, 1, 8], 93 triple types, 8526 unknowns (kernels 6321, shares 1392)
-   {"round": 0, "rows": 56865, "why": "above", "val": 0.0141294, "val_after": -0.4154448, "worst": -0.0016875, "nadd": 3545, "steps": 93, "solve_s": 1303.7, "check_s": 6.6}
-   {"round": 1, "rows": 63887, "why": "gap", "val": 0.0326821, "val_after": -0.1995567, "worst": -0.002707, "nadd": 7022, "steps": 91, "solve_s": 1479.6, "check_s": 6.9}
-   {"round": 2, "rows": 67014, "why": "gap", "val": 0.0241656, "val_after": -0.1297482, "worst": -0.0014971, "nadd": 3127, "steps": 160, "solve_s": 3253.0, "check_s": 14.6}
-   {"round": 3, "rows": 69034, "why": "gap", "val": 0.0198484, "val_after": -0.1262292, "worst": -0.0006585, "nadd": 2020, "steps": 161, "solve_s": 2629.2, "check_s": 6.4}
-   {"round": 4, "rows": 70467, "why": "gap", "val": 0.0166315, "val_after": -0.0585653, "worst": -0.0004979, "nadd": 1433, "steps": 220, "solve_s": 3941.3, "check_s": 8.0}
-   {"round": 5, "rows": 70467, "why": "fail", "val": 0.0153226, "steps": 179, "solve_s": 3226.3}
-RESULT 8.00000111.2448a16280cdaa74 K=8 d=2: Barrier:fail, value by round [0.01413, 0.03268, 0.02417, 0.01985, 0.01663, 0.01532], last value +0.015323, safe -inf, 6 rounds, 904 steps, 70467 rows, 15878 s

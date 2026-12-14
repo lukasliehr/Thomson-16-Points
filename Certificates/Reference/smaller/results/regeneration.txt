@@ -1,0 +1,20 @@
+N16 zonal generation and record comparison, 14 December 2026
+Intel Core i5-13500, Linux x86-64, nine workers, nice 19
+Python 3.13.5, NumPy 2.5.5, g++ 14.2.0
+bash smaller/zonal/regenerate.sh NEW_DIRECTORY 9
+Started 12:29:52 CET. The independent main arithmetic replay was also active.
+Input 53,765 full graph keys after the proved partition, plus ten named slabs.
+Single-box attempt columns are graphs, accepted, unresolved, elapsed seconds after setup.
+53765 52135 1630 20.9
+Elapsed generation seconds 330
+Records 53775 identical 53775 different 0
+PASS  all regenerated records match the archived replay inputs.
+
+real	5m33.725s
+user	45m53.921s
+sys	0m8.904s
+
+The regenerated tree search was summarized from search.log.
+1640 trees 420926 nodes 211283 leaves 112 maximum depth
+The single-box pass supplied a further 52,135 leaves. Total 263,418.
+Comparison is by key and SHA-256 of the uncompressed factor or tree data. File order and gzip headers are ignored.

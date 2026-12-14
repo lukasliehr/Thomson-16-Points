@@ -1,4 +1,0 @@
-seed 2: 159 trials in 476 s
-   covercheck VERIFIED      truth covered     : 13
-   covercheck not verified  truth NOT covered : 101
-   covercheck not verified  truth covered     : 45

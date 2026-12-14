@@ -1,6 +1,0 @@
-cell: sizes [1, 1, 1, 1, 1, 11], 26 triple types, 2506 unknowns (kernels 1814, shares 330)
-   {"round": 0, "rows": 20691, "why": "gap", "val": -0.0489995, "val_after": -0.4100041, "worst": -0.0019512, "nadd": 3355, "steps": 92, "solve_s": 99.7, "check_s": 1.1}
-   {"round": 1, "rows": 22463, "why": "gap", "val": -0.0711146, "val_after": -0.1702936, "worst": -0.0001858, "nadd": 1772, "steps": 99, "solve_s": 110.6, "check_s": 0.9}
-RESULT star:5 K=6 d=2: Barrier:gap, value by round [-0.049, -0.07111], last value -0.170294, safe -0.170891, 2 rounds, 191 steps, 22463 rows, 214 s
-identity on X*: E = 92.911655303; bound + slacks + kernel sum + zonal sum = 92.911655303 (slacks 0.141778, kernels 0.022993, zonal 0.005522)
-identity on random: E = 110.283964906; bound + slacks + kernel sum + zonal sum = 110.283964906 (slacks 5.759388, kernels 11.640814, zonal 0.142401)

@@ -1,0 +1,1333 @@
+\documentclass[reqno,a4paper,11pt]{amsart}
+
+\addtolength{\hoffset}{-0.6cm}
+\addtolength{\textwidth}{1.2cm}
+
+\numberwithin{equation}{section}
+
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath, amsthm, amssymb}
+\usepackage{mathtools}
+\usepackage{hyperref}
+\usepackage{xurl}
+\usepackage{booktabs}
+\hypersetup{hidelinks,pdftitle={The Thomson problem for sixteen points: the arguments of the proof}}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+
+\emergencystretch=2em
+
+\def\R{{\mathbb R}}
+\newcommand{\Sph}{\mathbb{S}}
+\newcommand{\lean}[1]{\texttt{#1}}
+\newcommand{\file}[1]{\nolinkurl{#1}}
+\newcommand{\cT}{\mathcal{T}}
+\newcommand{\cN}{\mathcal{N}}
+\newcommand{\ip}[2]{\langle #1,#2\rangle}
+\newcommand{\Xs}{X^*}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\e}{\varepsilon}
+
+\begin{document}
+
+\title[The Thomson problem for sixteen points]{The Thomson problem for sixteen points:\\ the arguments of the proof}
+\date{December 2026}
+
+\begin{abstract}
+Four vertices of a regular tetrahedron and the orbit of a further point under the rotations of the tetrahedron give the unique minimizer, up to orthogonal maps and relabelling, of the Coulomb energy of sixteen points on the sphere. We give the arguments of the proof verified in Lean. They include the use of the equilibrium equations in the energy bounds, a count of the triangles of a contact graph, the enumeration of the graphs, and the proof that a configuration of the indicated form minimizes the energy. We state what is checked by the certificates and give the names of the corresponding theorems of Lean.
+\end{abstract}
+
+\maketitle
+
+\section{The theorem}\label{sec:theorem}
+
+Let $x=(x_0,\dots,x_{15})$ be a configuration of sixteen distinct points on the unit sphere $\Sph^2$ in $\R^3$. The Thomson problem asks which $x$ minimize the energy
+\[
+ E(x)=\sum_{i<j}\frac{1}{|x_i-x_j|}.
+\]
+We number the points from $0$ to $15$, as in the Lean files. Two configurations $x$ and $y$ are \emph{congruent} if there are an orthogonal map $U$ of $\R^3$ and a permutation $\sigma$ of the sixteen labels with $y_i=Ux_{\sigma(i)}$ for all $i$. A symmetry of $x$ is an orthogonal map that maps the set of its points onto itself.
+
+Put $d=\sqrt{1/3}$. The four points
+\[
+ (d,d,d),\qquad (d,-d,-d),\qquad (-d,-d,d),\qquad (-d,d,-d)
+\]
+are the vertices of a regular tetrahedron. Its rotation group $\cT$ consists of the cyclic permutations of the three coordinates followed by changes of sign of an even number of coordinates. In fact these twelve maps preserve the tetrahedron, and a rotation of the tetrahedron is determined by the image of a vertex and that of a second vertex. For a point $(a,b,c)$ let $X(a,b,c)$ consist of the four vertices and the twelve images of $(a,b,c)$ under $\cT$, in the order of Table~\ref{tab:shape}.
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{@{}rrrr@{\qquad\qquad}rrrr@{}}
+\toprule
+$i$&\multicolumn{3}{c}{coordinates of $X_i$}&$i$&\multicolumn{3}{c}{coordinates of $X_i$}\\
+\midrule
+$0$&$-a$&$b$&$-c$&$8$&$b$&$-c$&$-a$\\
+$1$&$-b$&$c$&$-a$&$9$&$a$&$-b$&$-c$\\
+$2$&$d$&$d$&$d$&$10$&$c$&$a$&$b$\\
+$3$&$d$&$-d$&$-d$&$11$&$-c$&$-a$&$b$\\
+$4$&$-d$&$-d$&$d$&$12$&$-b$&$-c$&$a$\\
+$5$&$a$&$b$&$c$&$13$&$-a$&$-b$&$c$\\
+$6$&$-c$&$a$&$-b$&$14$&$-d$&$d$&$-d$\\
+$7$&$c$&$-a$&$-b$&$15$&$b$&$c$&$a$\\
+\bottomrule
+\end{tabular}
+\medskip
+\caption{The configuration $X=X(a,b,c)$.}\label{tab:shape}
+\end{table}
+
+The following decimals specify a neighbourhood of the point with label $5$ and an interval for the minimum of the energy. The two lines of digits of $E_0$ are to be read as one number.
+\begingroup\small
+\begin{align*}
+ a_0&=\phantom{-}0.9101919405218037578587366882032669187116964727686073997,\\
+ b_0&=\phantom{-}0.3351223186552951353836586469864454887616801520353919960,\\
+ c_0&=-0.2434002114794727874150371533325664391107198784059922310,\\
+ E_0&=92.91165530254494369072369192395104219845246404143259\\[-2pt]
+    &\phantom{=92.}46546451505413607622247605539241183186053785437646.
+\end{align*}
+\endgroup
+
+\begin{theorem}[The Thomson problem for $16$ points]\label{thm:main}
+There are numbers $a,b,c$ such that $\Xs=X(a,b,c)$ consists of sixteen distinct points of $\Sph^2$ and has the following properties.
+\begin{enumerate}
+\item[(a)] $|a-a_0|,\ |b-b_0|,\ |c-c_0|\leq 10^{-55}$.
+\item[(b)] $E_0<E(\Xs)<E_0+10^{-100}$.
+\item[(c)] For every configuration $x$ of sixteen distinct points of $\Sph^2$ we have $E(x)\geq E(\Xs)$. Equality holds if and only if $x$ is congruent to $\Xs$.
+\item[(d)] The symmetry group of $\Xs$ is $\cT$.
+\end{enumerate}
+\end{theorem}
+
+In particular the symmetry group contains no reflection. In (c) it is essential that one may use all orthogonal maps. The mirror image of $\Xs$ has its energy, and no rotation carries the set of points of $\Xs$ onto its mirror image. Otherwise composition with the reflection would give an orientation reversing symmetry of $\Xs$.
+
+In Lean the theorem is \lean{Thomson16.thomson\_16\_points}. The proposition \lean{Thomson16.Solution} in \file{Showcase.lean} states all four assertions with Mathlib alone. The proof in \file{Showcase_WithProofs.lean} uses no hypothesis on the points of a minimizer other than that they are distinct and lie on the unit sphere.
+
+\emph{The two parts of the proof.}
+An inequality for the energy in a box of inner products singles out a small neighbourhood of one configuration. We prove that the minimum in the box is attained in its interior and that two critical points in the neighbourhood are congruent. The symmetry follows from uniqueness. This part of the proof also gives the precision in (a) and (b).
+
+For the other part we have to find every global minimizer in the same neighbourhood after relabelling. The equilibrium equations give identities which can be added to an inequality for the energy. We use them first for two marked points and then for counts of pairs and triples. The resulting restrictions on a graph of the sixteen points make a finite enumeration possible. Energy estimates for the graphs that remain give precisely the assertion about the neighbourhood. In particular we need this assertion only for a minimizer. An arbitrary configuration with energy close to the minimum need not satisfy the identities used to prove it.
+
+\section{The neighbourhood and the two comparisons}\label{sec:two}
+
+Write
+\[
+ t_{ij}(x)=\ip{x_i}{x_j},\qquad r_{ij}(x)=|x_i-x_j|,\qquad
+ f(t)=(2-2t)^{-1/2}.
+\]
+Then $r_{ij}^2=2-2t_{ij}$ and $E(x)=\sum_{i<j}f(t_{ij})$. We use three rational numbers
+\begin{equation}\label{eq:cuts}
+ L=92.91165530254478,\quad U=92.911655302545,\quad U_0=92.911655303 .
+\end{equation}
+The small difference $U-L$ will give the size of the neighbourhood. In excluding a set of configurations it will often be convenient to prove that their energies exceed the larger number $U_0$.
+
+\subsection{The inner box}
+
+Apply the group $\cT$ to the rows of Table~\ref{tab:shape}, regarding $a,b,c$ as indeterminates. This gives permutations of the labels and hence of the unordered pairs of labels. There are twelve orbits of pairs. For example, the six pairs of tetrahedron vertices form one orbit and the $48$ pairs with just one tetrahedron vertex form four. Table~\ref{tab:box} gives one pair in each orbit. It assigns to every pair a centre $\tau_{ij}$ and a closed interval $I_{ij}$ by making them constant on each orbit.
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{@{}crrrr@{}}
+\toprule
+pair & size & $2^{40}\tau_{ij}$ & $10^4\inf I_{ij}$ & $10^4\sup I_{ij}$\\
+\midrule
+$(0,9)$&6&$-969233435209$&$-10000$&$-6553$\\
+$(1,2)$&12&$-945040909754$&$-9796$&$-7395$\\
+$(0,5)$&6&$-852545992370$&$-10000$&$-6553$\\
+$(5,7)$&12&$-489280146700$&$-5650$&$-3249$\\
+$(2,3)$&6&$-366503875925$&$-4534$&$-2133$\\
+$(0,2)$&12&$-210544847590$&$-3115$&$-714$\\
+$(1,5)$&12&$-181478314969$&$-2851$&$-537$\\
+$(0,1)$&12&$2106531773$&$-1138$&$1220$\\
+$(1,3)$&12&$519567379210$&$3525$&$6985$\\
+$(2,5)$&12&$636018378134$&$3525$&$6985$\\
+$(5,6)$&12&$668651929897$&$4881$&$7282$\\
+$(1,8)$&6&$722267799803$&$5368$&$7600$\\
+\bottomrule
+\end{tabular}
+\medskip
+\caption{The centres and intervals of the inner box. The size is the number of pairs in the orbit.}\label{tab:box}
+\end{table}
+
+Let $K$ be the set of configurations of unit vectors for which $t_{ij}\in I_{ij}$ for every pair. Define
+\begin{equation}\label{eq:G}
+ G(x)=\sum_{i<j}(t_{ij}(x)-\tau_{ij})^2,\qquad
+ \cN=\{x:G(x)<74\cdot 10^{-12}\}.
+\end{equation}
+Here and below the labels in $G$ are fixed. To say that $x$ lies in $\cN$ after relabelling means that $(x_{\sigma(i)})_i\in\cN$ for some permutation $\sigma$. The condition in Lean is \lean{N16.InTube}.
+
+We record two statements of the computational part. The first is a check on one rational configuration $Y$. The second is an inequality on a whole box. Sections~\ref{sec:precision} and~\ref{sec:bounds} explain the checks.
+\begin{enumerate}
+\item[(I)] $Y\in K$ and $E(Y)<E_0+10^{-100}<U$.
+\item[(II)] Every $x\in K$ satisfies
+\begin{equation}\label{eq:inner}
+ E(x)-\frac{3}{1000}G(x)>L .
+\end{equation}
+\end{enumerate}
+The statements are \lean{N16.Candidate.incumbent}, \lean{N16.Precision.upper\_price} and \lean{N16.Inner.sharp}. In particular, if $x\in K$ and $E(x)\leq U$, then $G(x)<(U-L)1000/3<74\cdot10^{-12}$. The same $120$ dyadic numbers occur in \eqref{eq:inner} and in the comparison with the reference configuration below.
+
+\subsection{Reduction to the two comparisons}
+
+\begin{theorem}[Local comparison]\label{thm:local}
+There is a minimizer $\Xs$ on $K$ of the form $X(a,b,c)$, with the properties \textup{(a)}, \textup{(b)} and \textup{(d)} of Theorem~\ref{thm:main}. If $x$ lies in $\cN$ after relabelling and $E(x)\leq E(\Xs)$, then $x$ is congruent to $\Xs$.
+\end{theorem}
+
+\begin{theorem}[Global comparison]\label{thm:global}
+For every global minimizer $x$ there is a relabelling $y$ of $x$ with
+\[
+ E(x)-\frac{3}{1000}G(y)>L .
+\]
+In particular $y\in\cN$.
+\end{theorem}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main} from the two comparisons]
+A global minimizer exists. Indeed, if $E(x)\leq U$, every distance is at least $1/U$, since its reciprocal is one of the positive summands of the energy. The configurations of unit vectors with these lower bounds on the distances form a compact set. It contains $Y$ and the energy is continuous on it. Its minimum is a global minimum, since every configuration outside the set has energy greater than $U$.
+
+Take any global minimizer $x$. We have $E(x)\leq E(\Xs)\leq E(Y)<U$. By Theorem~\ref{thm:global} and \eqref{eq:cuts}, $x$ lies in $\cN$ after relabelling. Theorem~\ref{thm:local} gives the congruence, so that $\Xs$ itself is a global minimizer and every global minimizer is congruent to it. Conversely, congruence preserves the sum of the reciprocal distances.
+\end{proof}
+
+Existence is \lean{N16.exists\_global}. In the namespace \lean{N16.Precision} the local comparison is \lean{canonical}, and \lean{solution} gives the last implication. The global assertion of Theorem~\ref{thm:global} is called \lean{N16.PenalizedLocalization}. Its proof uses the graph theorem of Section~\ref{sec:enumeration} and the inequalities of Section~\ref{sec:catalogue}.
+
+\section{The local estimates}\label{sec:local}
+
+The difficulty in a local comparison is that the energy is unchanged under a rotation. We first put two configurations in the same position relative to a fixed reference configuration $p$. Two quadratic forms at $p$ serve different purposes. One turns a bound for the change in the inner products into a bound for the change in the points. The other gives the increase in energy. We give the estimates, including the first order term needed to obtain the hundred decimals of the energy. The alignment and the two forms are also used in the proof for thirteen points~\cite{T13}.
+
+\subsection{The equations at a minimum}\label{sec:critical}
+
+For a configuration $z$ of distinct unit vectors put
+\[
+ F_i(z)=\sum_{j\ne i}r_{ij}(z)^{-3}z_j,\qquad
+ B_i(z)=F_i(z)-\ip{F_i(z)}{z_i}z_i .
+\]
+At a local minimum the equations of equilibrium are
+\begin{equation}\label{eq:stationary}
+ B_i(z)=0,\qquad 0\leq i<16 .
+\end{equation}
+Indeed, for $u\perp z_i$ replace $z_i$ by $(z_i+s u)/|z_i+s u|$. The derivative at $s=0$ of the moving point is $u$. Since $f'(t)=f(t)^3$, the derivative of the energy is $\ip{F_i(z)}u$. It vanishes, and we may take $u=B_i(z)$. A configuration that satisfies \eqref{eq:stationary} will be called critical.
+
+This argument for a global minimum is in \file{LeanCode/N16/Minimizer.lean}. In the local argument \lean{N16.Analytic.critical} one can avoid differentiating. Move the point along the circle by replacing it with
+\[
+ \frac{(1-s^2|u|^2)z_i-2su}{1+s^2|u|^2},\qquad u=B_i(z).
+\]
+Its norm is one. The first order change in the energy is $-2s|u|^2$. The remaining terms are bounded in absolute value by a constant times $s^2$ for small $s$, since the distances are bounded away from zero. Thus $u\ne0$ contradicts local minimality.
+
+\emph{The minimum on the inner box.}
+The set $K$ is compact, all its points are configurations of distinct vectors, and $Y\in K$. Let $x$ minimize $E$ on $K$. By (I) and (II), $x\in\cN$. Each centre of Table~\ref{tab:box} has distance at least $1/10$ from both ends of its interval. Each product of $x$ differs from its centre by less than $\sqrt{74}\cdot10^{-6}$. In particular there is room to move each point by $1/40$ on the sphere, even if all the points are moved at once. Indeed the change of a product is at most the sum of the two displacements. Consequently $x$ is critical. These are the assertions \lean{attained}, \lean{CellMin.interior} and \lean{CellMin.critical} in the namespace \lean{N16.Candidate}.
+
+\subsection{The two quadratic forms}
+
+Define $p$ by Table~\ref{tab:shape} with the following values in place of $d,a,b,c$, respectively:
+\begin{equation}\label{eq:p}
+ 2^{-60}\begin{pmatrix}
+ 665639541039271463\\
+ 1049379861547423760\\
+ 386369727851398091\\
+ -280621338040538513
+ \end{pmatrix}.
+\end{equation}
+Write $t^0_{ij}=\ip{p_i}{p_j}$ and $m_i=|p_i|$. For $v=(v_i)_{i=0}^{15}\in(\R^3)^{16}$ put $|v|^2=\sum_i |v_i|^2$ and
+\begin{align*}
+ L^p_{ij}(v)&=\ip{p_i}{v_j}+\ip{v_i}{p_j},\\
+ \psi^p_{ij}(v)&=\ip{v_i}{v_j}-\tfrac12 t^0_{ij}(|v_i|^2+|v_j|^2),\\
+ \pi(v)&=\sum_i\ip{p_i}{v_i}^2+\left|\sum_i p_i\times v_i\right|^2 .
+\end{align*}
+For two symmetric arrays $a_{ij}',b_{ij}'$ of dyadic numbers let
+\[
+ R(v)=\sum_{i<j} L^p_{ij}(v)^2,\quad
+ Q(v)=\sum_{i<j}\bigl(a_{ij}'\psi^p_{ij}(v)+b_{ij}'L^p_{ij}(v)^2\bigr).
+\]
+The term $\pi$ penalizes the radial components and infinitesimal rotations. Indeed, orthogonality of $v$ to all vectors $(u\times p_i)_i$ is equivalent to $\sum_i p_i\times v_i=0$.
+
+\begin{theorem}[The local data]\label{thm:data}
+Let $\nu=10^{-17}$ and $\e=10^{-18}$. We have
+\begin{equation}\label{eq:small}
+ |m_i^2-1|\leq\nu,\qquad t^0_{ij}\leq\tfrac23\quad(i<j),\qquad
+ \sum_{i<j}(t^0_{ij}-\tau_{ij})^2\leq 2^{-70}.
+\end{equation}
+There are arrays $a_{ij}',b_{ij}'$ such that, for $w=f(t^0_{ij})$,
+\[
+ |a_{ij}'-w^3|\leq\e,\qquad |b_{ij}'-\tfrac32 w^5|\leq\tfrac32\e .
+\]
+For every $v\in(\R^3)^{16}$ they satisfy
+\begin{align}
+ 4|v|^2&\leq R(v)+64\pi(v),\label{eq:rig}\\
+ \tfrac18|v|^2&\leq Q(v)+16384\pi(v).\label{eq:hess}
+\end{align}
+\end{theorem}
+
+The three Lean theorems used here are \lean{quadratic}, \lean{constants} and \lean{centers} in the namespace \lean{N16.LData}. The entries of $p$ are nearly, but not exactly, the coordinates of unit vectors. This accounts for the factors $m_i$ in the alignment.
+
+\emph{The checks.} The assertions in \eqref{eq:small} hold by rational arithmetic. The bounds for the coefficients follow by squaring bounds with known signs and using $w^2(2-2t^0_{ij})=1$. For each of \eqref{eq:rig} and \eqref{eq:hess}, subtract the left side from the right and clear denominators. The resulting symmetric matrix $M$ has order $48$. The certificate supplies a triangular integer matrix $A$ and integers $q,e$ such that for $D=2^qM-AA^{\mathsf T}$,
+\[
+ |D_{ij}|\leq 2^e\quad (i\ne j),\qquad D_{ii}>47\cdot 2^e .
+\]
+The inequality $2|v_i v_j|\leq v_i^2+v_j^2$ for scalar coordinates gives positive definiteness of $D$. This proves the required inequalities. The identification of the matrices with the quadratic forms is in \file{N16/Local/Quad.lean} under \file{LeanCode/}. The certificate contains the integers from which these inequalities follow, so that a numerical eigenvalue calculation is unnecessary.
+
+\subsection{The alignment}\label{sec:align}
+
+Call $y$ aligned with $p$ if $S=\sum_i y_i p_i^{\mathsf T}$ is symmetric and positive semidefinite. For any family $y$ an orthogonal image of $y$ is aligned with $p$. To see this, maximize $\sum_i\ip{p_i}{U y_i}$ over the compact orthogonal group. Replace $y$ by the maximizing image. A rotation in a coordinate plane through an angle $s$ gives a function with a maximum at $s=0$. Its derivative is the difference of the two corresponding off-diagonal entries of $S$, so $S$ is symmetric. Reflection in the plane perpendicular to a unit vector $u$ changes the value by $-2u^{\mathsf T} S u$. Hence $S$ is positive semidefinite. This is \lean{N16.Analytic.exists\_align}.
+
+\begin{lemma}\label{lem:proc}
+If $y$ is aligned with $p$ and $v=y-p$, then
+\begin{equation}\label{eq:proc}
+ \sum_{i,j}\bigl(\ip{y_i}{y_j}-\ip{p_i}{p_j}\bigr)^2
+ \ \geq\ \frac23\sum_{i,j}\ip{p_i}{v_j}^2 .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Put $N=\sum_i v_i v_i^{\mathsf T}$, $T=\sum_i v_i p_i^{\mathsf T}$ and $P=\sum_i p_i p_i^{\mathsf T}$. Thus $T=S-P$ is symmetric. Expanding the left side of \eqref{eq:proc} gives
+\begin{align*}
+ \tr(N^2+4NT+2T^2+2NP)
+ &=\tr\bigl((N+\tfrac43T)^2\bigr)+\tfrac29\tr(T^2)\\
+ &\quad+\tfrac43\tr(NS)+\tfrac23\tr(NP).
+\end{align*}
+The first two terms are sums of squares, $\tr(NS)=\sum_i\ip{v_i}{Sv_i}\geq0$, and $\tr(NP)$ is the sum on the right of \eqref{eq:proc}. See \lean{N16.Analytic.procrustes}.
+\end{proof}
+
+We use the following set of representatives of nearby configurations. Put $\zeta=5\cdot10^{-6}$. A configuration $z$ of unit vectors is in the \emph{slice} if
+\begin{equation}\label{eq:slice}
+ |z_i-p_i|\leq\zeta\ \text{ for all }i,\qquad
+ \sum_i m_i z_i p_i^{\mathsf T}\ \text{ is symmetric}.
+\end{equation}
+This is \lean{N16.Analytic.NearP}. Positive semidefiniteness is used to get into the slice. Symmetry alone suffices for comparing points already in it.
+
+\begin{lemma}\label{lem:align}
+Every configuration in $\cN$ has an orthogonal image in the slice.
+\end{lemma}
+
+\begin{proof}
+Let $x\in\cN$. Align the family $(m_i x_i)_i$ with $p$, writing $z_i=Ux_i$, $y_i=m_i z_i$ for the resulting images. The diagonal entries of the Gram matrices of $y$ and $p$ agree. For $i<j$ put $\Delta_{ij}=\ip{y_i}{y_j}-t^0_{ij}$. By \eqref{eq:small}, $|m_i-1|\leq\nu$ and $|m_i m_j-1|\leq3\nu$. The triangle inequality in $\R^{120}$ gives
+\[
+ \Big(\sum_{i<j}\Delta_{ij}^2\Big)^{1/2}
+ \leq\sqrt{74}\cdot10^{-6}+2^{-35}+3\sqrt{120}\,\nu
+ <\sqrt{75}\cdot10^{-6}.
+\]
+Write $\eta^2=75\cdot10^{-12}$, $v=y-p$ and $D=|v|^2$. Symmetry gives $\sum_i p_i\times v_i=0$. By \eqref{eq:rig} and Lemma~\ref{lem:proc},
+\[
+ 4D\leq R(v)+64\pi(v)
+ \leq64\sum_{i,j}\ip{p_i}{v_j}^2\leq192\eta^2 .
+\]
+In the middle inequality each off-diagonal square need only be counted twice, and each diagonal square has coefficient $64$. Thus $D\leq D_0=4\cdot10^{-9}$.
+
+We can now use that the first order changes of the inner products differ from the actual changes by terms quadratic in $v$. Indeed
+\[
+ L^p_{ij}(v)=\Delta_{ij}-\ip{v_i}{v_j},\qquad
+ \ip{p_i}{v_i}=-|v_i|^2/2 .
+\]
+Since $\sum_{i<j}\ip{v_i}{v_j}^2\leq D^2/2$, the inequality $(a-b)^2\leq(1+\theta)a^2+(1+\theta^{-1})b^2$ gives, for $\theta>0$,
+\[
+ \left(4-\left(\tfrac12(1+\theta^{-1})+16\right)D_0\right)D
+ \leq(1+\theta)\eta^2 .
+\]
+Taking $\theta=1/16$ gives $D\leq20\cdot10^{-12}$. Hence $|z_i-p_i|\leq\nu+\sqrt{D}<\zeta$, as required.
+\end{proof}
+
+In Lean the two estimates for $D$ are \lean{rigid\_apriori} and \lean{rigid\_refine} in \file{N16/Analytic/Rigid.lean}. The lemma is \lean{N16.Analytic.aligned\_near}. The first estimate is needed before one can absorb the term in $D^2$ in the second.
+
+\subsection{The increase of the energy}\label{sec:increase}
+
+\begin{theorem}\label{thm:increase}
+Let $z,z'$ be in the slice and suppose that $|B_i(z)|\leq\delta$ for every $i$. Then
+\begin{equation}\label{eq:increase}
+ E(z')\ \geq\ E(z)+\frac1{100}|z'-z|^2-64\delta^2 .
+\end{equation}
+In particular, if $z$ is critical and $E(z')\leq E(z)$, then $z'=z$.
+\end{theorem}
+
+\begin{proof}
+Put $v=z'-z$, $D_i=|v_i|^2$ and $D=\sum_iD_i$. The two unit norm conditions give $\ip{z_i}{v_i}=-D_i/2$. Consequently $|\ip{p_i}{v_i}|\leq 2\zeta|v_i|$. Subtracting the symmetry conditions in \eqref{eq:slice} gives $\sum_i m_i p_i\times v_i=0$. Thus
+\[
+ \pi(v)\leq (4\zeta^2+200\nu^2)D .
+\]
+Indeed $\sum_i p_i\times v_i=\sum_i(1-m_i)p_i\times v_i$, whose squared length is at most $\nu^2\sum_i|p_i|^2 D$.
+
+For a pair $i<j$ write $t=t_{ij}(z)$, $h=t_{ij}(z')-t$ and
+\[
+ \alpha=f(t)^3,\qquad\beta=\tfrac32 f(t)^5,\qquad\gamma=\tfrac52 f(t)^7 .
+\]
+The potential lies above its Taylor polynomial of degree three,
+\begin{equation}\label{eq:taylor}
+ f(t+h)-f(t)\geq\alpha h+\beta h^2+\gamma h^3 .
+\end{equation}
+In fact, for $u=\sqrt{2-2t}$ and $s=\sqrt{2-2(t+h)}$, the difference between the two sides is
+\[
+ \frac{(u-s)^4(5s^3+20s^2u+29su^2+16u^3)}{16su^7}.
+\]
+We have $h=L^z_{ij}(v)+\ip{v_i}{v_j}$. On summing the linear term in \eqref{eq:taylor}, the radial part of $F_i(z)$ contributes $-\ip{F_i(z)}{z_i}D_i/2$. Hence
+\begin{align}
+ \sum_{i<j}\alpha h
+ &=\sum_i\ip{B_i(z)}{v_i}+\sum_{i<j}\alpha\psi^z_{ij}(v)\notag\\
+ &\geq-\tfrac1{16}D-64\delta^2+\sum_{i<j}\alpha\psi^z_{ij}(v).
+ \label{eq:first}
+\end{align}
+Here the bound used for each point is $\delta|v_i|\leq D_i/16+4\delta^2$.
+
+We compare the remaining terms pair by pair with $Q$. We include the estimates since the sign of the final coefficient is important. For $S=D_i+D_j$, $\ell=L^p_{ij}(v)$, write $h=\ell+\mu$. Then
+\begin{align*}
+ S&\leq8\zeta^2,\qquad \ell^2\leq 2.03 S,\qquad \mu^2\leq15\zeta^2 S,\\
+ |\psi^z_{ij}(v)|&\leq S,\qquad
+ |\psi^z_{ij}(v)-\psi^p_{ij}(v)|\leq5.05\cdot10^{-6} S .
+\end{align*}
+For the third bound use $|\mu|\leq\zeta(|v_i|+|v_j|)+S/2$. For the last bound use $|t-t^0_{ij}|\leq(1+m_i)\zeta\leq10.05\cdot10^{-6}$. In particular $t\leq0.67$. On this range $f\leq5/4$, $0\leq\beta\leq5$, $0\leq\gamma\leq12$ and $|a_{ij}'|\leq2$. Bounding the derivatives of $f^3$ and $f^5$ between $t^0_{ij}$ and $t$ gives
+\[
+ |\alpha-a_{ij}'|\leq95\cdot10^{-6}+\e,\qquad
+ |\beta-b_{ij}'|\leq369\cdot10^{-6}+2\e .
+\]
+For example, the bounds $75/8$ and $3125/128$ for the two derivatives follow from $(f^k)'=kf^{k+2}$.
+
+For the square, $2\ell\mu\geq-\zeta\ell^2-\mu^2/\zeta$ gives $\beta h^2\geq\beta\ell^2-90\zeta S$. For the cube, $h^2\leq4.1 S$ and $|h|\leq6\zeta$ give $\gamma h^3\geq-296\zeta S$. We obtain
+\[
+ \alpha\psi^z_{ij}(v)+\beta h^2+\gamma h^3
+ \geq a_{ij}'\psi^p_{ij}(v)+b_{ij}'\ell^2-(0.003+6\e)S ,
+\]
+since $(95+2\cdot5.05+2.03\cdot369)10^{-6}+(90+296)\zeta<0.003$. Each $D_i$ occurs fifteen times in the sum of $S$ over the pairs. Combining \eqref{eq:hess}, \eqref{eq:taylor} and \eqref{eq:first}, the coefficient of $D$ in the lower bound is at least
+\[
+ \tfrac18-\tfrac1{16}-15(0.003+6\e)-16384(4\zeta^2+200\nu^2)>\tfrac1{100}.
+\]
+This proves \eqref{eq:increase}.
+\end{proof}
+
+The Taylor inequality is \lean{N16.Analytic.taylor3}. The pair estimate and the estimate for $\pi$ are \lean{pair\_step} and \lean{penf\_small} in \file{N16/Analytic/Unique.lean}. The critical case is \lean{N16.Analytic.unique}, and the version with the first order error is \lean{N16.Analytic.quantitative} in \file{N16/Precision/Taylor.lean}.
+
+\section{The configuration, its energy and its symmetries}\label{sec:precision}
+
+\subsection{How the group arises}
+
+Let $x$ be a minimizer on $K$ and $z$ an orthogonal image of $x$ in the slice, given by Lemma~\ref{lem:align}. Then $z$ is critical, since \eqref{eq:stationary} is preserved by an orthogonal map. Moreover $z\in K$. If a configuration $y$ lies in $\cN$ after relabelling and $E(y)\leq E(x)$, put the relabelled configuration in the slice. Theorem~\ref{thm:increase}, with $\delta=0$, shows that its image equals $z$. This proves the comparison assertion of Theorem~\ref{thm:local}.
+
+For $V\in\cT$ let $\sigma$ be the permutation such that $Vp_i=p_{\sigma(i)}$. It exists by \eqref{eq:p} and Table~\ref{tab:shape}. The configuration $z'$ given by $z'_{\sigma(i)}=Vz_i$ is again in the slice. In fact $m_{\sigma(i)}=m_i$, the distances from the corresponding points of $p$ are unchanged and the matrix of \eqref{eq:slice} is conjugated by $V$. Since $E(z')=E(z)$, we have
+\begin{equation}\label{eq:symm}
+ z_{\sigma(i)}=Vz_i\qquad\text{for all }i.
+\end{equation}
+It suffices to do this for the two generators
+\[
+ (u,v,w)\longmapsto(u,-v,-w),\qquad (u,v,w)\longmapsto(w,u,v).
+\]
+The second one fixes the label $2$. Thus the three coordinates of $z_2$ agree. They are positive by \eqref{eq:slice}, hence all equal to $d$. Its orbit gives labels $2,3,4,14$. Put $(a,b,c)=z_5$. The orbit of this point gives precisely the twelve rows of Table~\ref{tab:shape} outside the tetrahedron. In particular $z=X(a,b,c)$. We write $\Xs=z$. These are the arguments of \lean{N16.Analytic.Action.inherited} and \lean{N16.Orbit.identify\_critical}.
+
+\subsection{An approximate critical point with rational coordinates}
+
+A direct use of \eqref{eq:inner} gives only $L<E(\Xs)$. A sufficiently accurate upper bound is easy to obtain by evaluating $E$ at a rational configuration. For the lower bound we show how much energy one could gain on passing from that configuration to $\Xs$. The gain is of the order of the \emph{square} of the error in the equations of equilibrium.
+
+We describe the rational data of (I). For a numerical approximation $(u,v,w)$ on the sphere take integers $A,B$ close to $2^{205}u/(1+w)$ and $2^{205}v/(1+w)$. Put $q=2^{205}$ and take the point
+\[
+ \frac{(2Aq,\ 2Bq,\ q^2-A^2-B^2)}{q^2+A^2+B^2}.
+\]
+It lies on the unit sphere exactly. The sixteen rational points $Y_i$ are specified in \file{Certificates/Upper/Check.lean}. Their membership in $K$ is checked by clearing denominators in all $120$ products. No estimate for the accuracy of the preceding numerical approximation is required.
+
+Put $M=2^{380}$, $W=2^{200}$. For each pair we check a positive integer $n_{ij}$ by
+\[
+ n_{ij}^2\leq M^2|Y_i-Y_j|^2\leq(n_{ij}+1)^2 .
+\]
+Then
+\[
+ \frac1M\sum_{i<j}\left\lfloor\frac{M^2}{n_{ij}+1}\right\rfloor
+ \leq E(Y)\leq
+ \frac1M\sum_{i<j}\left\lceil\frac{M^2}{n_{ij}}\right\rceil .
+\]
+The left side exceeds $E_0+10^{-104}$ and the right side is at most $E_0+9\cdot10^{-101}$. These comparisons of integers give \lean{N16.Precision.lower\_price} and \lean{N16.Precision.upper\_price}.
+
+For $i\ne j$ let $w_{ij}=w_{ji}=\lfloor WM^3/(n_{ij}+1)^3\rfloor$. We check also $WM^3\leq(w_{ij}+1)n_{ij}^3$, whence
+\[
+ 0\leq W|Y_i-Y_j|^{-3}-w_{ij}\leq1 .
+\]
+For each $i$ there is an integer $\lambda_i$ such that each of the three coordinates of
+\[
+ \sum_{j\ne i}w_{ij}Y_j-\lambda_iY_i
+\]
+is at most eight in absolute value. This is checked with a common denominator in \file{Certificates/Precision/Data.lean}. The length of this vector is at most $8\sqrt3<16$. Take its inner product with an arbitrary unit tangent vector at $Y_i$. The term containing $\lambda_i$ disappears. Replacing the fifteen weights by the exact scaled inverse cubes costs at most fifteen more units. Thus
+\[
+ |B_i(Y)|\leq\delta=\frac{32}{2^{200}} .
+\]
+The bound is \lean{N16.Precision.tangent}. It is invariant under orthogonal maps by \lean{N16.Precision.Tangential.image}.
+
+\subsection{The hundred places of the energy}
+
+By (I) and (II), $Y\in\cN$. Apply Lemma~\ref{lem:align} to $Y$ with its given labelling, and call the resulting configuration $\widetilde Y$. Since $E(\Xs)\leq E(Y)$, Theorem~\ref{thm:increase} gives
+\[
+ 0\leq E(Y)-E(\Xs)\leq64\delta^2-\tfrac1{100}|\Xs-\widetilde Y|^2 .
+\]
+Now $64\delta^2<10^{-104}$. This proves (b) of Theorem~\ref{thm:main}. Also $|\Xs-\widetilde Y|\leq80\delta<2\cdot10^{-57}$. By subtracting one factor at a time we obtain
+\begin{equation}\label{eq:gramfine}
+ |t_{ij}(\Xs)-t_{ij}(Y)|\leq4\cdot10^{-57}
+\end{equation}
+for every pair. It is important here that no permutation was used in aligning $Y$. The orthogonal map need never be computed.
+
+Write $s_j=\ip{\Xs_5}{\Xs_j}$. The four products with the vertices of the tetrahedron suffice to find the point $\Xs_5$, since
+\begin{equation}\label{eq:fourproducts}
+ 2da=s_2+s_3,\qquad 2db=s_2+s_{14},\qquad 2dc=s_2+s_4 .
+\end{equation}
+For completeness, the integers $N_j$ in Table~\ref{tab:four} satisfy
+$|10^{60}(1-t_{5j}(Y))-N_j|\leq1$.
+
+\begin{table}[ht]
+\centering
+\footnotesize
+\begin{tabular}{@{}rr@{}}
+\toprule
+$j$ & $N_j$\\
+\midrule
+$2$ & $421544654856908019872034179288541841419201784352787684972975$\\
+$3$ & $527456221394109495055035413279966542379113321899302854412936$\\
+$14$ & $1191489423368919598993494519517974255653068341543377796141203$\\
+$4$ & $1859509700380062886079435887913517360548616552204531664472886$\\
+\bottomrule
+\end{tabular}
+\medskip
+\caption{The four products used in \eqref{eq:fourproducts}.}\label{tab:four}
+\end{table}
+
+By \eqref{eq:gramfine}, $|s_j-(1-N_j10^{-60})|\leq4.1\cdot10^{-57}$. Put $D=\lfloor10^{60}/\sqrt3\rfloor$. Comparison of squares gives
+\[
+ D=577350269189625764509148780501957455647601751270126876018602 .
+\]
+Using $D\,10^{-60}\leq d\leq(D+1)10^{-60}$ in \eqref{eq:fourproducts} gives $|2da-2da_0|\leq10^{-55}$ and the same bounds for $b,c$. Since $2d>1$, this proves (a). The estimates are \lean{N16.Precision.precise} and \lean{N16.Precision.coordinates}.
+
+\subsection{There are no further symmetries}
+
+By \eqref{eq:symm} every element of $\cT$ is a symmetry. To see the converse, consider the row of inner products at the point $5$. The values in order of increasing label, rounded here to three decimal places, are
+\[
+ \begin{array}{rrrrrrrr}
+ -.775&-.165& .578& .473&-.860&1& .608&-.445\\
+  .608& .657& .002&-.165&-.445&-.882&-.191& .002 .
+ \end{array}
+\]
+Two facts suffice. No entry equals $-1/3$, and each of the entries at labels $2,3,4,14$ occurs only once. Both facts follow already from the indicated values with errors less than $0.001$. In Lean \eqref{eq:gramfine} and the integer comparisons in \file{N16/Symmetry/Row.lean} prove them.
+
+Let $U$ be a symmetry. Each tetrahedron vertex has a partner with product $-1/3$, so $U\Xs_5$ is one of the twelve points in the orbit of $\Xs_5$. Choose $V\in\cT$ with this same image of $\Xs_5$. Then $V^{-1}U$ fixes $\Xs_5$ and must preserve its row of products. It therefore fixes the four tetrahedron vertices individually. They span $\R^3$, so $U=V$. This proves \lean{N16.Symmetry.group} and completes the proof of Theorem~\ref{thm:local}.
+
+\section{Bounds for the energy on a cell}\label{sec:bounds}
+
+We explain the inequalities used in the computational part. The same argument supplies the bound \eqref{eq:inner} on $K$, exclusions of prescribed graphs on a few of the points, and inequalities for the numbers of edges and triangles. In each application the data are different. We give the summation argument so that the reader can see which terms of an inequality can be chosen freely and which terms have to be checked.
+
+A \emph{cell} assigns to every pair of labels a closed interval of possible inner products. Its upper endpoint is less than one. Often the labels are put into classes of prescribed sizes, and the interval of a pair depends only on the two classes. This reduces the number of inequalities to be checked. For instance, prescribing the neighbours of one point suggests three classes consisting of the point, its neighbours and the remaining points. On $K$ each point is a class of its own.
+
+\subsection{Two positive semidefinite kernels}\label{sec:kernels}
+
+Write $P_l$ for the Legendre polynomial of degree $l$ with $P_l(1)=1$. For any real numbers $c_i$,
+\begin{equation}\label{eq:legendre}
+ \sum_{i,j}c_i c_j P_l(t_{ij})\geq0 .
+\end{equation}
+One way to see the assertion and to obtain the particular squares used in Section~\ref{sec:separation} is to choose an orthonormal frame. Let $(u,v,w)$ be the coordinates of a unit vector $z$ in this frame. For $0\leq k\leq l$ take the real and imaginary parts of
+\[
+ \gamma_{lk} P_l^{(k)}(u)(v+\mathrm{i}w)^k,\qquad
+ \gamma_{lk}^2=(2-\mathbf1_{k=0})\,\frac{(l-k)!}{(l+k)!},
+\]
+where the superscript denotes ordinary differentiation. The resulting vector $\Phi_l(z)$ satisfies $\ip{\Phi_l(z)}{\Phi_l(z')}=P_l(\ip z{z'})$ by the addition formula. Hence the left side of \eqref{eq:legendre} is a squared norm. For the finite set of degrees in use the addition identities can themselves be proved by polynomial arithmetic, as in \lean{N16.Legendre.addition} and \lean{N16.Legendre.weighted}.
+
+The other kernel uses a third point. Fix a root $x_i$, and represent the orthogonal projection of $x_j$ on $x_i^\perp$ by a complex number $\xi_j$ in an orthonormal frame of that plane. For $u=t_{ij}, v=t_{ik}, t=t_{jk}$ we have
+\[
+ \operatorname{Re}(\xi_j\overline{\xi_k})=t-uv,\qquad
+ |\xi_j\overline{\xi_k}|^2=(1-u^2)(1-v^2).
+\]
+Thus $C_l(u,v,t)=\operatorname{Re}((\xi_j\overline{\xi_k})^l)$ is given by the polynomials
+\begin{align*}
+ C_0&=1,\quad C_1=t-uv,\\
+ C_{l+1}&=2(t-uv)C_l-(1-u^2)(1-v^2)C_{l-1}\qquad(l\geq1).
+\end{align*}
+In particular $C_l(u,u,1)=(1-u^2)^l$. For each $l$ choose a real vector $\phi_{ij,l}$ of polynomials in $t_{ij}$. Its coefficients may depend on the classes of $i,j$ and on the interval chosen for this pair. Put
+\begin{equation}\label{eq:root}
+ S_i(j,k)=\sum_l C_l(t_{ij},t_{ik},t_{jk})\ip{\phi_{ij,l}}{\phi_{ik,l}} .
+\end{equation}
+The sum over all ordered $j,k\ne i$, including $j=k$, is nonnegative, since it is $\sum_l|\sum_{j\ne i}\phi_{ij,l}\xi_j^l|^2$. A positive semidefinite matrix between the two vectors in \eqref{eq:root} can always be included by incorporating its Gram factor in the vectors.
+
+At $l=0$ we also allow a fixed vector $\rho_i$ to be added to the inner sum. In this case the nonnegative expression is
+\begin{equation}\label{eq:diagonal}
+ |\rho_i|^2+\sum_{j\ne i}D_i(j)+
+ 2\sum_{\substack{j<k\\ j,k\ne i}} S_i(j,k),\qquad
+ D_i(j)=S_i(j,j)+2\ip{\rho_i}{\phi_{ij,0}} .
+\end{equation}
+The factor two on the triples comes from the two orders of the endpoints. The term $|\rho_i|^2$ is the contribution of the root itself.
+
+\subsection{Distributing the energy over triples}
+
+Let $Z_l$ be positive semidefinite matrices on the labels, and abbreviate
+\[
+ Z_{ij}=\sum_l (Z_l)_{ij}P_l(t_{ij}),\qquad Z_{ii}=\sum_l (Z_l)_{ii}.
+\]
+We have $\sum_{i,j}Z_{ij}\geq0$ by \eqref{eq:legendre} applied to the columns of a factor of $Z_l$. A matrix on classes is lifted to the labels by repeating rows and columns. We allow a correction $p_{ij}(t_{ij})$ to be subtracted from the energy of a pair. The correction will either be zero or have nonnegative sum in the application at hand.
+
+For a pair $i,j$ and each third label $k$ choose a function $h_{ij}^k$ of $t_{ij}$, symmetric in $i,j$. It is the share of the pair assigned to the triple $\{i,j,k\}$. Suppose first that we check the $120$ inequalities
+\begin{equation}\label{eq:shares}
+ \sum_{k\ne i,j}h_{ij}^k+D_i(j)+D_j(i)+2Z_{ij}
+ \ \leq\ f(t_{ij})-p_{ij}(t_{ij})
+\end{equation}
+and the $\binom{16}{3}=560$ inequalities
+\begin{equation}\label{eq:triples}
+ h_{ij}^k+h_{ik}^j+h_{jk}^i-
+ 2\bigl(S_i(j,k)+S_j(i,k)+S_k(i,j)\bigr)\ \geq\ b_{ijk}
+\end{equation}
+for unordered triples. The right side in \eqref{eq:triples} may depend on the type of the triple. Then
+\begin{equation}\label{eq:bound}
+ E(x)-\sum_{i<j}p_{ij}(t_{ij})
+ \ \geq\ \sum_{i<j<k}b_{ijk}-\sum_i|\rho_i|^2-\sum_i Z_{ii}.
+\end{equation}
+Indeed, each share occurs exactly once on summing \eqref{eq:triples}. The terms $2S_i(j,k)$, together with the terms $D_i(j)$ of \eqref{eq:shares}, sum to at least $-\sum_i|\rho_i|^2$ by \eqref{eq:diagonal}. The off-diagonal terms $2Z_{ij}$ sum to at least $-\sum_i Z_{ii}$. This proves \eqref{eq:bound}.
+
+If the data depend on classes, one checks a single inequality per type. A pair with classes $a,b$ has $n_c-\mathbf1_{a=c}-\mathbf1_{b=c}$ possible third points of class $c$ if the class sizes are $n_c$. A triple type with multiplicities $k_c$ occurs $\prod_c\binom{n_c}{k_c}$ times. One share of a pair can be defined by prescribing the sum of its shares in \eqref{eq:shares} and subtracting the others with their multiplicities. Only a class with a positive number of third points may be used for this purpose.
+
+The theorem for the circular kernels is \lean{N11.Circ.typed\_bound2}. The addition of the terms $Z_{ij}$ and the comparison with the Coulomb potential are in \file{N16/Typed/Energy.lean}. In (II) we use $p_{ij}(t)=3(t-\tau_{ij})^2/1000$. The certificate for the inner box checks a strict lower bound greater than $L$ in \eqref{eq:bound}. In particular the error in the inner products is controlled by one inequality in which \emph{all} the squared errors occur with the same sign.
+
+\subsection{The use of equilibrium in a three-point bound}\label{sec:correction}
+
+On a critical configuration one can change \eqref{eq:shares} and \eqref{eq:triples} simultaneously. Choose arbitrary real multipliers $\lambda_{ij}$ on ordered pairs. They may be functions of $t_{ij}$. By \eqref{eq:stationary},
+\begin{equation}\label{eq:mult}
+ \sum_{k\ne i} A_i(j,k)=0,\qquad
+ A_i(j,k)=\lambda_{ij}\frac{t_{jk}-t_{ij}t_{ik}}{r_{ik}^3} .
+\end{equation}
+This is the inner product of $B_i(x)$ with $\lambda_{ij}x_j$. In the preceding argument replace $S_i(j,k)$ by
+\[
+ S_i'(j,k)=S_i(j,k)-\tfrac12\bigl(A_i(j,k)+A_i(k,j)\bigr).
+\]
+The complete sum in \eqref{eq:diagonal} is unchanged. For $j=k$ the term subtracted is $\lambda_{ij}(1-t_{ij}^2)r_{ij}^{-3}=\lambda_{ij}(1+t_{ij})f(t_{ij})/2$. Consequently \eqref{eq:bound} holds if we use $S'$ in \eqref{eq:triples}, leave $D_i(j)$ unchanged in \eqref{eq:shares} and replace $f(t_{ij})$ on its right by
+\begin{equation}\label{eq:adjust}
+ \left(1+\tfrac12(1+t_{ij})(\lambda_{ij}+\lambda_{ji})\right) f(t_{ij}).
+\end{equation}
+The diagonal term in \eqref{eq:mult} is necessary for this identity. In the applications with multipliers $\rho_i=0$. The summation is \lean{N16.Triples.estimate}.
+
+\subsection{The polynomial inequalities}\label{sec:polynomial}
+
+Here are the ways in which the interval inequalities in this proof are checked. The data used to find the bounds may be rounded. Each assertion is proved for the rational data actually supplied.
+
+\emph{Pairs.} To check $H(t)\leq f(t)$ on an interval, one may set $r=\sqrt{2-2t}$ and check $1-rH(1-r^2/2)\geq0$ on an interval containing all the corresponding chord lengths. Alternatively, where $H$ is positive one checks $1-(2-2t)H(t)^2\geq0$. The endpoints of a chord interval are justified by squaring. For \eqref{eq:adjust} write $J$ for the factor of $f$. A lower approximation $H$ requires $J-rH\geq0$, which also works when $J$ changes sign. To approximate $r^{-3}$ by $Q_1(t)$ with error $\epsilon$, one checks
+\[
+ r^3(Q_1-\epsilon)\leq1\leq r^3(Q_1+\epsilon).
+\]
+In \eqref{eq:mult} the error for this occurrence is at most $\epsilon|\lambda_{ij}|$, since $|t_{jk}-t_{ij}t_{ik}|\leq1$ by projection. A bound for the multiplier and the errors of all occurrences are included in the inequalities for triples.
+
+\emph{Triples.} In addition to the three intervals, one has
+\begin{equation}\label{eq:det}
+ \Delta(u,v,t)=1+2uvt-u^2-v^2-t^2\geq0 ,
+\end{equation}
+the determinant of the Gram matrix of three unit vectors. In a certificate by sums of squares one subtracts from the difference of the two sides of \eqref{eq:triples} sums of squares of polynomials multiplied by any of eight weights. The weights are $1$, the six differences from the ends of the intervals with the appropriate signs, and $\Delta$. All terms subtracted are nonnegative on the required domain. A small remainder is harmless if one has a lower bound for it. For instance, in coordinates in $[-1,1]^3$, a polynomial expanded in products of Chebyshev polynomials is bounded below by the constant coefficient minus the sum of the absolute values of its other coefficients. The lower bound, including any loss, enters $b_{ijk}$.
+
+\emph{Subdivision.} A second method is to express a polynomial in the Bernstein basis
+\[
+ \binom ni s^i(1-s)^{n-i}\quad (0\leq i\leq n,\ 0\leq s\leq1)
+\]
+in each variable after an affine change of interval. The basis functions are nonnegative and sum to one. Thus lower bounds for the coefficients give a lower bound for the polynomial. Subdivision at the midpoint uses repeated averages of adjacent coefficients. Rounding each average down preserves a lower bound. If a box cannot be disposed of at once, both children have to be checked.
+
+For triples one keeps two arrays of lower bounds, for the polynomial to be proved nonnegative and for $-\Delta$. Strict positivity of the latter throughout a subbox excludes the subbox. The checks can also use a nonnegative linear combination of the two arrays, since $-\Delta\leq0$ on the domain. To justify the initial rounding, after clearing denominators the exact coefficient is written as the proposed lower coefficient times the scale plus a nonnegative integer remainder. Degree elevation allows a further comparison of two arrays of different degrees on the same box. See \file{N16/NetLink/}, \lean{N16.Separation.Net.Verified.good} and \lean{N16.Triples.region}.
+
+\emph{Polynomial identities.} Many coefficients can be checked by one integer identity. For example, encode $x^iy^jz^k$ at the position $i+qj+q^2k$ for a radix $q$ exceeding the individual degrees. More economical choices of positions are possible on the set $i+j+k\leq D$. The assignments must be additive under the products being taken and injective on the required exponents. A polynomial is evaluated by putting a sufficiently large power of two at position one. If the absolute coefficients of the difference are less than the base, evaluation to zero forces first the lowest coefficient to vanish by reduction modulo the base, then the next by division, and so on. The checker verifies the size bounds and the injectivity. This is how large products of polynomials and Gram factors can be handled by the kernel with comparatively few integer multiplications.
+
+\section{Two marked points and the neighbours of a point}\label{sec:separation}
+
+From now on $x$ is a global minimizer unless stated otherwise. In particular $E(x)\leq U<U_0$ and \eqref{eq:stationary} holds. Put
+\[
+ \theta=\tfrac3{10},\qquad b_*=\tfrac{717}{1000}.
+\]
+The \emph{contact graph} has the sixteen labels as vertices. Distinct vertices $i,j$ are adjacent if and only if $t_{ij}\geq\theta$. We call such a pair a contact. Equality at the threshold is a contact. For an upper bound on a noncontact product we may use the closed inequality $t_{ij}\leq\theta$.
+
+\begin{theorem}\label{thm:pair}
+The products of distinct points satisfy $t_{ij}<b_*$. If there is no vertex adjacent to both $i$ and $j$, then
+\[
+ t_{ij}<-\tfrac3{20}\qquad\text{or}\qquad t_{ij}>\tfrac12 .
+\]
+\end{theorem}
+
+\subsection{Separation without equilibrium}
+
+We first bound a single product without using \eqref{eq:stationary}. Let $H$ be a polynomial and suppose that $H(t)\leq f(t)$ for $-1\leq t<1$, with $H(t)+c\leq f(t)$ for $4/5\leq t<1$. Suppose also that the sum of $H(t_{ij})-h_0$ over all ordered pairs, including $i=j$, is nonnegative. One pair with $t_{ij}\geq4/5$ gives
+\[
+ E(x)\geq\tfrac12(16^2 h_0-16H(1))+c .
+\]
+The polynomial has degree $16$. With the common denominator $53687091200000000$ the numerators of $h_0,H(1),c$ are respectively
+\[
+ 46089387468914688,\qquad 114528408746065920,\qquad 4984249954336768 .
+\]
+The bound is $92.91243881>U_0$. The nonnegative sum follows by expanding $H-h_0$ in circular kernels with nonnegative weights. The two comparisons with $f$ are univariate sign checks. Thus $t_{ij}<4/5$ for every configuration under the energy bound $U_0$. In Lean this is \lean{N16.Separation.initial}.
+
+\subsection{The equation for a pair}
+
+Mark two of the points $X,Y'$ and write $t=\ip X{Y'}$. Denote the other fourteen points by $Z$. For $z\in Z$ put $a=\ip Xz$, $b=\ip{Y'}z$. Taking the inner products of the two equations \eqref{eq:stationary} at $X,Y'$ with $Y',X$, respectively, gives
+\begin{equation}\label{eq:pairforce}
+ (1+t)f(t)+\sum_{z\in Z} R(z)=0,\qquad
+ R(z)=(b-ta)f(a)^3+(a-tb)f(b)^3 .
+\end{equation}
+The two terms from the marked pair give $2(1-t^2)f(t)^3=(1+t)f(t)$. We can therefore add any multiple $c$ of \eqref{eq:pairforce} to the energy.
+
+For the energy internal to $Z$ take a polynomial $h=\sum_l h_lP_l$ with $h_l\geq0$ for $l>0$ and $h\leq f$ on $[-1,1)$. By \eqref{eq:legendre} and the addition formula,
+\begin{equation}\label{eq:markedbase}
+ \sum_{\{z,z'\}\subset Z} f(\ip z{z'})
+ \geq 98h_0-7h(1)+
+ \frac12\sum_{l>0} h_l\left|\sum_{z\in Z}\Phi_l(z)\right|^2 .
+\end{equation}
+Dropping the squares gives a bound independent of the two marked points. We use them instead to improve the bound for the interaction with the marked points. Choose vectors $q_l(t)$ and put
+\[
+ L_t(z)=\sum_{h_l>0,\ l>0}\ip{q_l(t)}{\Phi_l(z)},\qquad
+ C(t)=\sum_{h_l>0,\ l>0}\frac{|q_l(t)|^2}{2h_l}.
+\]
+Completing the squares in \eqref{eq:markedbase} bounds the last sum with its factor $1/2$ from below by $\sum_{z\in Z}L_t(z)-C(t)$.
+
+In the intervals to be excluded we have $-1<t<1$. Choose the first two axes of the frame of Section~\ref{sec:kernels} along $X+Y'$ and $X-Y'$. Then $L_t(z)$ can be chosen to be a polynomial in $a,b,t$. To see why, put
+\[
+ P=\tfrac12(1+t),\quad Q=\tfrac12(1-t),\quad
+ A=\tfrac12(a+b),\quad B=\tfrac12(a-b).
+\]
+In this frame $z=(u,v,w)$ satisfies $\sqrt P\,u=A$, $\sqrt Q\,v=B$ and $PQw^2=PQ-QA^2-PB^2$. For an even $k$ use a multiple of the real coordinate with indices $l,k$, rescaled to give the term
+\[
+ P^{l/2} Q^{k/2} P_l^{(k)}(u)\operatorname{Re}(v+\mathrm{i}w)^k .
+\]
+Each monomial of $P_l^{(k)}$ has degree $l-k$ or less and the parity of $l-k$. Expanding the real part, a term containing $w^{2j}$ has a factor $P^jQ^j$ available to clear its denominator. All powers left over are integral. The cost $C(t)$ of the shift is polynomial as well. This accounts for the use of the even angular orders in the linear contribution. The other orders still give nonnegative squares.
+
+\emph{The test for exclusion.}
+For a fixed choice $c\geq-1/2$ it suffices to prove, for every possible third point $z$,
+\begin{equation}\label{eq:marked}
+\begin{split}
+ &(1+c(1+t)) f(t)+98h_0-7h(1)-C(t)-U_0\\
+ &\hspace{25mm}+14\bigl(f(a)+f(b)+L_t(z)+cR(z)\bigr)>0 .
+\end{split}
+\end{equation}
+Indeed, average \eqref{eq:marked} over $Z$ and use \eqref{eq:pairforce} and \eqref{eq:markedbase}. The result is $E(x)>U_0$. The problem of excluding a pair now involves only the three products of one triple.
+
+\subsection{The intervals in the pair proof}
+
+The factor of $f(t)$ in \eqref{eq:marked} is nonnegative. For $w_0>0$ the lower bound
+\[
+ f(t)\geq \tfrac32 w_0-w_0^3(1-t)
+\]
+follows on writing $s=\sqrt{2-2t}$ and using $(w_0s-1)^2(w_0s+2)\geq0$. The certificate chooses $w_0$ separately for the interval at hand. Substitute $a=1-r^2/2$, $b=1-s^2/2$, with $r=|X-z|$ and $s=|Y'-z|$, and multiply by $r^3s^3>0$. This gives a polynomial in $r,s,t$.
+
+For an interval $[\alpha,\beta)$ the polynomial, up to a positive constant, is written as a sum of the $22$ expressions
+\[
+ (t-\alpha)^j(\beta-t)^{21-j}H_j(r,s),\qquad 0\leq j\leq21 .
+\]
+The bivariate polynomials are certified positive on the required rectangle. To verify the identity the checker bounds the degree in $t$ and checks enough distinct integer values of $t$ by bivariate polynomial identities. On a smaller interval $[l/d,h/d)$ of a chord, substitute $(l+hZ)/(d+dZ)$, $Z\geq0$, and clear the positive denominator. Positive constant term and nonnegative remaining coefficients suffice. Subdivision allows the test to be made on smaller rectangles. This is the argument of \file{N16/Separation/LayerSound.lean} and \lean{N16.Separation.pair\_impossible}.
+
+First exclude $19/25\leq t<4/5$, using $a,b\leq4/5$. Next exclude $b_*\leq t<19/25$, now using $a,b\leq19/25$. This proves the first assertion of Theorem~\ref{thm:pair}. If the marked vertices have no common neighbour, then for every $z$ at least one of $a,b$ is less than $\theta$. The test is symmetric in the two marked points, so we may require $r\geq\sqrt{2-2\theta}$ and $s\geq\sqrt{2-2b_*}$. The sixteen intervals of \file{N16/Separation/Gap.lean} cover $[-3/20,5001/10000)$, including $1/2$. This proves the second assertion. The two Lean theorems are \lean{N16.Separation.stationary} and \lean{N16.Separation.noCommonGap}.
+
+\subsection{The degree of a vertex}\label{sec:degrees}
+
+Let $N(i)$ be the set of neighbours of vertex $i$ and $d_i=|N(i)|$. The \emph{link} of $i$ is the graph induced on $N(i)$. We shall keep track of a graph on some of the labels and a subset of its vertices which are \emph{closed}. A closed vertex has all its neighbours among the labels already present. A copy of such a graph has to preserve both edges and nonedges and the stated closure of vertices.
+
+To exclude a partial graph with $q$ vertices one may use $q$ singleton classes and a class of the other $16-q$ points. Among the singletons the intervals for contacts and noncontacts are $[\theta,19/25]$ and $[-1,\theta]$. Pairs from a closed vertex to the last class are noncontacts. Pairs with no constraint may use $[-1,19/25]$. Thus the exclusion tests an energy of \emph{sixteen} points even when the prescribed graph has only a few vertices. This implication is \lean{N16.Typed.patch\_exclusion}.
+
+Start with vertex $0$ alone as the centre of a star. Either its neighbourhood is complete and we close it, or we add another neighbour. In the latter case we try all sets of adjacencies to the previous neighbours. At each step a certified obstruction can end the case, and a renumbering fixing $0$ can identify it with a previous case. The $42$ exclusions of \file{Certificates/Cones/All.lean} and the checks of \lean{N16.Graph.cone\_census} leave $39$ closed stars, with between three and seven neighbours. In particular this argument has an upper stopping point. It also checks the alternatives in which the centre is closed earlier.
+
+Two more three-point estimates exclude degrees three and seven. For degree $d_i$ the classes have sizes $1,d_i,15-d_i$, and only the pairs with the centre need to be assigned to different intervals according as they are contacts or noncontacts. All other products are at most $b_*$. In the degree-three estimate the possible triples of class indices are
+\[
+ 011,\quad012,\quad022,\quad111,\quad112,\quad122,\quad222 .
+\]
+The seven inequalities are verified by subdivision subject to \eqref{eq:det}. Each of the two estimates gives energy greater than $U_0$ for the indicated degree, independently of the link. We have proved
+\begin{equation}\label{eq:degrees}
+ 4\leq d_i\leq6 \qquad(0\leq i<16).
+\end{equation}
+The Lean theorems are \lean{N16.Minimum.not\_seven}, \lean{not\_three} and \lean{degrees}.
+
+\section{Four contacts and the geometry of the graph}\label{sec:geometry}
+
+\subsection{Four mutually adjacent vertices}
+
+The first use of the bound with multipliers of Section~\ref{sec:correction} is to exclude a complete graph on four vertices. For the six intervals $[\theta,b_*]$ we have an extra inequality which uses the dimension three.
+
+\begin{lemma}\label{lem:side}
+Suppose that the six inner products of four unit vectors belong to $[\theta,b_*]$. They can be divided into two products $u,v$ of disjoint pairs, called diagonals, and four side products $s_1,\dots,s_4$ so that, with $p=13/20$,
+\begin{equation}\label{eq:cross}
+ G_4=\sum_{\alpha=1}^4\left(s_\alpha-p+\frac{25}{16}(s_\alpha-p)^2\right)
+       -p(u+v-2\theta)\ \geq\ 0 .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+There is a linear dependence. Its coefficients cannot all have the same sign, since all products are positive. Nor can a positive multiple of one vector be a nonnegative combination of the other three. Indeed, divide by the sum of the three coefficients and denote the resulting combination by $y$. Then
+\[
+ |y|^2\geq\theta+(1-\theta)/3=8/15,
+ \qquad |y|\leq b_* .
+\]
+The first inequality follows by expanding the square, the second by taking the product with the single vector. But $b_*^2<8/15$. This also rules out a zero coefficient in the dependence. Thus, numbering the points suitably, there are $A,B\in(-1,1)$ such that
+\[
+ y=\tfrac12((1+A)x_0+(1-A)x_1),\qquad
+ z=\tfrac12((1+B)x_2+(1-B)x_3)
+\]
+satisfy $y=\lambda z$ for some $\lambda>0$. Take $u=t_{01}$ and $v=t_{23}$.
+
+The product of $y$ with the point having the larger coefficient in it is at least $p+(1-p)|A|$, whereas the product of $z$ with that point is at most $b_*$. The corresponding inequalities for the other pair give
+\[
+ p+(1-p)|A|\leq b_*\lambda,\qquad
+ p+(1-p)|B|\leq b_*/\lambda .
+\]
+Multiplication gives $|A|+|B|\leq0.41$. Put $V=A^2+B^2$, $D=u+v-2\theta$ and $H'=V+A^2B^2$. Thus $V\leq0.17$, $0\leq D\leq0.84$.
+
+We bound $\ip yz$ in two ways. First
+\[
+ |y|^2=\tfrac12(1+u)+\tfrac12(1-u)A^2
+ \geq p+\tfrac7{20}A^2+\tfrac{83}{200}(u-\theta),
+\]
+and similarly for $z$. Since the vectors are positively proportional,
+\[
+ \ip yz^2=|y|^2|z|^2
+ \geq p^2+p\bigl(\tfrac7{20}V+\tfrac{83}{200}D\bigr)
+ \geq\bigl(p+\tfrac{21}{125}V+\tfrac{13}{80}D\bigr)^2 .
+\]
+For the last inequality expand the square and use $V^2\leq0.17V$, $VD\leq0.17D$ and $D^2\leq0.84D$. Now $A^2B^2\leq V^2/4\leq V/20$. It follows that
+\[
+ 4\ip yz\geq4p+\tfrac{16}{25}H'+pD .
+\]
+On the other hand $4\ip yz=\sum_\alpha w_\alpha s_\alpha$, with weights $(1\pm A)(1\pm B)$ for the four choices of signs. They sum to four and $\sum_\alpha(w_\alpha-1)^2=4H'$. The inequality
+\[
+ (w-1)(s-p)\leq\tfrac4{25}(w-1)^2+\tfrac{25}{16}(s-p)^2
+\]
+gives the opposite estimate with the same term $16H'/25$. Cancelling it proves \eqref{eq:cross}.
+\end{proof}
+
+In the namespace \lean{N16.Crossing} the lemma is \lean{four}. Its first step, \lean{partition}, justifies the choice of the diagonals before the energy bound is applied.
+
+\begin{theorem}\label{thm:nofour}
+No four points of a minimizer are mutually adjacent.
+\end{theorem}
+
+\begin{proof}
+Suppose there are four such points. Make them one class and the remaining twelve a second class. Distinguish the four side pairs $S$, the two diagonals $D$, the $48$ pairs $X$ joining the classes and the $66$ pairs $Y$ within the second class. Use the correction with sum $\mu G_4$ in \eqref{eq:shares}, where $\mu\geq0$. Thus the correction on a side is $\mu(s-p+25(s-p)^2/16)$ and that on a diagonal is $-\mu p(u-\theta)$. The corrected energy is at most $E(x)$ by Lemma~\ref{lem:side}.
+
+There are only five types of triples. The certificate uses the modified forms of Section~\ref{sec:correction} with $\rho_i=0$. Table~\ref{tab:cross} gives the checked lower bounds of \eqref{eq:triples}. The number of occurrences of a type containing a fixed pair is obtained by counting the incidences with pairs of that name and dividing by the number of such pairs. For example, each side occurs in two triples of type $SSD$ and twelve of type $SXX$.
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{@{}crr@{}}
+\toprule
+type & number of triples & $2^{48} b_{ijk}$\\
+\midrule
+$SSD$&4&$-90561685217067$\\
+$SXX$&48&$31161759943374$\\
+$DXX$&24&$27408494335081$\\
+$XXY$&264&$38454540817924$\\
+$YYY$&220&$64960139544409$\\
+\bottomrule
+\end{tabular}
+\medskip
+\caption{The five bounds for four mutually adjacent points.}\label{tab:cross}
+\end{table}
+
+The sum of the diagonal terms $Z_{ii}$ is $23043299665337881731137653668/2^{96}$. Thus \eqref{eq:bound} gives
+\[
+ E(x)\geq E(x)-\mu G_4>92.9130011337>U_0 .
+\]
+The contradiction proves the assertion. The five polynomial inequalities are assembled in \file{Certificates/Estimates/Crossing/Proofs.lean}, the addition of the constants is \lean{N16.Crossing.budget}, and the conclusion is \lean{N16.Minimum.noFour}.
+\end{proof}
+
+\subsection{The arcs of the contact graph}
+
+Represent each contact by the shorter great circle arc joining its points. We show that its interior contains no vertex and that different arcs meet only at a common endpoint. It suffices to work with positive linear combinations, since normalizing the combinations of two nonantipodal vectors describes their shorter arc.
+
+For a contact $u,v$, a convex combination $y$ of $u,v$ has $|y|^2\geq(1+\theta)/2=13/20$. If $y/|y|$ is a third point, taking its product with $y$ gives $|y|\leq b_*$, which is impossible. This also shows that the arcs from a fixed vertex have distinct initial directions.
+
+Suppose two arcs with distinct endpoints meet in their interiors. Write the two pairs as $u,v$ and $x,y$. There are positive coefficients with $a u+b v=c x+d y$. If $\ip ux\leq\theta$, expanding the square of the difference bounds it from below by
+\[
+ a^2+b^2+c^2+d^2+0.6(ab+cd-ac)-1.434(ad+bc+bd).
+\]
+Put $s=a+c$, $t=b+d$, $q=a-c$ and $r=b-d$. The expression equals
+\begin{align*}
+ &0.35(s-0.6t)^2+0.0155t^2+0.003st\\
+ &\qquad+0.5085(q+r)^2+0.1415q^2+0.35r^2>0 .
+\end{align*}
+So $u,x$ are adjacent, and the same argument applies to the three other pairs between the two arcs. This contradicts Theorem~\ref{thm:nofour}. See \file{N16/Graph/Sectors/Incidence.lean}.
+
+\subsection{The common neighbours of an edge}\label{sec:lens}
+
+\begin{lemma}\label{lem:book}
+The endpoints of an edge have at most two common neighbours.
+\end{lemma}
+
+\begin{proof}
+Let $u,v$ be the two points of an edge with product $t$. Write $A=|u+v|$, $B=|u-v|$. Choose the first two axes along $u+v$ and $u-v$. Of three common neighbours two lie on the same closed side of the plane of $u,v$. Choose the third axis so that both have nonnegative last coordinate. The coordinates $(a,b,c)$ of each of the two satisfy
+\begin{equation}\label{eq:lens}
+ a^2+b^2+c^2=1,\quad c\geq0,\quad
+ 0.6+B|b|\leq Aa\leq1.434-B|b| .
+\end{equation}
+We show that the two neighbours have squared distance less than $7/5$, hence product greater than $\theta$.
+
+For $t\leq0.55$ we have $1.61\leq A\leq1.762$ and $B\geq0.948$. Thus
+\[
+ 0.34\leq a\leq0.891-0.58|b|,\quad |b|\leq0.44,\quad 0.45\leq c\leq0.95 .
+\]
+For the lower bound on $c$ use that $(0.891-0.58s)^2+s^2$ attains its maximum on $[0,0.44]$ at an endpoint. The squared distance is at most
+$0.551^2+0.88^2+0.50^2<7/5$.
+
+For $t\geq0.55$ we have $1.76\leq A\leq1.854$ and $B\geq0.752$. Similarly
+\[
+ 0.32\leq a\leq0.815-0.42|b|,\quad |b|\leq0.555,\quad 0.57\leq c\leq0.95 .
+\]
+If one $|b|$ is at most $0.44$, the bound on the squared distance is $0.495^2+0.995^2+0.38^2<7/5$. If both are at least $0.44$, \eqref{eq:lens} gives $0.50\leq a\leq0.631$ and $c\leq0.75$ for both points. Now the bound is $0.131^2+1.11^2+0.18^2<7/5$. In every case the edge and its two neighbours would give four mutually adjacent points. This proves the lemma.
+\end{proof}
+
+The coordinate argument is \lean{N16.Graph.three\_common}. Its conclusion together with Theorem~\ref{thm:nofour} gives \lean{N16.Graph.Sectors.common\_limit}.
+
+\section{How many edges and triangles can there be?}\label{sec:counts}
+
+Let $m$ be the number of edges, $T$ the number of unordered triples of mutually adjacent vertices, and $n_4$ the number of vertices of degree four. Put
+\[
+ H=T-2m+56,\qquad W=\sum_i\binom{d_i}{2}.
+\]
+The following bound explains the usefulness of $H$.
+
+\begin{lemma}\label{lem:tri}
+We have
+\[
+ 2m-56\leq T,\qquad 3T\leq2m,\qquad 2m-3T\ne1 .
+\]
+\end{lemma}
+
+The last two assertions follow readily from Lemma~\ref{lem:book}. Write $q_e$ for the number of triangles on the edge $e$. Then $q_e\leq2$ and $\sum_e q_e=3T$. At every vertex the sum of the $q_e$ on incident edges is even, since each triangle there is counted twice. If $\sum_e(2-q_e)=1$, just one edge would have $q_e=1$ and all the others would have $q_e=2$. This contradicts the parity at either end of the edge.
+
+In a connected plane graph the first assertion would follow from Euler's formula by counting the lengths of the faces. We give the finite version of that argument used in Lean. It neither requires a connectivity hypothesis nor asserts that every triangle is a face.
+
+\subsection{Turns and a parity at each sector}
+
+Consider each edge in its two directions. After traversing $(u,v)$ continue from $v$ along the edge immediately following $(v,u)$ in the positive cyclic order at $v$. This gives a permutation of the $2m$ directed edges. Let $F$ be the number of its cycles. A cycle has length at least three, since there are no loops and no turn immediately reverses an edge. A cycle of length three runs around a triangle. Its reverse cannot be another such cycle, since the two edges of the triangle at a vertex cannot each immediately follow the other when the degree is at least three. Hence
+\begin{equation}\label{eq:face}
+ 2m\geq4F-T .
+\end{equation}
+
+We show that $F\geq m-14$. All the following parities are in $\mathbb F_2$. Give the edges values $z_e$ such that at every vertex the sum of the incident values is zero. We claim that there is a function $p$ on the directed edges which is constant on each cycle of turns and satisfies
+\begin{equation}\label{eq:jump}
+ p(u,v)+p(v,u)=z_{\{u,v\}} .
+\end{equation}
+Here and in this argument we use $u,v$ for the vertices as well as for their unit vectors.
+
+Choose a pole $r$ outside the planes spanned by any two linearly independent points of the configuration. This is possible since there are only finitely many planes. Cut the cyclic order at $u$ at the direction towards $r$. Write $L_u(v)$ for the sum of the values of the incident edges strictly before $uv$ in this order, and $B_u$ for the sum of the values of edges crossing the open arc from $r$ to $u$ in their interiors. We take
+\[
+ p(u,v)=B_u+L_u(v).
+\]
+At a vertex, moving from the position just before an edge to the position just before the next edge adds precisely the value of the edge. This holds also across the cut, by the zero sum at the vertex. Thus \eqref{eq:jump} will imply constancy along a turn.
+
+\emph{The parity identity.}
+For a contact $uv$ consider the spherical triangle formed by the positive combinations of $r,u,v$. It is convenient to use the coordinates
+\[
+ x=\alpha r+\beta u+\gamma v .
+\]
+Its open interior consists of the rays with all three coordinates positive. An edge incident at $u$ points into the open triangle if its other endpoint has $\alpha,\gamma>0$, and similarly at $v$ with $\alpha,\beta>0$. Denote the sum of the values of these incident edges at $u$ by $J_u(v)$, and at $v$ by $J_v(u)$.
+
+For an edge $xy$, the parity of the number of its crossings of the two pole arcs equals the sum of the two indicators of its endpoints in the open triangle, with the additional incidence contributions just described at $u$ and $v$. To verify this, take the segment $(1-s)x+sy$, $0<s<1$, in the coordinates $\alpha,\beta,\gamma$. Each is affine in $s$. Membership in the open positive octant changes at the zeros of $\beta$ or $\gamma$ with the other coordinates positive. A zero of $\alpha$ with $\beta,\gamma>0$ would be an interior meeting with the edge $uv$, excluded in Section~\ref{sec:geometry}. The edge $uv$ itself contributes zero. The segment cannot pass through a corner in its interior, by the choice of pole and the exclusion of a vertex in the interior of a contact arc. At an endpoint equal to $u$ or $v$ the two zero coordinates become positive precisely in the indicated wedge. This explains the two extra terms. A point antipodal to a corner has a negative coordinate and gives no such term.
+
+Multiply the identity for each edge by $z_e$ and sum. The two endpoint indicators disappear by the zero sum at each vertex. We obtain
+\[
+ B_u+B_v=J_u(v)+J_v(u).
+\]
+At one end of $uv$ the open wedge is the part of the order before the edge, and at the other end it is the part strictly after it. Indeed $\det(r,u,v)$ and $\det(r,v,u)$ have opposite signs. The sum after the edge at $u$ is $L_u(v)+z_{\{u,v\}}$ by the zero sum. It follows that
+\[
+ B_u+B_v=L_u(v)+L_v(u)+z_{\{u,v\}},
+\]
+as claimed in \eqref{eq:jump}.
+
+The proof in Lean uses determinants to order directions without computing angles. At $u$ take $k$ with $\det(r,u,k)\ne0$. Separate the two signs of $\det(r,u,x)$ and within each half order by
+\[
+ -\frac{\det(x,u,k)}{\det(r,u,k)\det(r,u,x)} .
+\]
+The difference of two of these fractions, multiplied by $\det(r,u,x)$, gives the coordinate $\alpha$ of $x$ in the frame $r,u,v$, with the fraction for $v$ taken first. Thus the comparison is just the wedge test. The segment and wedge identities are \lean{arc\_law} and \lean{geometric\_wedge} in \file{N16/Graph/Sectors/}, and \eqref{eq:jump} is \lean{N16.Graph.Sectors.jump}.
+
+\emph{The dimension count.}
+The zero sum at each vertex gives sixteen linear equations on $\mathbb F_2^m$. Their sum is zero, so the space of admissible $z$ has dimension at least $m-15$. The map in \eqref{eq:jump} from functions on the $F$ cycles has rank at most $F-1$, since the constant functions are in its kernel. Its image contains that space of $z$. Consequently $m-15\leq F-1$. Substituting in \eqref{eq:face} proves $T\geq2m-56$ and completes the proof of Lemma~\ref{lem:tri}. The formal argument uses \lean{incidence\_lower}, \lean{triangle\_lower} and \lean{contact\_lower} in the same folder.
+
+\subsection{Six inequalities for counts}
+
+At a vertex of degree $4,5$ or $6$ one has
+\[
+ \binom{d_i}{2}=5d_i-15+\mathbf1_{d_i=4},\qquad
+ W=10m-240+n_4 .
+\]
+Thus any affine inequality in $m,T,W$ gives one in $m,H,n_4$. We explain how to obtain such an inequality by the three-point bound.
+
+For an unordered triple let $j$ be the number of its contact edges. There are four types $j=0,1,2,3$ up to permutation, with a product in $[-1,\theta]$ or in $[\theta,b_*]$ according to its designation. A weaker bound may use $19/25$ in place of $b_*$. The certificate chooses real numbers $c,A,B,C,D$ and uses in \eqref{eq:triples} the lower bound
+\begin{equation}\label{eq:counttarget}
+ c-\frac{D}{560}-\frac{Aj}{14}-B\mathbf1_{j=3}-C\binom j2 .
+\end{equation}
+Summed over all triples, $j$ counts each edge fourteen times and $\binom j2$ counts every unordered pair of incident edges once. The result of \eqref{eq:bound}, with $\rho_i=0$ and zero correction, is
+\begin{equation}\label{eq:countbound}
+ E(x)+Am+BT+CW+D\geq560c-\sum_i Z_{ii}.
+\end{equation}
+
+The shares for a pair can use some additional information. For a fixed pair $uv$ put $e=1$ or $0$ according as it is or is not a contact, and $r=j-e$ on a triple containing it. We have the following sums over the fourteen possible third vertices.
+\[
+\begin{array}{c|c}
+ \text{summand}&\text{sum}\\ \hline
+ r-2(4-e)/14&d_u+d_v-8\\
+ 2(6-e)/14-r&12-d_u-d_v\\
+ 2/14-\mathbf1_{r=2}&2-|N(u)\cap N(v)|
+\end{array}
+\]
+The first two sums are nonnegative by \eqref{eq:degrees}. The third is nonnegative for a contact by Lemma~\ref{lem:book} and is used only then. Start with one fourteenth of the available pair bound after subtracting the diagonal and Legendre terms in \eqref{eq:shares}. From that share we may subtract each summand in the table times a nonnegative polynomial of $t_{uv}$, the same polynomial for all third vertices. The individual summand can have either sign. Its sum has the sign required for \eqref{eq:shares}. In this way information on all neighbours of a vertex strengthens a test involving only three points. See \file{N16/Triples/PairBudget.lean}.
+
+\begin{theorem}\label{thm:counts}
+For a global minimizer $H$ is either $0$ or $1$. Table~\ref{tab:counts} gives the possible values of $m$ and upper bounds on $n_4$.
+\end{theorem}
+\begin{table}[ht]
+\centering
+\begin{tabular}{@{}crrrrrrr@{}}
+\toprule
+$H\ \backslash\ m$&36&37&38&39&40&41&42\\
+\midrule
+$0$&9&8&7&7&6&5&4\\
+$1$&--&6&6&5&4&--&--\\
+\bottomrule
+\end{tabular}
+\medskip
+\caption{Upper bounds on the number of vertices of degree four. A dash excludes the pair $(H,m)$.}\label{tab:counts}
+\end{table}
+
+\begin{proof}
+The six certificates in \file{Certificates/Estimates/Counts.lean} give six inequalities \eqref{eq:countbound}. The last three use equilibrium and the additional information on the degrees and the common neighbours. For ease of checking the deduction, here are slightly weaker rational consequences. Substitute $E(x)\leq U_0$, $T=2m-56+H$, and $W=10m-240+n_4$ in the six inequalities. Divide by the absolute value of the coefficient of $m$ in the first and third, of $H$ in the second and of $n_4$ in the last three. Round coefficients on the left down and constants on the right up to three decimals, which is permissible since $m,H,n_4\geq0$. The result is
+\begin{align*}
+ -m&\leq-35.233,\\
+ H&\leq1.785,\\
+ -m+1.538H&\leq-34.719,\\
+ n_4+0.800m-0.365H&\leq38.368,\\
+ n_4-2.133m+12.400H&\leq-59.853,\\
+ n_4+0.939m+3.232H&\leq45.685 .
+\end{align*}
+The exact rational numbers before this weakening are in \lean{N16.Triples.Cuts}. The first two inequalities give $m\geq36$ and $H\leq1$. By Lemma~\ref{lem:tri},
+\[
+ 2m-3T=168-4m-3H\geq0,\qquad 168-4m-3H\ne1 .
+\]
+Thus $m\leq42$ for $H=0$ and $m\leq40$ for $H=1$. The third inequality gives $m\geq37$ if $H=1$. Taking the integer parts of the three upper bounds on $n_4$ gives the table. For example, at $m=37,H=1$ the fifth inequality gives $n_4\leq6.668$, whereas at $m=38,H=1$ the sixth gives $n_4\leq6.771$. The exact deduction in Lean is \lean{N16.Triples.counts\_of\_cuts}.
+\end{proof}
+
+\section{The choice of the first vertex}\label{sec:roots}
+
+We return to the $39$ stars of Section~\ref{sec:degrees}. Exclude degrees three and seven. No link contains a triangle by Theorem~\ref{thm:nofour}, and the degree in a link is at most two by Lemma~\ref{lem:book}. The remaining possibilities are given in Table~\ref{tab:links}, as one can check directly on the list \lean{completeStars} of \file{Certificates/Graph/Cones.lean}. Write $P_j$ for a path on $j$ vertices, including $P_1$ for an isolated vertex, and $C_j$ for a cycle of length $j$. A plus sign denotes disjoint union.
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{@{}clllll@{}}
+\toprule
+degree & \multicolumn{5}{c}{link}\\
+\midrule
+$4$&$C_4$&$P_4$&$2P_2$&$P_3+P_1$&$P_2+2P_1$\\
+$5$&$C_5$&$P_5$&$P_3+P_2$&$P_4+P_1$&$2P_2+P_1$\\
+$6$&$C_6$&$P_6$&$P_4+P_2$&$2P_3$&$P_5+P_1$\\
+\bottomrule
+\end{tabular}
+\medskip
+\caption{The fifteen possibilities of \lean{N16.Graph.links\_census}.}\label{tab:links}
+\end{table}
+
+\begin{theorem}\label{thm:root}
+Some vertex of the contact graph has one of the following five links:
+\[
+ C_4,\qquad P_4,\qquad 2P_2,\qquad P_3+P_1,\qquad C_5 .
+\]
+\end{theorem}
+
+\begin{proof}
+Let $t_i$ be the number of edges in the link of $i$, that is, the number of triangles through $i$. Thus $\sum_i t_i=3T$. First suppose there is no vertex of degree four. If no link is $C_5$, then $t_i\leq 2d_i-6$ for each of the two remaining degrees. Hence
+\[
+ 6m-168\leq3T\leq4m-96 ,
+\]
+so $m\leq36$, whereas $\sum_i d_i\geq80$. This proves the assertion in this case.
+
+Suppose now that none of the first four links of the theorem occurs. We show that there is no vertex of degree four. In this case every such vertex would have link $P_2+2P_1$. Put
+\[
+ w_i=\begin{cases}
+ 1 & d_i=4,\\
+ d_i-t_i & d_i=5,6.
+ \end{cases}
+\]
+Table~\ref{tab:links} gives $w_i+2\mathbf1_{d_i=6}=3d_i-10-t_i$. In particular
+\begin{equation}\label{eq:sparse}
+ \sum_i w_i+2n_6=6m-160-3T=8-3H\leq8 ,
+\end{equation}
+where $n_6$ counts the vertices of degree six. We use two more consequences of the table. At an endpoint of an edge belonging to at most one triangle we have $w_i\geq1$. A vertex of degree other than four is incident with at most one edge on no triangle, and if there is such an edge, $w_i\geq2$.
+
+Let $i$ have degree four. It and its four neighbours have positive weight. Exactly two edges from $i$ belong to no triangle. Let their other endpoints be $j,k$. Suppose first that $d_j=4$. Then $N(i)$ and $N(j)$ are disjoint, and their eight members have positive weight. By \eqref{eq:sparse} they form the whole set of vertices of positive weight and each has weight one. Thus $d_k=4$ as well. Applying the same argument to $i,k$ gives $N(k)=N(j)$. Among the four neighbours of $j$ there are three pairwise nonadjacent ones. These three together with $j,k$ induce a $K_{2,3}$, which is one of the $42$ exclusions (code $504$). This contradiction shows that $d_j,d_k\ne4$.
+
+Consequently $w_j,w_k\geq2$. Two vertices of degree four would require four distinct such neighbours, since none of them can be incident with two edges on no triangle. This violates \eqref{eq:sparse}. If $i$ is the only vertex of degree four, the weights of $i$ and its four neighbours already sum to at least seven. Hence $n_6=0$ and all the other fifteen vertices have degree five, contradicting the evenness of the degree sum. This proves the theorem.
+\end{proof}
+
+The argument when all degrees are at least five is \lean{N16.Graph.rich\_center}. The other argument, \lean{N16.Graph.Five.no\_sparse}, uses \file{N16/Graph/Sparse.lean} and \file{N16/Graph/Twin.lean}. In the enumeration we choose the first link of Theorem~\ref{thm:root} which occurs. Among its occurrences we choose a centre $i$ for which $\sum_{j\in N(i)}d_j$ is largest. The five cases have indices $0,1,2,3,5$ in the files. Index $4$ was the case $P_2+2P_1$. A different vertex may have this last link if one of the first four types occurs.
+
+\section{Three common neighbours of a nonedge}\label{sec:strong}
+
+One more restriction shortens the search. It concerns a pair to which Lemma~\ref{lem:book} does not apply. We include the details because it replaces many separate checks of larger graphs by two energy bounds and an argument on a circle.
+
+\begin{theorem}\label{thm:common}
+Two nonadjacent vertices have at most three common neighbours. If there are three, they induce a path on three vertices.
+\end{theorem}
+
+\begin{proof}
+Four common neighbours are excluded by a three-point bound with classes of sizes $2,4,10$. Only the nonedge within the first class and the eight contacts between the first two classes need be prescribed. Three independent common neighbours would induce the forbidden $K_{2,3}$ with the pair. Three mutually adjacent common neighbours would give a complete graph on four vertices with either endpoint. We have to exclude the possibility of just one edge.
+
+Let the nonadjacent points be $a,b$ and their common neighbours $u,v,w$, with $uv$ the only edge among the latter three. Interchange $u,v$ if necessary so that $\ip vw\leq\ip uw$. By \eqref{eq:degrees}, $u$ has a neighbour $z$ other than $a,b,v$. It cannot be adjacent to $v$, since the edge $uv$ already has the common neighbours $a,b$. We claim that
+\begin{equation}\label{eq:cavity}
+ z\text{ is adjacent to }w\text{ and to at least one of }a,b .
+\end{equation}
+
+\emph{Directions in the tangent plane.}
+Write $y=r_y u+h_y Y$ for any of the other points in the argument, with $Y$ a unit vector in $u^\perp$, $r_y=\ip uy$ and $h_y=\sqrt{1-r_y^2}$. The directions of $a,b,v,w,z$ are denoted by $A,B,V,W,Z$. They are defined since $w$ cannot be antipodal to $u$ (both are adjacent to $a$), and the other points are adjacent to $u$. Take $V=(1,0)$. For two neighbours $x,y$ of $u$ we have
+\begin{equation}\label{eq:direction}
+\begin{aligned}
+ X\cdot Y&\leq0.756,\\
+ X\cdot Y&\leq0.231&&\text{if } x\cdot y\leq\theta,\\
+ X\cdot Y&\geq-0.442&&\text{if } x\cdot y\geq\theta .
+\end{aligned}
+\end{equation}
+Indeed, for $0.3\leq r\leq0.717$,
+\[
+ \sqrt{1-r^2}\geq1.1385-0.616r\geq0.6968 .
+\]
+Squaring proves the first inequality by checking the ends of the interval. Use this affine lower bound for $h_x,h_y$ in $r_xr_y+c h_xh_y$, for $c=0.756,0.231$. The resulting bilinear functions have their minima at corners of the square and are at least $0.717,0.3$, respectively. For the last assertion of \eqref{eq:direction} use $0.717^2-0.442\cdot0.6968^2<0.3$.
+
+Write $A_1=A\cdot V$ and similarly for the other directions. Then $A_1,B_1\in[-0.442,0.756]$, $A\cdot B\leq0.231$, $Z_1\leq0.231$ and $A\cdot Z,B\cdot Z\leq0.756$. Also $W_1\leq0.231$. In fact
+\[
+ h_v h_w W_1\leq(1-r_v)r_w
+\]
+by the choice of $u$. For $r_w\leq0$ this suffices. Otherwise use $(1-r_v)/h_v\leq0.734$ and $h_w\geq0.9537$, since $r_w\leq0.3$. Finally $A\cdot W$ and $B\cdot W$ are positive, since $a,b$ are adjacent to $w$ and $r_a r_w,r_b r_w<0.3$.
+
+\emph{The short arc.}
+For two unit vectors in the same closed half circle above or below the horizontal axis, the smallest scalar product with first coordinates in $[l,h]$ is
+\[
+ lh+\sqrt{(1-l^2)(1-h^2)}.
+\]
+This follows by taking the extreme angles in that half circle. For $[l,h]=[-0.442,0.756]$ this number exceeds $0.231$, and for $[-0.442,0.231]$ it exceeds $0.756$, as is seen by squaring. Thus $A,B$ are on opposite sides of the axis. Also $W_1<0$. Otherwise $0\leq W_1\leq0.231$ and the one of $A,B$ on the opposite side from $W$ has negative product with $W$, since $0.756\cdot0.231<\sqrt{1-0.756^2}\sqrt{1-0.231^2}$.
+
+The shorter arc from $A$ to $B$ therefore passes through $(-1,0)$. Indeed, both $A$ and $B$ are in the open half circle centred at $W$, which contains $(-1,0)$ and excludes $(1,0)$. If $Z$ is on the same side of the axis as $A$, then $Z_1<A_1$, for otherwise $Z_1,A_1\in[-0.442,0.231]$, contradicting $A\cdot Z\leq0.756$. The same holds with $B$ in place of $A$. Thus $Z$ lies strictly inside the short arc.
+
+It follows that $Z=\lambda A+\mu B$ for some $\lambda,\mu>0$. Put $s=Z\cdot W>0$. Taking the product of this identity with $W-sZ$ shows that one of the two inequalities
+\[
+ A\cdot W\leq s(A\cdot Z),\qquad B\cdot W\leq s(B\cdot Z)
+\]
+holds. Say it is the first. Then $0<A\cdot W\leq A\cdot Z$. In a plane
+\[
+ (A\cdot W-s(A\cdot Z))^2=(1-s^2)(1-(A\cdot Z)^2).
+\]
+The left side is strictly smaller than $s^2(A\cdot Z)^2$. Hence $s^2>1-(A\cdot Z)^2\geq1-0.756^2$, and $s>0.65$.
+
+\emph{The heights.}
+First $r_w\geq-0.04$. Indeed, take the direction $C$ of whichever of $a,b$ has second coordinate of opposite sign to that of $W$, allowing zero, and call that point $c$. Since $C\cdot W>0$ and $W_1<0$, we have $C_1<0$ and $C_1+C\cdot W\leq0$. The contacts of $c$ with $v,w$ then imply
+\[
+ (0.3-r_v r_c)h_w+(0.3-r_c r_w)h_v\leq0 .
+\]
+For $r_w<-0.04$ the left side is at least $0.3-0.717^2+0.312\cdot0.6968>0$. Thus $h_w\geq0.95$. In particular
+\[
+ z\cdot w\geq-0.04\cdot0.717+0.6968\cdot0.95\cdot0.65>0.3 .
+\]
+
+It remains to pass from $A\cdot Z\geq A\cdot W$ to the contact $az$. Since $r_z\geq r_w$,
+\[
+ h_w-h_z=\frac{r_z+r_w}{h_w+h_z}(r_z-r_w)\leq0.65(r_z-r_w).
+\]
+Also $0.65(0.3-r_a r_w)\leq r_a h_w$. Together these imply
+\[
+ \frac{0.3-r_a r_z}{h_z}\leq\frac{0.3-r_a r_w}{h_w}
+ \leq h_a(A\cdot W)\leq h_a(A\cdot Z).
+\]
+This proves \eqref{eq:cavity}.
+
+If $z$ is adjacent to both $a,b$ we have a fourth common neighbour. If it is adjacent to exactly one, say $b$, the induced graph on $a,b,u,v,w,z$ has the six edges from $a,b$ to $u,v,w$ and the four edges $uv,uz,bz,wz$. This is precisely the six-vertex graph of code $22782$, excluded by the second energy bound. This completes the proof.
+\end{proof}
+
+The two additional certificates are \file{FourCommon.lean} and \file{Chain.lean} in \file{Certificates/LinkTable/}. The implication \eqref{eq:cavity} is \lean{N16.Graph.Fan.Strong.sphere}. The files \file{Circle.lean} and \file{Cone.lean} in \file{N16/Graph/Propagate/Strong/} express the short arc argument by signs of two by two determinants. The one-edge case is excluded in \lean{N16.Graph.Fan.Strong.no\_single}.
+
+\section{The enumeration of the contact graphs}\label{sec:enumeration}
+
+\begin{theorem}[The catalogue]\label{thm:enum}
+Let $x$ be a global minimizer. There is a numbering of its points for which the contact graph is a member of the list of $54\,425$ labelled graphs in \lean{N16.Graph.extended}.
+\end{theorem}
+
+A graph in the list need not be realizable on the sphere and two entries need not represent different isomorphism classes. The assertion is one of coverage. We give the induction used to check it. In particular neither an enumeration of plane maps nor a test of graph isomorphism is taken as an assumption.
+
+\subsection{Partial graphs and the first eleven labels}
+
+Represent a graph on $n$ labels by the integer
+\[
+ g=\sum_{0\leq i<j<n}2^{j(j-1)/2+i}\mathbf1_{\{i,j\}\text{ an edge}} .
+\]
+This is the convention for the numbers $504$ and $22782$ above. Together with $n$ and a set $C$ of closed vertices we obtain a partial graph $(n,g,C)$. An occurrence is an injection into the actual graph that preserves every adjacency and nonadjacency on the $n$ labels and for which the image of each member of $C$ has no further neighbours. In particular a closed vertex of an obstruction can be matched only if all its neighbours are accounted for. A mere match of its internal edges would not suffice.
+
+Choose a centre as at the end of Section~\ref{sec:roots}. Start with its closed star, keeping the centre at label $0$. The cases in the order of Theorem~\ref{thm:root} may use the absence of all earlier links. In one step select a vertex $v$ whose neighbourhood is not yet known to be complete. There are two possibilities.
+\begin{enumerate}
+\item All its neighbours are already present. Mark $v$ closed.
+\item It has a new neighbour. Add one such neighbour and specify its adjacencies to \emph{all} the old labels. Its row is a subset of the old labels containing $v$ and avoiding the closed vertices.
+\end{enumerate}
+The proof has to cover the first case and every row of the second. For each outcome a specified injection either exhibits a forbidden partial graph or gives an occurrence of a member of the next list with the same centre. Restricting to fewer vertices in this latter step is permissible if the conditions on closed vertices are verified again. Many rows can use one injection. If only a subset of the old labels is used in the test, all rows agreeing on the tested positions give the same answer, subject to the same closure conditions. This is the reason for the masks in \file{N16/Graph/Batch.lean}.
+
+The excluded graphs used here and later include partial graphs for which a bound of Section~\ref{sec:bounds} exceeds $U_0$. An occurrence would put the entire configuration in the corresponding cell of Section~\ref{sec:degrees}. The partial graphs used up to eleven labels and in the remaining extensions together use $7\,678$ distinct exclusion keys. The same energy inequality can serve for many occurrences of one partial graph. The proofs are in \file{Certificates/Patches/}. The induction on the successive lists is finite. It shows that the chosen centre occurs in a partial graph with eleven labels in one of the five lists of Table~\ref{tab:prefix}. The statement in Lean is \lean{N16.Minimum.frontier}. A list of smaller graphs may be reused at another stage of the induction. In the last step one checks the position of every eleven-label entry in the lists actually obtained by the induction.
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{@{}clrrr@{}}
+\toprule
+index & link of the centre & short proofs & long proofs & total\\
+\midrule
+$0$&$C_4$&330&277&607\\
+$1$&$P_4$&9484&4548&14032\\
+$2$&$2P_2$&564&499&1063\\
+$3$&$P_3+P_1$&2085&1432&3517\\
+$5$&$C_5$&828&39&867\\
+\midrule
+&all five&13291&6795&20086\\
+\bottomrule
+\end{tabular}
+\medskip
+\caption{The continuations from eleven labels. The two forms of proof give the same conclusion for an entry.}\label{tab:prefix}
+\end{table}
+
+\subsection{The information on an unlabelled point}
+
+Let $A$ be the adjacency matrix of the true graph. Given an occurrence with $n$ labels, write the neighbours of an unlabelled point among these labels as a row $s$, identified with $\sum_{i\in s}2^i$. We keep a set $\mathcal D$ of rows with the following property.
+\begin{quote}
+The row of every unlabelled point belongs to $\mathcal D$.
+\end{quote}
+One bit in a natural number records membership of one row. We begin with all rows. Several different points may have the same row, and a member of $\mathcal D$ need not be the row of any point.
+
+For a proposed row $s\in\mathcal D$ we may distinguish whether or not a point with this row exists. If it does, add such a point at label $n$. The new set of permitted rows is contained in
+\[
+ \mathcal D\ \cup\ \{t+2^n:t\in\mathcal D\},
+\]
+since the only new decision is adjacency to this point. If it does not, delete $s$ from $\mathcal D$. These two cases prove the assertion for the original state once it is proved for both new states. Thus rows that meet a selected vertex can be tried in decreasing order. In the branch in which a row is chosen, previously excluded larger rows stay excluded. There is no need to order unlabelled points arbitrarily. If no remaining row meets a vertex, the vertex can be closed. If the sole permitted row is zero and there are unlabelled points, one can add a point with that row. This last case matters since the argument has made no assumption of connectivity.
+
+\emph{The link table.}
+Suppose $i$ has $d$ visible neighbours. Their induced graph is part of the link of $i$, and for each of those neighbours that is closed, no new vertex in the link can be joined to it. For each of the fifteen links of Table~\ref{tab:links}, take every ordered selection of $d$ vertices and check these conditions. The possible completions give the following information.
+\begin{enumerate}
+\item The possible final degrees of $i$, and lower and upper bounds on $3d_i-t_i$.
+\item If another neighbour of $i$ is added, all possible choices of its adjacencies to the $d$ visible neighbours.
+\item Whether a completed link is of the chosen first type, in which case the maximality of the sum of neighbouring degrees applies.
+\end{enumerate}
+The table may allow extra completions. It is checked against every ordered selection in every allowed link, so that no true completion can be lost. In particular the second test rules out whole sets of rows by restricting only their projections on the $d$ labels. The same test can be made with the proposed point as centre. See \lean{N16.Graph.LinkTable.sound} and \file{N16/Graph/Fan/Filter.lean}.
+
+\emph{Numerical restrictions on a partial graph.}
+Let $k=16-n$, let $d_i'$ be the visible degrees and let $l_i,h_i$ be lower and upper bounds for the final degrees of the visible vertices. We intersect the possible degrees with $[d_i',d_i'+k]$ and, for a closed vertex, with $\{d_i'\}$. If $h_i=d_i'$, the vertex can be closed. If $l_i=d_i'+k$, all future rows must meet it. Put $D=\sum_{i<n}d_i'$ and $M=\sum_{i<n}h_i$. Necessary conditions include
+\[
+ D\leq84,\qquad 72\leq M+6k,\qquad 72+D\leq 2M+k(k-1).
+\]
+Indeed at most $M-D$ new edges have one old endpoint, and at most $\binom k2$ have two new endpoints. A further test adds the bounds from the link table, since
+\[
+ \sum_i(3d_i-t_i)=6m-3T=168-3H\in\{165,168\}.
+\]
+For an unseen vertex $2d_i\leq3d_i-t_i\leq14$ by Table~\ref{tab:links}. If the first type is $C_5$, all degrees are at least five. When another vertex has completed the first type of link, the sum of the lower degree bounds of its neighbours cannot exceed the sum of the upper degree bounds at the neighbours of the centre. All these restrictions are consequences of statements already proved. Applying even a subset of them is sound.
+
+An attempted extension can also be excluded by an occurrence of a forbidden partial graph, by the absence of a possible link or by Theorem~\ref{thm:common}. Each time a row is deleted the proof verifies a reason why no unlabelled point can have that row. The use of Theorem~\ref{thm:common} is optional, which permits using different proofs in different parts of the search.
+
+\subsection{The last two points}
+
+Once fourteen labels are present we can test the remaining choices together. Let $s,t$ be two permitted rows and $e\in\{0,1\}$ the adjacency of the last two points. If the old graph has $m'$ edges and $T'$ triangles and $b(s)$ counts the old edges internal to $s$, then
+\begin{equation}\label{eq:last}
+\begin{aligned}
+ m&=m'+|s|+|t|+e,\\
+ T&=T'+b(s)+b(t)+e|s\cap t|.
+\end{aligned}
+\end{equation}
+The three new kinds of triangles contain the first new vertex alone, the second alone, or both. The new degrees are $|s|+e,|t|+e$, and the degree of an old vertex $i$ increases by $\mathbf1_{i\in s}+\mathbf1_{i\in t}$. These identities give necessary tests on the whole graph without constructing each of its relabellings.
+
+Suppose $N$ rows have been listed, containing all permitted rows. If $N=0$ there is no completion. For $N>0$ form two arrays of length $N(N+1)$. In the first repeat the list with period $N$. In the second repeat the list followed by a padding entry with period $N+1$. Every ordered pair of list positions occurs at a common place in the two arrays, by coprimality of $N,N+1$. This includes the equal pairs. Using $16$ bits per place one can compute many instances of \eqref{eq:last} at once. The correctness of the arithmetic includes the bounds which prevent a carry from one place to the next.
+
+For the choices left by the tests it remains to exhibit either an obstruction or a graph of the catalogue. Both checks are expressed as follows. In a $16$ by $16$ matrix prescribe some entries to be one and some to be zero. If $M$ marks the prescribed entries and $B$ the prescribed ones, a matrix $A'$ satisfies the prescription exactly when
+\[
+ M_{ij}A'_{ij}=B_{ij}\qquad\text{for all }i,j .
+\]
+For a partial graph these entries specify its induced graph and zero entries from its closed vertices to every outside vertex. For a graph of the catalogue they specify the entire graph. A permutation of rows and the same permutation of columns transfer the prescription to the actual labelling. The permutations are encoded by seven successive layers of disjoint interchanges. It suffices that every code used describes a permutation. There is no need to prove that a program finds a code for every permutation.
+
+One prescription after transport may verify many pairs of rows at once. The union of the verified sets of positions has to contain every position still required for both choices of $e$. The two arrays are justified in \file{N16/Graph/Tail/Product.lean}, the permutations in \file{N16/Graph/Tail/Network.lean}, and the validity of the two kinds of prescriptions in \file{Certificates/Graph/Tail/Library.lean}.
+
+\subsection{End of the induction}
+
+The assertion at a state is that every occurrence in a minimizing configuration satisfying the conditions on the centre gives a relabelling into the catalogue. An impossibility proves this assertion, as does a successful comparison at the last two vertices. The rules above prove it from the assertions at all children. A long proof may stop at a state and use a lemma for the rest. The two descriptions of the state must agree on the number of labels, the graph, the closed set, the matrix, the edge and triangle counts and the entire set of permitted rows. Checking these equalities prevents a lemma about fewer possibilities from being applied to more.
+
+For a list of partial graphs the assertion on an interval of indices $[a,b)$ concerns every entry there with eleven labels. One may append a proved entry, pass over entries checked to have fewer than eleven labels, or join $[a,b)$ and $[b,c)$. Starting with the empty interval, these rules give the assertion on each whole list. These are the rules of \file{N16/Graph/Fan/Census.lean}. In particular the totals of Table~\ref{tab:prefix} are not a substitute for checking coverage.
+
+The five proofs together give \lean{N16.Graph.Fan.census}. Theorem~\ref{thm:enum} follows by applying \lean{N16.Graph.Fan.enumeration} to this assertion. The conclusion in Lean is \lean{N16.Graph.Fan.covered}. The list contains $53\,790$ original entries and $635$ additional entries. Including additional graphs is useful when it is easier to exclude them by energy than by restrictions on the enumeration.
+
+\section{The energy bounds for the catalogue}\label{sec:catalogue}
+
+For a graph on all sixteen labels we know an interval for each of the $120$ products. A three-point estimate on every graph would require many polynomial inequalities in three variables. In most cases we can make do with polynomials of one variable by giving the coefficients of the two-point bound \eqref{eq:legendre} a dependence on the two labels.
+
+\subsection{The intervals from the common neighbours}
+
+Let $i,j$ have $k\geq1$ common neighbours, and let $v$ be the sum of the corresponding $k$ points. We have
+\[
+ 2k\theta\leq\ip{x_i+x_j}v,\qquad
+ |v|^2\leq k\bigl(1+(k-1)b_*\bigr).
+\]
+Cauchy--Schwarz gives
+\[
+ t_{ij}\geq l_k=\frac{2k\theta^2}{1+(k-1)b_*}-1 .
+\]
+This bound already helps for $k=1$, when it gives $t_{ij}\geq-0.82$. For $k=0$ we have instead the gap of Theorem~\ref{thm:pair}. We therefore use the intervals
+\begin{equation}\label{eq:zones}
+\begin{array}{c|cc}
+ & k=0 & k>0\\ \hline
+ \text{contact} &[1/2,b_*]&[\theta,b_*]\\
+ \text{noncontact} &[-1,-3/20]&[l_k,\theta].
+\end{array}
+\end{equation}
+The integer $k$ is read from the two rows of the adjacency matrix. In applying this argument on the boundary of a closed cell, all that is needed from a designated contact is $t_{ij}\geq\theta$ and from a designated noncontact $t_{ij}\leq\theta$. In particular the proof of the gap used only that every third point has product at most $\theta$ with one of the marked points. This is the reason for the weak inequality in \lean{N16.Zonal.Gap}.
+
+\subsection{A bound using five Legendre polynomials}
+
+Suppose the chords are restricted to intervals $J_{ij}\subset(0,\infty)$. For $l=1,\ldots,5$ choose a matrix $F_l$ with sixteen columns and put $Z_l=F_l^{\mathsf T}F_l$. Then
+\begin{equation}\label{eq:zonal}
+ E(x)\geq-\sum_{l=1}^5\tr Z_l+
+ \sum_{i<j}\min_{r\in J_{ij}}
+ \left(\frac1r-2\sum_{l=1}^5 (Z_l)_{ij}P_l(1-r^2/2)\right).
+\end{equation}
+Indeed, by \eqref{eq:legendre} applied to each row of $F_l$,
+\[
+ 0\leq\sum_{l=1}^5\tr Z_l+2\sum_{i<j}\sum_{l=1}^5(Z_l)_{ij}P_l(t_{ij}).
+\]
+Subtract the right side from $E(x)$ and bound each summand separately. For any one application of \eqref{eq:zonal} we may use the full intervals independently, even when some choices of distances are incompatible with one another.
+
+Here the numbers of rows of the five matrices are $9,3,4,3,2$. A certificate for a box consists of $336$ signed integers for the entries of the matrices in units of $2^{-15}$, together with lower bounds for the $120$ minima. We describe the verification of a lower bound. On a segment of a chord interval put
+\[
+ A(r)=1-2r\sum_{l=1}^5 (Z_l)_{ij}P_l(1-r^2/2) .
+\]
+It has degree at most $11$. If $b_j$ denotes the $j$-th Bernstein coefficient of degree $11$ on the segment and $B_j$ the corresponding basis polynomial, then
+\[
+ \frac{A(r)}r
+ =\sum_{j=0}^{11}
+ \frac{b_j(r)B_j(r)}{\sum_{k=0}^{11}b_k(r)B_k(r)}
+ \frac{b_j(A)}{b_j(r)} .
+\]
+All $b_j(r)$ are positive. Thus the quotient is bounded below by the least of the twelve ratios. This proves an inequality on a continuum by comparisons of rational numbers.
+
+\emph{Sharing the comparisons.}
+The intervals of \eqref{eq:zones}, with $1\leq k\leq6$, and the two parts of $[\theta,b_*]$ cut at $2/5$, give just eleven kinds of interval. The corresponding chord intervals are rounded outwards and divided into $32$ equal segments. The coefficients of $1,r,r^3,\ldots,r^{11}$ on these segments can be computed once. The $32\cdot12$ coefficient positions of an interval are then shared by all pairs having that interval.
+
+There is a small point about signs. The off-diagonal entries of $Z_l$ may be negative, so multiplying rounded lower bounds by them need not give lower bounds. Put $g_l=2^{30}(Z_l)_{ij}$ and $q_l=g_l+2^{34}$. The checker proves $0\leq q_l<2^{35}$. With $P_l$ evaluated at $1-r^2/2$, the polynomial $2^{30}A(r)$ can be written
+\[
+ \left(2^{30}+2^{40}r+2^{35}r\sum_{l=1}^5P_l\right)
+ +\sum_{l=1}^5q_l(4r-2rP_l)
+ -\left(2^{40}+4\sum_{l=1}^5q_l\right)r .
+\]
+For the first six polynomials one tabulates lower bounds on the coefficient ratios in units of $2^{-36}$. Their multipliers are now nonnegative. The last term divided by $r$ is subtracted exactly. These are the tables of \file{Certificates/Zonal/Table0.lean} through \file{Table10.lean}. A single integer comparison on a group of digits checks all the selected segments of one pair. This is the calculation of \lean{N16.Zonal.pair\_bound}.
+
+If the resulting lower bound for $E$ is too small, one chord interval can be divided and new matrices used on the two boxes. Since every split is checked with both children, the assertion at the root follows by induction from the assertions at the leaves. There are $264\,053$ leaf tests in this part of the proof. The theorems \lean{N16.Zonal.leaf\_sound} and \lean{N16.Zonal.Closed.sound} give the strict inequality $E>U_0$ on the required boxes.
+
+\subsection{The graphs that remain}
+
+The list of $53\,790$ original entries contains $25$ distinguished graphs. The file \file{Certificates/Graph/Route.lean} verifies that their keys are different, that they occur in the list and that for each one a specified permutation gives the numbering used by its cell. There are $53\,765$ other original entries. The bounds of \eqref{eq:zonal} exclude all these and the $635$ additional entries, using \eqref{eq:zones} at a minimum. This is \lean{unlisted\_bounds} and \lean{additional\_bounds} in \file{Certificates/Zonal/Conclusions.lean}.
+
+\emph{The covers by cells.}
+For a graph use the closed cell with intervals $[\theta,19/25]$ on contacts and $[-1,\theta]$ on noncontacts. Theorem~\ref{thm:pair} puts a minimizer with the given graph in the cell. The covers used for these cells are binary trees. An internal vertex cuts one interval at a rational number $s$. Its two children have the corresponding upper endpoint replaced by $s$ and lower endpoint replaced by $s$, respectively. At a leaf one checks that after a specified permutation each of the $120$ intervals lies in the corresponding interval of a specified box. The two maps of the labels supplied for the permutation must be inverses. Thus every configuration in the initial cell belongs after relabelling to one of the terminal boxes. A box can be used at many leaves. The proof of this assertion is \lean{N16.Cover.check\_sound}.
+
+One of the $25$ graphs is the graph of $\Xs$. We consider the others first. For the graph called \lean{g012} a single three-point estimate suffices on the tighter intervals of \eqref{eq:zones}. For the other $23$ graphs the covers use $50$ boxes excluded by three-point estimates and ten boxes excluded by \eqref{eq:zonal}. In the latter boxes one also intersects the product intervals with the bounds of the cover. The ten boxes come from the five graphs \lean{g002}, \lean{g004}, \lean{g005}, \lean{g007} and \lean{g011}. In all, there are $51$ three-point inequalities for these alternatives. The proof of \lean{N16.Typed.named\_bound} combines them with the ten remaining estimates. Each gives a contradiction to $E(x)\leq U_0$ for a minimizer in the box.
+
+\emph{The cell of the candidate.}
+In Table~\ref{tab:box} the last four rows are strictly above $\theta$ and the others strictly below $\theta$. Thus their $12+12+12+6=42$ pairs are the contacts of $\Xs$. The first $24$ join the two orbits, the last $18$ lie within the larger orbit. The tetrahedron vertices therefore have degree six and all other points degree five. In the numbering of Table~\ref{tab:shape} let $K^+$ be the closed cell of this graph. The cover of $K^+$ has as possible conclusions $K$ and $96$ other boxes.
+
+The first cut, at $t_{0,8}=-0.7449$, puts the part below the cut in \lean{outer054}. On the other part one cuts $t_{0,11}$ at the same value and then $t_{8,11}$. The parts below these cuts use the same exclusion after two different permutations.
+
+For each of the $96$ other boxes a three-point bound gives $E>U_0$ without assuming equilibrium. The statements are \lean{N16.Cover.candidate\_split} and \lean{N16.Typed.outer\_bound}.
+
+\begin{proof}[Proof of Theorem~\ref{thm:global}]
+Let $x$ be a global minimizer. By Theorem~\ref{thm:enum} it has a numbering in the catalogue. The exclusions just proved leave only the cell $K^+$. The cover of that cell and the $96$ further exclusions give a permutation $\sigma$ such that $y=(x_{\sigma(i)})_i$ lies in $K$. Since $E(y)=E(x)$, inequality \eqref{eq:inner} is the assertion of the theorem.
+\end{proof}
+
+This proves Theorem~\ref{thm:main}. For $x\in K^+$ with $E(x)\leq E(\Xs)$ the cover alone gives membership in $K$ after relabelling. By Theorem~\ref{thm:local}, $x$ is congruent to $\Xs$. This gives the separate result \lean{Thomson16.thomson\_16\_candidate}.
+
+\section{The proof in Lean}\label{sec:lean}
+
+The methods of the local comparison and of the circular kernels follow the proofs for smaller numbers of points \cite{T13,T14}. The use of equilibrium in the global argument changes the statement that connects the two parts of the proof. It is enough to place every \emph{global minimizer} in the neighbourhood of Section~\ref{sec:two}. In particular we need neither a description of a general sublevel of the energy nor a proof that every graph in the catalogue occurs.
+
+The Lean files for the comparison at a critical point are in the folder \file{Analytic/} under \file{LeanCode/N16/}, and those for the two forms in \file{Local/}. The estimates at a point with small tangential force are in \file{LeanCode/N16/Precision/}. The theorem \lean{N16.Precision.solution} takes as its hypothesis the assertion that every global minimizer belongs to $\cN$ after relabelling. The theorem \lean{N16.Symmetry.group} then identifies the symmetry group of the particular representative.
+
+The files for separation, crossings and counts in \file{LeanCode/N16/} give the hypotheses on a minimizing graph, including the use of \eqref{eq:stationary}. The theorem \lean{N16.Minimum.aggregate} of \file{Certificates/Reduction.lean} gives Table~\ref{tab:counts}. The file \file{Certificates/Fan/Assembly/All.lean} joins the five lists of continuations. Their conclusion is used by \lean{N16.penalty\_of\_enumeration} in \file{Certificates/Localization.lean}. This is Theorem~\ref{thm:global} with the catalogue assertion as hypothesis. The implication from that theorem to membership in $\cN$ is \lean{N16.localization\_of\_penalty}. The public theorem applies \lean{Thomson16.thomson\_16\_of\_census} to the proved \lean{N16.Graph.Fan.census}.
+
+The certificates consist of integers, lists of cases and instructions for checking them. The general theorems about the checks are proved separately. The kernel evaluates the checks on the particular data and those theorems give the required statements over the reals and over finite graphs. The programs that find the data have no part in this deduction. In particular the separate computer-assisted proof in \file{Certificates/Reference/} is not a premise of the Lean proof. The theorem \lean{Thomson16.thomson\_16\_points} depends only on the three standard axioms \lean{propext}, \lean{Classical.choice} and \lean{Quot.sound}.
+
+\begin{thebibliography}{9}
+\bibitem{T13} \emph{The Thomson problem for thirteen points: the arguments of the proof}, note in the repository \url{https://github.com/lukasliehr/Thomson-13-Points}, December 2026.
+\bibitem{T14} \emph{The Thomson problem for 14 points: the analytic arguments of the proof in Lean}, note in the repository \url{https://github.com/lukasliehr/Thomson-14-Points}, November 2026.
+\end{thebibliography}
+
+\end{document}

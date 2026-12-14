@@ -1,9 +1,0 @@
-20 patterns to do, 0 done before
-1/20 8.00000011.605c35048809c64 b +0.06260 safe -9.00000 Barrier:fail rounds 3 3881.3 s
-2/20 8.00000111.18242261c1ceb870 b +0.09019 safe +0.08328 Barrier:above rounds 5 7515.6 s
-3/20 8.00000111.82a1686440cebc63 b +0.05742 safe -9.00000 Barrier:fail rounds 8 10797.2 s
-4/20 8.00000011.64d8414282c1af72 b +0.00465 safe -9.00000 Barrier:fail rounds 7 13333.9 s
-5/20 8.00000011.80c5ac744809c68 b +0.02628 safe +0.02134 Barrier:above rounds 8 13501.8 s
-6/20 8.00000001.e1d9ba7c688907c b -0.00104 safe -9.00000 Barrier:low rounds 6 11229.6 s
-/home/lukas/N16/env/py/lib/python3.12/multiprocessing/resource_tracker.py:279: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown
-  warnings.warn('resource_tracker: There appear to be %d '

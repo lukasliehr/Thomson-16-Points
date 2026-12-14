@@ -1,1 +1,0 @@
-15 of 15 random certificates (extreme shapes): the second exact implementation and check16.py give equal rational numbers

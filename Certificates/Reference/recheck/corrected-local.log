@@ -1,0 +1,7 @@
+PASS  E(P) < 92.911655302545, separation > 0.82, tangent gradient norm < 7e-16
+PASS  48 positive pivots, Hessian on the slice > 8/25 at zero, > 1/5 throughout radius 1e-5
+PASS  N+ penalty, B > 92.91165530254478, all 120 centres within 1e-12
+PASS  off-diagonal Gram distance < 8.600011e-6, sufficient for the chart
+PASS  degree-six axis set, distinct absolute coordinates, clearance > 0.1
+PASS  tangent gradient norm < 7e-100 and energy strictly within one last decimal unit above
+92.9116553025449436907236919239510421984524640414325946546451505413607622247605539241183186053785437646

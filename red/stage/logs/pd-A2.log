@@ -1,6 +1,0 @@
-cell: sizes [1, 1, 1, 1, 1, 11], 26 triple types, 1196 unknowns
-   {"round": 0, "rows": 17617, "why": "gap", "val": 0.1526823, "val_after": -90.1600429, "worst": -32.9726211, "nadd": 2586, "steps": 80, "solve_s": 9.2, "check_s": 0.2}
-   {"round": 1, "rows": 18225, "why": "maxit", "val": 0.1103317, "val_after": -335771388.8456702, "worst": -123190477.4542908, "nadd": 608, "steps": 150, "solve_s": 18.0, "check_s": 0.2}
-   {"round": 2, "rows": 18250, "why": "maxit", "val": -0.170979, "val_after": -0.1900478, "worst": -0.0012108, "nadd": 25, "steps": 150, "solve_s": 18.6, "check_s": 0.2}
-   {"round": 3, "rows": 19079, "why": "gap", "val": 0.1216786, "val_after": 0.0629127, "worst": -0.0027528, "nadd": 829, "steps": 43, "solve_s": 5.0, "check_s": 0.2}
-RESULT 5.00011.2ce2ce K=6: Barrier:gap, value - E* = +0.062913, safe +0.052973, 4 rounds, 423 Newton steps, 19079 rows, 52 s

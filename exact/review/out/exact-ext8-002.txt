@@ -1,2 +1,0 @@
-    100 of 130 triple types [0 s]
-ext8-002.cert.json: B of the second implementation = 92.954906798733219 (1 s); check16.py: 92.954906798733219; equal as rational numbers: {'bound': True, 'triple_sum': True, 'root_sum': True, 'zonal_sum': True, 'minor_sum': True, 'triple_l1': True}  ok

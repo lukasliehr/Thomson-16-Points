@@ -1,0 +1,17 @@
+Exact interpolation tables built for 11 chord domains at degree 12.
+fast 37398 records 37398 leaves
+additional 14737 records 14737 leaves
+additional-trees 69 records 569 leaves
+additional-end 1 records 211 leaves
+second 1506 records 37057 leaves
+third 46 records 43588 leaves
+fourth 8 records 37437 leaves
+slabs 8 records 39220 leaves
+g004 1 records 22713 leaves
+g007 1 records 30488 leaves
+PASS  all expected records consumed once, with complete splits.
+PASS  263418 rational inequalities, smallest floor in units of 1e-12 92911664565527 at record 257438
+
+real	5m21.374s
+user	3m33.976s
+sys	0m1.030s

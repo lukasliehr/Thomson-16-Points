@@ -1,0 +1,8 @@
+Matched first deep leaf by Python integers
+Rejected missing final byte
+Rejected all harmonic factors zero
+Rejected empty left child
+Rejected pair number out of range
+Rejected tree with omitted children
+Rejected an unassigned graph identifier
+PASS  rejection tests

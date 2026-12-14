@@ -1,7 +1,0 @@
-Sun Nov 29 10:22:43 PM CET 2026 waiting for thinT30 (pid 2415738)
-Sun Nov 29 10:41:27 PM CET 2026 waiter replaced by one with a cap of 30 GB (the sum of the caps of all jobs has to stay below 115 GB)
-Sun Nov 29 10:41:27 PM CET 2026 waiting for thinT30 (pid 2415738)
-Mon Nov 30 01:38:14 AM CET 2026 waiter replaced by one with a cap of 64 GB, 32 threads, 4 threads for solves of 4.5 GB and more (the 13-point check has ended; caps: P30b 8 + T25 28 + T30 64 = 100 GB)
-Mon Nov 30 01:38:14 AM CET 2026 waiting for thinT30 (pid 2415738)
-Mon Nov 30 02:02:44 AM CET 2026 thinT30 has finished; running: env ENUM16_SOLDIR=/home/lukas/Extrapolation/N16/sol run/enum16-side/scan2.sh T30 3/10 32 13 7:1.0,8:0.07,9:0.5 --tau-lo -0.04 --tau-hi -0.02 --mem-gb 64 --big-threads 4 --big-gb 4.5
-started thinT30 pid 2456126

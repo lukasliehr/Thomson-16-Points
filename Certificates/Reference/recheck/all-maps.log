@@ -1,0 +1,35 @@
+/tmp/tmp.mSJuO32oqY/plantri -pc4m4e36:42 -v 16 
+ With 36 edges and 22 faces: 2236356
+ With 37 edges and 23 faces: 3759517
+ With 38 edges and 24 faces: 4001144
+ With 39 edges and 25 faces: 2723770
+ With 40 edges and 26 faces: 1160780
+ With 41 edges and 27 faces: 281155
+ With 42 edges and 28 faces: 30926
+14193648 polytopes written to stdout; cpu=8.75 sec
+generated 14193648, max degree <=6 4542866, count conditions 1534046
+H=0 m=36 232111
+H=0 m=37 483322
+H=0 m=38 431756
+H=0 m=39 260846
+H=0 m=40 48537
+H=0 m=41 3785
+H=0 m=42 142
+H=1 m=36 0
+H=1 m=37 7436
+H=1 m=38 54804
+H=1 m=39 10798
+H=1 m=40 509
+H=1 m=41 0
+H=1 m=42 0
+slice 0 255674 whole 14056 patterns 241618 missing 0
+slice 255674 511348 whole 9357 patterns 246317 missing 0
+slice 511348 767023 whole 10681 patterns 244994 missing 0
+slice 767023 1022697 whole 7835 patterns 247839 missing 0
+slice 1022697 1278371 whole 5308 patterns 250366 missing 0
+slice 1278371 1534046 whole 6553 patterns 249122 missing 0
+PASS  53790 full graphs matched exactly once. Every other row has a checked forbidden injection.
+
+real	0m24.358s
+user	0m58.478s
+sys	0m0.705s

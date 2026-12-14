@@ -1,1 +1,0 @@
-wrong class sizes: 265 files accepted (bound computed), 2611 refused; bounds above the true minimum: 0; smallest (true minimum - bound) = 8.273e-01 (certificate of [2, 4] read with the sizes [3, 3], B = 9.157991871)  ok

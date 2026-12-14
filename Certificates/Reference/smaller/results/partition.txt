@@ -1,0 +1,5 @@
+PASS  direct census premises 5601 historical and 531 other local files
+PASS  discarded by vertex and face bounds 14415 left 53790
+By (contacts,pentagons) [((36, 0), 6493), ((37, 0), 12989), ((37, 1), 480), ((38, 0), 14924), ((38, 1), 2612), ((39, 0), 10725), ((39, 1), 847), ((40, 0), 3881), ((40, 1), 97), ((41, 0), 678), ((42, 0), 64)]
+PASS  explicit relabelings for candidate and 24 alternative graphs
+Other graphs for the zonal verifier 53765

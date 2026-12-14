@@ -1,9 +1,0 @@
-mult: 7 of 36 random certificates with classes of several points: expansion gives exactly the same numbers
-npairs: 0 of 36 random certificates with classes of several points: expansion gives exactly the same numbers
-ntriples: 0 of 36 random certificates with classes of several points: expansion gives exactly the same numbers
-one-root-only: 36 of 36 random certificates with classes of several points: expansion gives exactly the same numbers
-zonal-trace: 1 of 36 random certificates with classes of several points: expansion gives exactly the same numbers
-root-diag: 17 of 36 random certificates with classes of several points: expansion gives exactly the same numbers
-zonal-factor: 36 of 36 random certificates with classes of several points: expansion gives exactly the same numbers
-rooted-factor: 36 of 36 random certificates with classes of several points: expansion gives exactly the same numbers
-rho-factor: 36 of 36 random certificates with classes of several points: expansion gives exactly the same numbers

@@ -1,5 +1,0 @@
-228 states, 228 patterns; distinct patches by size: {5: 20, 6: 60, 7: 187}; with a solve of degree 8 on record: 24 (excluded: 0); to solve: {5: 9, 6: 47, 7: 187}
-Sun Nov 29 08:27:19 PM CET 2026 243 patches to solve with degree 8 at theta 3/10, 10 at a time
-Sun Nov 29 09:05:57 PM CET 2026 done
-/home/lukas/N16/env/py/lib/python3.12/multiprocessing/resource_tracker.py:279: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown
-  warnings.warn('resource_tracker: There appear to be %d '

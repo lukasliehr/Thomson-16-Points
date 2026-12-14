@@ -1,4 +1,0 @@
-ext8-002.cert.json: 46 pair types x 257 points: violations of K - eps <= f: 0; least f - K + eps = +5.869e-09; least f - K = +5.869e-09  ok
-box-star-d060-D6-c0150.cert.json.gz: 120 pair types x 257 points: violations of K - eps <= f: 0; least f - K + eps = +5.884e-15; least f - K = +5.329e-15  ok
-onion-th3_10-k1-p0_1-hi.cert.json.gz: 120 pair types x 257 points: violations of K - eps <= f: 0; least f - K + eps = +7.288e-10; least f - K = -9.113e-09  ok
-g001-q_2_5_10_8_u.cert.json.gz: 120 pair types x 257 points: violations of K - eps <= f: 0; least f - K + eps = +1.497e-09; least f - K = -3.920e-08  ok

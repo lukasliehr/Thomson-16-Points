@@ -1,4 +1,0 @@
-certs/box-star-d060-D6-c0150.cert.json.gz: c = 3/200; configuration with the Gram matrix tau (largest error 5.0e-13): in the cell: True (least distance to an end of an interval 0.0600)
-   value of E - c sum (t - tau)^2 there   92.91165530254494369072369193550
-   certified bound B                       92.91165530254484556607040143023
-   value - B = +9.812465e-14   ok: B does not exceed the value

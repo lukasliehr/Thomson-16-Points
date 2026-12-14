@@ -1,2 +1,0 @@
-g023-whole: model 51000 equations, 4796 PSD blocks, 374688 PSD scalars; status loaded; float bound 92.922357766445; max |residual| 2.134e-08
-written ../top30/cert/g023-whole.cert.json.gz: 708608 integers, 5447587 bytes; build+solve 38.2 s, refine 0.3 s, write 1.1 s, peak 687 MB

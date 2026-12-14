@@ -1,1 +1,0 @@
-perturbed tight certificates: 3000 trials, 0 with a bound at or above the true minimum; smallest (true minimum - bound) = 2.887e-15 (N = 3, classes [3], shares -1177/2^60, factor +0/2^60)  ok

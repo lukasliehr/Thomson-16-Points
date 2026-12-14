@@ -1,2 +1,0 @@
-2026-12-03 02:03:15 level 11: the memory guard has ended the master (event 1); the cap is lowered by 24 GB and the level starts again
-2026-12-03 02:04:15 level 11 could not be started (settings in levels.conf missing, or too little memory free: see campaign.log); trying again every ten minutes

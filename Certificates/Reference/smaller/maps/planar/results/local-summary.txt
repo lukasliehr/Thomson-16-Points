@@ -1,0 +1,2 @@
+500 531 161.6
+PASS  531 exact exclusions, 106059138 bytes, minimum bound floor 18582338131679297/200000000000000, 168.5 s

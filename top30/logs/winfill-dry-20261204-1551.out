@@ -1,4 +1,0 @@
-level 11: 6045 requests of degree 4 queued, falling by 18.4 a minute: about 5.5 h left; the account holds 59 GiB
-would start: wchain.sh 104 4 +0 +127 onion-th3_10-torn0-p0_7-q1_6-r0.03
-would start: wchain.sh 104 4 +0 +127 onion-th3_10-torn0-p0_7-q5_15-r0.03
-nothing was started; run "python3 winfill.py go" to start these chains

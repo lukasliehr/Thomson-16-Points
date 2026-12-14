@@ -1,0 +1,8 @@
+PASS  degree 0 tests 1 unique witnesses 1
+PASS  degree 1 tests 1 unique witnesses 1
+PASS  degree 2 tests 2 unique witnesses 2
+PASS  degree 8 tests 256 unique witnesses 3
+
+real	0m0.148s
+user	0m0.131s
+sys	0m0.016s

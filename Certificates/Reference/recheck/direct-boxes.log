@@ -1,0 +1,30 @@
+graph cells automorphisms distinct_images search_nodes forced_reductions
+candidate 97 24 1424 25 1422
+g001 11 1 11 1 10
+g002 9 1 9 1 8
+g003 3 6 7 1 6
+g004 5 16 37 123 202
+g005 5 2 9 1 8
+g006 1 2 1 1 0
+g007 5 4 10 1 9
+g008 1 1 1 1 0
+g009 1 2 1 1 0
+g010 1 1 1 1 0
+g011 6 2 9 1 8
+g013 1 1 1 1 0
+g014 1 1 1 1 0
+g015 1 1 1 1 0
+g016 1 2 1 1 0
+g017 1 2 1 1 0
+g018 1 1 1 1 0
+g019 1 2 1 1 0
+g020 1 2 1 1 0
+g021 1 1 1 1 0
+g022 1 2 1 1 0
+g023 1 1 1 1 0
+g024 1 1 1 1 0
+PASS  direct covers of candidate and 23 alternative graphs. The g012 test uses a whole graph bound.
+
+real	0m4.077s
+user	0m1.580s
+sys	0m0.039s

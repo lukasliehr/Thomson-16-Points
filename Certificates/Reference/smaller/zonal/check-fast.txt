@@ -1,0 +1,2 @@
+fast.gz cumulative 37398 lowest bound, rounded down in units of 1e-12 92911682364141
+PASS  zonal exclusions 37398 remaining 1560

@@ -1,18 +1,35 @@
-# The large data is not in git: GitHub release n16-data-2026-12-05 of this repository (bash setup/restore-data.sh).
-# Data made after the snapshot of 5 Dec 2026 belongs in a new release, not in git.
-/sol/
-/cert/theta-*/
-/top30/cert/
-/top30/sol/
-/.data-download/
-/ship/
-# copies that run/enum16-side/audit-level.sh makes of the server's files
-/review-enum/data/solves.jsonl
-/review-enum/data/T30/
-/review-enum/data/run.log
-/review-enum/data/campaign.log
-/review-enum/data/levels.conf
-# made while programs run
+# Lean and Lake
+.lake/
+*.olean
+*.ilean
+*.trace
+# Earlier working tree, research archives and local logs
+.research/
+*.part
 __pycache__/
-*.pyc
-*.pid
+.DS_Store
+/BuildLogs/
+/scripts/graph/run/*.log
+/scripts/graph/tail/*.log
+# Reconstructed by Certificates/unpack.py
+/Certificates/Zonal/Cases/B*.lean
+/Certificates/Zonal/Groups/*.lean
+/Certificates/Typed/Data/*.lean
+/Certificates/Cones/Data/*.lean
+/Certificates/Inner/Data.lean
+/Certificates/Patches/Data/*.lean
+/Certificates/Graph/Prefix*/**/Slice*.lean
+/Certificates/Estimates/*/Box*.lean
+/Certificates/Separation/Degree3/T*.lean
+/Certificates/Fan/Short/*.lean
+/Certificates/Fan/Long/*.lean
+/tmp/
+/Challenge.lean
+# Document builds
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+*.toc

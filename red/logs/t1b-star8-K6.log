@@ -1,7 +1,0 @@
-cell: sizes [1, 1, 1, 1, 1, 1, 1, 1, 8], 93 triple types, 37 pair types, 2833 unknowns
-   {"round": 0, "rows": 46550, "nvar": 2833, "status": "NumericalError", "iters": 38, "b": -0.030927883492225305, "safe": -0.2253897483635825, "worst": -0.0012624573783915657, "nadd": 8522, "build_s": 0.5, "solve_s": 111.8, "check_s": 0.3}
-   {"round": 1, "rows": 55072, "nvar": 2833, "status": "NumericalError", "iters": 37, "b": -0.05881200212593285, "safe": -0.14401777603458754, "worst": -0.0018257833180341074, "nadd": 4038, "build_s": 0.6, "solve_s": 144.1, "check_s": 0.3}
-   {"round": 2, "rows": 59110, "nvar": 2833, "status": "NumericalError", "iters": 37, "b": -0.06858668024931092, "safe": -0.10204452997344049, "worst": -0.0002326738049524758, "nadd": 918, "build_s": 0.6, "solve_s": 156.4, "check_s": 0.3}
-   {"round": 3, "rows": 60028, "nvar": 2833, "status": "NumericalError", "iters": 33, "b": -0.058018632078884025, "safe": -0.09532757976921857, "worst": -0.0002737603050367854, "nadd": 519, "build_s": 0.6, "solve_s": 138.7, "check_s": 0.3}
-   {"round": 4, "rows": 60547, "nvar": 2833, "status": "NumericalError", "iters": 31, "b": -0.054711172673890474, "safe": -0.07069865699148181, "worst": -6.141743645089737e-05, "nadd": 440, "build_s": 0.7, "solve_s": 133.9, "check_s": 0.3}
-   {"round": 5, "rows": 60987, "nvar": 2833, "status": "NumericalError", "iters": 33, "b": -0.05987948953031719, "safe": -0.07408050410710132, "worst": -0.00010833439121350332, "nadd": 343, "build_s": 0.7, "solve_s": 136.1, "check_s": 0.3}

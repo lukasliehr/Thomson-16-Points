@@ -1,7 +1,0 @@
-{"k2": "3.000.1ab", "kind": "ext", "st": "A", "how": "solve", "by": null, "nstates": 1}
-{"k2": "3.000.123", "kind": "ext", "st": "A", "how": "solve", "by": null, "nstates": 1}
-{"k2": "3.001.1ab", "kind": "close", "st": "A", "how": "solve", "by": null, "nstates": 1}
-{"k2": "3.001.123", "kind": "close", "st": "A", "how": "solve", "by": null, "nstates": 1}
-{"k2": "3.011.1ab", "kind": "close", "st": "A", "how": "solve", "by": null, "nstates": 1}
-{"k2": "3.011.aa", "kind": "close", "st": "X", "how": "cover", "by": "2.01.9", "nstates": 1}
-{"k2": "3.111.1ab", "kind": "close", "st": "X", "how": "solve", "by": null, "nstates": 1}

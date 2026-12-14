@@ -1,0 +1,4 @@
+PASS  32 tangent Cholesky pivots, slice lower bound 8/25
+PASS  120 penalty coefficients and centers, alignment radius
+PASS  540-bit ball calculation. The minimum lies above the following truncation by less than 10^-100.
+92.9116553025449436907236919239510421984524640414325946546451505413607622247605539241183186053785437646

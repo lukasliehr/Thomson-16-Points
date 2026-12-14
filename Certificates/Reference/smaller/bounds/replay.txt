@@ -1,0 +1,130 @@
+  radial checks S 9
+  radial checks D 9
+  radial checks X 24
+  radial checks Y 24
+Raw 92.91300113372287
+SSD scale 46 magnitude 0.5707449403786029
+SSD nodes 93 loss 0
+SXX scale 46 magnitude 4.862839747167783
+SXX nodes 2701 loss 0
+DXX scale 46 magnitude 5.075973431225819
+DXX nodes 657 loss 0
+XXY scale 46 magnitude 31.924363744504603
+XXY nodes 3689 loss 0
+YYY scale 46 magnitude 75.38281440963478
+YYY nodes 4899 loss 0
+Verified 92.91300113372287
+PASS crossing four-cliques excluded at stationarity, margin in 1e-9 1345830
+Checking m36.json
+0 scale 46 magnitude 456.3273734279922
+  subdivisions 2603 per-triple loss 0
+1 scale 46 magnitude 0.2398775585375006
+  subdivisions 1995 per-triple loss 0
+2 scale 46 magnitude 83.25219857057824
+  subdivisions 4531 per-triple loss 0
+3 scale 46 magnitude 0.022770334500663125
+  subdivisions 171 per-triple loss 0
+verified lower bound 92.91506943205971 linear coefficients [1030416060017/70368744177664, 0, 0, -36064562100595/70368744177664]
+PASS m >= 36 margin (units of 1e-9) 3414129
+Checking h1.json
+0 scale 46 magnitude 361.28728531747896
+  subdivisions 6727 per-triple loss 0
+1 scale 46 magnitude 0.04968508778721059
+  subdivisions 1303 per-triple loss 0
+2 scale 46 magnitude 10.116517669898968
+  subdivisions 1411 per-triple loss 0
+3 scale 46 magnitude 0.07277445990042963
+  subdivisions 105 per-triple loss 0
+verified lower bound 92.91861517480119 linear coefficients [9090916129059/140737488355328, -9090916129059/281474976710656, 0, -245454735484593/140737488355328]
+PASS T - 2m + 56 <= 1 margin (units of 1e-9) 6959871
+Checking n4.json
+0 scale 46 magnitude 683.8282267561228
+  subdivisions 23325 per-triple loss 0
+1 scale 46 magnitude 0.1467169333742362
+  subdivisions 1821 per-triple loss 0
+2 scale 46 magnitude 8.61661739434797
+  subdivisions 16763 per-triple loss 0
+3 scale 46 magnitude 0.025408944117174315
+  subdivisions 613 per-triple loss 0
+verified lower bound 92.91188490963857 linear coefficients [7211223357825/140737488355328, 0, -1442244671565/281474976710656, -165858137229975/140737488355328]
+PASS n4 <= 9 margin (units of 1e-9) 229606
+Checking m37h.json
+0 scale 46 magnitude 107.2821421310229
+  subdivisions 5653 per-triple loss 0
+1 scale 46 magnitude 0.056848160537015247
+  subdivisions 641 per-triple loss 0
+2 scale 46 magnitude 26.901539703681408
+  subdivisions 999 per-triple loss 0
+3 scale 46 magnitude 0.07073947080553467
+  subdivisions 245 per-triple loss 0
+verified lower bound 92.91478965214546 linear coefficients [6968644484741/140737488355328, -5259567143107/281474976710656, 0, -412329761468533/281474976710656]
+PASS if H == 1 then m >= 37 margin (units of 1e-9) 3134349
+Checking m43h.json
+0 scale 46 magnitude 20.366419535796254
+  subdivisions 5873 per-triple loss 0
+1 scale 46 magnitude 0.26338959539769746
+  subdivisions 4467 per-triple loss 0
+2 scale 46 magnitude 40.02858193540226
+  subdivisions 1233 per-triple loss 0
+3 scale 46 magnitude 0.040851954892147546
+  subdivisions 303 per-triple loss 0
+verified lower bound 92.91230627490046 linear coefficients [7221110210425/140737488355328, -8162463963983/281474976710656, 0, -366096387705961/281474976710656]
+PASS if H == 1 then m <= 43 margin (units of 1e-9) 650971
+Checking n4h.json
+0 scale 46 magnitude 455.6029140298918
+  subdivisions 3323 per-triple loss 0
+1 scale 46 magnitude 0.0776334926397908
+  subdivisions 815 per-triple loss 0
+2 scale 46 magnitude 39.62360492596321
+  subdivisions 1543 per-triple loss 0
+3 scale 46 magnitude 0.04394362381232497
+  subdivisions 491 per-triple loss 0
+verified lower bound 92.91227795358824 linear coefficients [1133316657357/17592186044416, -3369732790951/281474976710656, -1139360093581/281474976710656, -112131871279879/70368744177664]
+PASS if H == 1 then n4 <= 8 margin (units of 1e-9) 622650
+Checking quadrilaterals.json
+radial checks 0 5
+radial checks 1 6
+0 scale 46 magnitude 146.25409292034848
+  subdivisions 3957 per-triple loss 0
+1 scale 46 magnitude 0.16809842453344004
+  subdivisions 1145 per-triple loss 0
+2 scale 46 magnitude 7.452384903731712
+  subdivisions 3465 per-triple loss 0
+3 scale 46 magnitude 0.01148741535531883
+  subdivisions 229 per-triple loss 0
+verified lower bound 92.91214460063752 linear coefficients [28018486014021/281474976710656, 301584766591/70368744177664, -3307818171113/281474976710656, -299636080267677/140737488355328]
+Checking pentagon-a.json
+radial checks 0 6
+radial checks 1 6
+0 scale 46 magnitude 69.74976743792861
+  subdivisions 1481 per-triple loss 0
+1 scale 46 magnitude 0.06383491708452027
+  subdivisions 1727 per-triple loss 0
+2 scale 46 magnitude 46.390112892233844
+  subdivisions 1671 per-triple loss 0
+3 scale 46 magnitude 0.056572902649790535
+  subdivisions 315 per-triple loss 0
+verified lower bound 92.91224508494322 linear coefficients [9160944563375/140737488355328, -6151583890055/281474976710656, -124015863719/70368744177664, -493069110460693/281474976710656]
+Checking pentagon-b.json
+radial checks 0 5
+radial checks 1 5
+0 scale 46 magnitude 131.95548682931502
+  subdivisions 2339 per-triple loss 0
+1 scale 46 magnitude 0.057451972915487204
+  subdivisions 569 per-triple loss 0
+2 scale 46 magnitude 9.997554843494171
+  subdivisions 1775 per-triple loss 0
+3 scale 46 magnitude 0.056491710401260775
+  subdivisions 195 per-triple loss 0
+verified lower bound 92.91304507126117 linear coefficients [4174598506697/35184372088832, -6953109997461/281474976710656, -2151119332239/281474976710656, -806978588318577/281474976710656]
+PASS H=0, m=36 => n4 <= 9
+PASS H=0, m=37 => n4 <= 8
+PASS H=0, m=38 => n4 <= 7
+PASS H=0, m=39 => n4 <= 7
+PASS H=0, m=40 => n4 <= 6
+PASS H=0, m=41 => n4 <= 5
+PASS H=0, m=42 => n4 <= 4
+PASS H=1, m=37 => n4 <= 6
+PASS H=1, m=38 => n4 <= 6
+PASS H=1, m=39 => n4 <= 5
+PASS H=1, m=40 => n4 <= 4

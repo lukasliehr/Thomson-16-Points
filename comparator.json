@@ -1,0 +1,28 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Showcase_WithProofs",
+  "theorem_names": [
+    "Thomson16.thomson_16_points"
+  ],
+  "definition_names": [
+    "Thomson16.Point",
+    "Thomson16.IsConfiguration",
+    "Thomson16.E",
+    "Thomson16.Congruent",
+    "Thomson16.IsUniqueMinimizer",
+    "Thomson16.X",
+    "Thomson16.signs",
+    "Thomson16.HasTetrahedralGroup",
+    "Thomson16.a₀",
+    "Thomson16.b₀",
+    "Thomson16.c₀",
+    "Thomson16.E₀",
+    "Thomson16.Solution"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

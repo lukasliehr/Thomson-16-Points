@@ -1,0 +1,304 @@
+module
+public import N16.Graph.Layer
+public import Certificates.Patches.Proofs.Tail0554
+public import Certificates.Patches.Proofs.Tail0555
+public import Certificates.Patches.Proofs.Later5580
+public import Certificates.Patches.Proofs.Later5581
+public import Certificates.Patches.Proofs.Later5582
+public import Certificates.Patches.Proofs.Later5583
+public import Certificates.Patches.Proofs.Tail0556
+public import Certificates.Patches.Proofs.Tail0557
+public import Certificates.Patches.Proofs.Tail0558
+public import Certificates.Patches.Proofs.Later5584
+public import Certificates.Patches.Proofs.Tail0559
+public import Certificates.Patches.Proofs.Tail0560
+public import Certificates.Patches.Proofs.Later5585
+public import Certificates.Patches.Proofs.Later5586
+public import Certificates.Patches.Proofs.Later5587
+public import Certificates.Patches.Proofs.Tail0561
+public import Certificates.Patches.Proofs.Later5588
+public import Certificates.Patches.Proofs.Later5589
+public import Certificates.Patches.Proofs.Later5590
+public import Certificates.Patches.Proofs.Later5591
+public import Certificates.Patches.Proofs.Later5592
+public import Certificates.Patches.Proofs.Later5593
+public import Certificates.Patches.Proofs.Tail0562
+public import Certificates.Patches.Proofs.Later5594
+public import Certificates.Patches.Proofs.Later5595
+public import Certificates.Patches.Proofs.Later5596
+public import Certificates.Patches.Proofs.Later5597
+public import Certificates.Patches.Proofs.Later5598
+public import Certificates.Patches.Proofs.Later5599
+public import Certificates.Patches.Proofs.Later5600
+public import Certificates.Patches.Proofs.Later5601
+public import Certificates.Patches.Proofs.Later5602
+public import Certificates.Patches.Proofs.Later5603
+public import Certificates.Patches.Proofs.Later5604
+public import Certificates.Patches.Proofs.Later5605
+public import Certificates.Patches.Proofs.Later5606
+public import Certificates.Patches.Proofs.Later5607
+public import Certificates.Patches.Proofs.Later5608
+public import Certificates.Patches.Proofs.Later5609
+public import Certificates.Patches.Proofs.Later5610
+public import Certificates.Patches.Proofs.Later5613
+public import Certificates.Patches.Proofs.Tail0563
+public import Certificates.Patches.Proofs.Later5614
+public import Certificates.Patches.Proofs.Later5615
+public import Certificates.Patches.Proofs.Later5616
+public import Certificates.Patches.Proofs.Tail0564
+public import Certificates.Patches.Proofs.Later5617
+public import Certificates.Patches.Proofs.Later5618
+public import Certificates.Patches.Proofs.Tail0565
+public import Certificates.Patches.Proofs.Later5619
+public import Certificates.Patches.Proofs.Later5620
+public import Certificates.Patches.Proofs.Later5621
+public import Certificates.Patches.Proofs.Later5622
+public import Certificates.Patches.Proofs.Later5623
+public import Certificates.Patches.Proofs.Later5624
+public import Certificates.Patches.Proofs.Tail0566
+public import Certificates.Patches.Proofs.Tail0567
+public import Certificates.Patches.Proofs.Later5625
+public import Certificates.Patches.Proofs.Later5626
+public import Certificates.Patches.Proofs.Tail0568
+public import Certificates.Patches.Proofs.Later5627
+public import Certificates.Patches.Proofs.Later5628
+public import Certificates.Patches.Proofs.Later5629
+public import Certificates.Patches.Proofs.Later5630
+public import Certificates.Patches.Proofs.Later5631
+public import Certificates.Patches.Proofs.Later5632
+public import Certificates.Patches.Proofs.Tail0569
+public import Certificates.Patches.Proofs.Later5633
+public import Certificates.Patches.Proofs.Later5634
+public import Certificates.Patches.Proofs.Later5635
+public import Certificates.Patches.Proofs.Tail0570
+public import Certificates.Patches.Proofs.Later5636
+public import Certificates.Patches.Proofs.Later5637
+public import Certificates.Patches.Proofs.Later5639
+public import Certificates.Patches.Proofs.Later5640
+public import Certificates.Patches.Proofs.Later5641
+public import Certificates.Patches.Proofs.Later5642
+public import Certificates.Patches.Proofs.Later5644
+public import Certificates.Patches.Proofs.Later5645
+public import Certificates.Patches.Proofs.Later5646
+public import Certificates.Patches.Proofs.Later5647
+public import Certificates.Patches.Proofs.Later5648
+public import Certificates.Patches.Proofs.Later5649
+public import Certificates.Patches.Proofs.Later5650
+public import Certificates.Patches.Proofs.Later5651
+public import Certificates.Patches.Proofs.Later5652
+public import Certificates.Patches.Proofs.Later5653
+public import Certificates.Patches.Proofs.Later5654
+public import Certificates.Patches.Proofs.Later5655
+public import Certificates.Patches.Proofs.Later5656
+public import Certificates.Patches.Proofs.Later5657
+public import Certificates.Patches.Proofs.Tail0571
+public import Certificates.Patches.Proofs.Later5660
+public import Certificates.Patches.Proofs.Later5661
+public import Certificates.Patches.Proofs.Later5662
+public import Certificates.Patches.Proofs.Later5663
+
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+@[expose] public section
+namespace N16.Graph.Blockers
+open N16.Typed
+
+def s61 : List Patch :=
+  [⟨11,33806154765377679,1984⟩,
+   ⟨11,33806154765901967,1984⟩,
+   ⟨11,33805605010079919,1984⟩,
+   ⟨11,33806154765369519,1984⟩,
+   ⟨11,33806154765893807,1984⟩,
+   ⟨11,33806161158017167,1984⟩,
+   ⟨11,33801472261685391,1984⟩,
+   ⟨11,33799823044575375,1984⟩,
+   ⟨11,33805603911307419,1984⟩,
+   ⟨11,33805606075568315,1984⟩,
+   ⟨11,33801226215819531,1984⟩,
+   ⟨11,33805603399155727,1984⟩,
+   ⟨11,33799573240283663,1984⟩,
+   ⟨11,33805604472881435,1984⟩,
+   ⟨11,33801223556694299,1984⟩,
+   ⟨11,33800124078096667,1984⟩,
+   ⟨11,33805878260728335,1984⟩,
+   ⟨11,33806154228498463,1984⟩,
+   ⟨11,33806154228514847,1984⟩,
+   ⟨11,33804778765353247,1984⟩,
+   ⟨11,33804778765369631,1984⟩,
+   ⟨11,33805885717942411,1984⟩,
+   ⟨11,33805878260469899,1984⟩,
+   ⟨11,33806706115018895,1984⟩,
+   ⟨11,33806706115027087,1984⟩,
+   ⟨11,33805056847577231,1984⟩,
+   ⟨11,33805056847577743,1984⟩,
+   ⟨11,33805878260465807,1984⟩,
+   ⟨11,33804228993032335,1984⟩,
+   ⟨11,33805878260469903,1984⟩,
+   ⟨11,33806154203730075,1984⟩,
+   ⟨11,33806160620620303,1984⟩,
+   ⟨11,33806160595847339,1984⟩,
+   ⟨11,33799848113996303,1984⟩,
+   ⟨11,33804091554152479,1984⟩,
+   ⟨11,33804091554136351,1984⟩,
+   ⟨11,33804091554144543,1984⟩,
+   ⟨11,33804641276924559,1984⟩,
+   ⟨11,33805741911836955,1984⟩,
+   ⟨11,33801360995649819,1984⟩,
+   ⟨11,33801233756258388,1984⟩,
+   ⟨11,33805606067052884,1984⟩,
+   ⟨11,33801233756258405,1984⟩,
+   ⟨11,33801233756258917,1984⟩,
+   ⟨11,33801233756258389,1984⟩,
+   ⟨11,33805606067052773,1984⟩,
+   ⟨11,33801233743872101,1984⟩,
+   ⟨11,33805606054658661,1984⟩,
+   ⟨11,33805606054660709,1984⟩,
+   ⟨11,33789119788425285,1984⟩,
+   ⟨11,33806710376433765,1984⟩,
+   ⟨11,33806710913302614,1984⟩,
+   ⟨11,33789119792619591,1984⟩,
+   ⟨11,33806706651897927,1984⟩,
+   ⟨11,33801233748000883,1984⟩,
+   ⟨11,33805882018566227,1984⟩,
+   ⟨11,33801501118894163,1984⟩,
+   ⟨11,33801233756258391,1984⟩,
+   ⟨11,33801233756258903,1984⟩,
+   ⟨11,33805606067052887,1984⟩,
+   ⟨11,33801233748000855,1984⟩,
+   ⟨11,33806710913302615,1984⟩,
+   ⟨11,33806706651889751,1984⟩,
+   ⟨11,33806710913306711,1984⟩,
+   ⟨11,33805606058787059,1984⟩,
+   ⟨11,33805614598127859,1984⟩,
+   ⟨11,33805606058791155,1984⟩,
+   ⟨11,33802325727447139,1984⟩,
+   ⟨11,33806710900985939,1984⟩,
+   ⟨11,33802330009571411,1984⟩,
+   ⟨11,33805882006245459,1984⟩,
+   ⟨11,33805614585807447,1984⟩,
+   ⟨11,33806710368174163,1984⟩,
+   ⟨11,33806154228506711,1984⟩,
+   ⟨11,33805603399598679,1984⟩,
+   ⟨11,33804778765353047,1984⟩,
+   ⟨11,33806706106761459,1984⟩,
+   ⟨11,33806710368176243,1984⟩,
+   ⟨11,33804230025349235,1984⟩,
+   ⟨11,33806711978787164,1984⟩,
+   ⟨11,33797894578704476,1984⟩,
+   ⟨11,33806707717378140,1984⟩,
+   ⟨11,33806707717374029,1984⟩,
+   ⟨11,33802326801186893,1984⟩,
+   ⟨11,33802331095646317,1984⟩,
+   ⟨11,33806711978787165,1984⟩,
+   ⟨11,33797894578704477,1984⟩,
+   ⟨11,33806707717378141,1984⟩,
+   ⟨11,33802326801188973,1984⟩,
+   ⟨11,33806711974658157,1984⟩,
+   ⟨11,33806707713245293,1984⟩,
+   ⟨11,33806707713261677,1984⟩,
+   ⟨11,33805056847577165,1984⟩,
+   ⟨11,33806154229023069,1984⟩,
+   ⟨11,33805054717923421,1984⟩,
+   ⟨11,33806710376695917,1984⟩]
+
+theorem clear61 {x : Family} (hx : Minimum x) : Avoids x s61 := by
+  unfold Avoids s61
+  simp only [List.forall_mem_cons]
+  exact ⟨Tail0554.exclusion hx,
+    Tail0555.exclusion hx,
+    Later5580.exclusion hx,
+    Later5581.exclusion hx,
+    Later5582.exclusion hx,
+    Later5583.exclusion hx,
+    Tail0556.exclusion hx,
+    Tail0557.exclusion hx,
+    Tail0558.exclusion hx,
+    Later5584.exclusion hx,
+    Tail0559.exclusion hx,
+    Tail0560.exclusion hx,
+    Later5585.exclusion hx,
+    Later5586.exclusion hx,
+    Later5587.exclusion hx,
+    Tail0561.exclusion hx,
+    Later5588.exclusion hx,
+    Later5589.exclusion hx,
+    Later5590.exclusion hx,
+    Later5591.exclusion hx,
+    Later5592.exclusion hx,
+    Later5593.exclusion hx,
+    Tail0562.exclusion hx,
+    Later5594.exclusion hx,
+    Later5595.exclusion hx,
+    Later5596.exclusion hx,
+    Later5597.exclusion hx,
+    Later5598.exclusion hx,
+    Later5599.exclusion hx,
+    Later5600.exclusion hx,
+    Later5601.exclusion hx,
+    Later5602.exclusion hx,
+    Later5603.exclusion hx,
+    Later5604.exclusion hx,
+    Later5605.exclusion hx,
+    Later5606.exclusion hx,
+    Later5607.exclusion hx,
+    Later5608.exclusion hx,
+    Later5609.exclusion hx,
+    Later5610.exclusion hx,
+    Later5613.exclusion hx,
+    Tail0563.exclusion hx,
+    Later5614.exclusion hx,
+    Later5615.exclusion hx,
+    Later5616.exclusion hx,
+    Tail0564.exclusion hx,
+    Later5617.exclusion hx,
+    Later5618.exclusion hx,
+    Tail0565.exclusion hx,
+    Later5619.exclusion hx,
+    Later5620.exclusion hx,
+    Later5621.exclusion hx,
+    Later5622.exclusion hx,
+    Later5623.exclusion hx,
+    Later5624.exclusion hx,
+    Tail0566.exclusion hx,
+    Tail0567.exclusion hx,
+    Later5625.exclusion hx,
+    Later5626.exclusion hx,
+    Tail0568.exclusion hx,
+    Later5627.exclusion hx,
+    Later5628.exclusion hx,
+    Later5629.exclusion hx,
+    Later5630.exclusion hx,
+    Later5631.exclusion hx,
+    Later5632.exclusion hx,
+    Tail0569.exclusion hx,
+    Later5633.exclusion hx,
+    Later5634.exclusion hx,
+    Later5635.exclusion hx,
+    Tail0570.exclusion hx,
+    Later5636.exclusion hx,
+    Later5637.exclusion hx,
+    Later5639.exclusion hx,
+    Later5640.exclusion hx,
+    Later5641.exclusion hx,
+    Later5642.exclusion hx,
+    Later5644.exclusion hx,
+    Later5645.exclusion hx,
+    Later5646.exclusion hx,
+    Later5647.exclusion hx,
+    Later5648.exclusion hx,
+    Later5649.exclusion hx,
+    Later5650.exclusion hx,
+    Later5651.exclusion hx,
+    Later5652.exclusion hx,
+    Later5653.exclusion hx,
+    Later5654.exclusion hx,
+    Later5655.exclusion hx,
+    Later5656.exclusion hx,
+    Later5657.exclusion hx,
+    Tail0571.exclusion hx,
+    Later5660.exclusion hx,
+    Later5661.exclusion hx,
+    Later5662.exclusion hx,
+    Later5663.exclusion hx, (by simp)⟩
+
+end N16.Graph.Blockers

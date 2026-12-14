@@ -1,3 +1,0 @@
-cell: sizes [1, 1, 1, 1, 1, 11], 26 triple types, 1196 unknowns
-   {"round": 0, "rows": 17017, "why": "below", "val": -0.0461176, "steps": 70, "solve_s": 8.1}
-RESULT 5.00001.168c60f K=6: Barrier:below, value - E* = -0.046118, safe -inf, 1 rounds, 70 Newton steps, 17017 rows, 8 s

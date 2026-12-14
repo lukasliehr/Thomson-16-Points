@@ -1,3 +1,0 @@
-../certs/ext8-002.cert.json: B = 92.954906798733219; no reference configuration
-RESULT ext8-002.cert.json seed 13: 282 damaged certificates: {'rejected': 126, 'bound': 156}; largest B' - B = +8.524216e-19 (after: columns of sos [1, 6, 8] block 7 det: random); soundness bugs: 0; crashes by type: {}   [104 s]
-   by first damage: cols: {'bound': 47, 'rejected': 13}; drop: {'bound': 47, 'rejected': 9}; rows: {'bound': 3, 'rejected': 66}; sign: {'bound': 48, 'rejected': 12}; sizes: {'bound': 11, 'rejected': 26}

@@ -1,1 +1,0 @@
-{"key": "10.0000000001.3839326778aa1aa3344a01f8", "D": 6, "zonal": 12, "theta": "1/5", "method": "faer", "threads": 16, "extra": [], "status": "NumericalError", "it": 33, "b": -0.005585655818421742, "safe": -0.005892728180228346, "st": "A", "build_s": 2.2, "solve_s": 79.1, "eqs": 16632, "psd": 121519, "rss_mb": 2313.7, "wall_s": 81.4, "date": "2026-11-29T09:35:54"}

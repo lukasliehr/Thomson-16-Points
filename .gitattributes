@@ -1,0 +1,7 @@
+*.lean text eol=lf
+*.py text eol=lf
+*.sh text eol=lf
+*.xz binary
+*.gz binary
+*.pdf binary
+Certificates/Reference/** -text

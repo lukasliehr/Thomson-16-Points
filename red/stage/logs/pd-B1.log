@@ -1,8 +1,0 @@
-cell: sizes [1, 1, 1, 1, 1, 11], 26 triple types, 1196 unknowns
-   {"round": 0, "rows": 18706, "why": "gap", "val": 0.1484167, "val_after": -0.2129086, "worst": -0.0041776, "nadd": 2377, "steps": 81, "solve_s": 8.8, "check_s": 0.2}
-   {"round": 1, "rows": 19650, "why": "gap", "val": 0.1240139, "val_after": 0.0115442, "worst": -0.0021552, "nadd": 944, "steps": 78, "solve_s": 9.1, "check_s": 0.2}
-   {"round": 2, "rows": 20120, "why": "gap", "val": 0.1197802, "val_after": 0.0773365, "worst": -0.0011491, "nadd": 470, "steps": 95, "solve_s": 11.7, "check_s": 0.2}
-   {"round": 3, "rows": 20408, "why": "gap", "val": 0.1179088, "val_after": 0.0826227, "worst": -0.0007489, "nadd": 288, "steps": 79, "solve_s": 9.6, "check_s": 0.2}
-   {"round": 4, "rows": 20630, "why": "gap", "val": 0.1164009, "val_after": 0.0843757, "worst": -0.0013814, "nadd": 222, "steps": 78, "solve_s": 9.6, "check_s": 0.2}
-   {"round": 5, "rows": 20850, "why": "gap", "val": 0.1153108, "val_after": 0.0872922, "worst": -0.0005192, "nadd": 220, "steps": 87, "solve_s": 10.2, "check_s": 0.1}
-RESULT 5.00011.2ce2ce K=6: Barrier:gap, value - E* = +0.087292, safe +0.084490, 6 rounds, 498 Newton steps, 20850 rows, 60 s

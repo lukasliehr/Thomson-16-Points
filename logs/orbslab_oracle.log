@@ -1,5 +1,0 @@
-orbslab v=-0.445 side=1 b_in=0.12 b=0.25: least energy - E* = no configuration found (26 starts)
-orbslab v=-0.445 side=-1 b_in=0.12 b=0.25: least energy - E* = no configuration found (26 starts)
-orbslab v=-0.3333 side=1 b_in=0.12 b=0.25: least energy - E* = no configuration found (26 starts)
-orbslab v=-0.1915 side=1 b_in=0.12 b=0.25: least energy - E* = +8.88896e-01 (26 starts)
-orbslab v=-0.445 side=1 b_in=0.12 b=0.4: least energy - E* = +1.86868e+00 (26 starts)

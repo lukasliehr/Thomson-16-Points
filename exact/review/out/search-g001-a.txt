@@ -1,8 +1,0 @@
-../../top30/cert/g001-q_2_5_10_8_u.cert.json.gz: 16 points, classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]; certified B = 92.915271065411   [4.3 s]
-  start 0: value 92.950912391834, energy 92.950912391834, margin +1.53e-07, in the cell: True, value - B = +3.564133e-02   [8 s]
-  start 1: value 92.918305793788, energy 92.918305793788, margin +9.86e-10, in the cell: True, value - B = +3.034728e-03   [11 s]
-  start 2: value 92.918305793097, energy 92.918305793097, margin +1.08e-09, in the cell: True, value - B = +3.034728e-03   [17 s]
-  start 3: value 92.918305793094, energy 92.918305793094, margin +1.01e-09, in the cell: True, value - B = +3.034728e-03   [22 s]
-  start 4: value 92.918305793099, energy 92.918305793099, margin +1.13e-09, in the cell: True, value - B = +3.034728e-03   [26 s]
-  start 5: value 92.918305793088, energy 92.918305793088, margin +8.64e-10, in the cell: True, value - B = +3.034728e-03   [30 s]
-RESULT g001-q_2_5_10_8_u.cert.json.gz: 6 of 6 starts ended inside the cell; least value 92.918305793088 (energy 92.918305793088, margin 8.64e-10); least value - B = +3.034728e-03  ok: no configuration below the bound found

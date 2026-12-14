@@ -1,4 +1,0 @@
-seed 0: classes [3]: second implementation -2.275601066e+02, check16 -2.275601066e+02, all six numbers equal: True
-seed 1: classes [4]: second implementation -6.692931487e+07, check16 -6.692931487e+07, all six numbers equal: True
-seed 2: classes [5]: second implementation -6.222313948e+03, check16 -6.222313948e+03, all six numbers equal: True
-200 of 200 random certificates: the second exact implementation and check16.py give equal rational numbers
