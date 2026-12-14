@@ -63,11 +63,11 @@ c & -a & -b\\
 The first four points are the vertices of a regular tetrahedron. The other twelve arise from the
 point $(a,b,c)$ by the cyclic permutations of the coordinates and by changes of the signs of two
 coordinates. These twelve maps, the identity among them, are the rotations of the tetrahedron:
-for $k\in\lbrace 0,1,2\rbrace$ and a vector of signs $\varepsilon$ among $(1,1,1)$, $(1,-1,-1)$,
-$(-1,1,-1)$, $(-1,-1,1)$ let
+for $k=0,1,2$ and a vector of signs $s=(s_1,s_2,s_3)$ among $(1,1,1)$, $(1,-1,-1)$, $(-1,1,-1)$,
+$(-1,-1,1)$ let
 
 ```math
-R_{\varepsilon,k}(p_1,p_2,p_3)=(\varepsilon_1\,p_{1+k},\ \varepsilon_2\,p_{2+k},\ \varepsilon_3\,p_{3+k}),
+R_{s,k}(p_1,p_2,p_3)=(s_1\,p_{1+k},\ s_2\,p_{2+k},\ s_3\,p_{3+k}),
 ```
 
 where the indices are taken modulo $3$. Let
@@ -78,7 +78,7 @@ a_0&=0.9101919405218037578587366882032669187116964727686073997,\\
 b_0&=0.3351223186552951353836586469864454887616801520353919960,\\
 c_0&=-0.2434002114794727874150371533325664391107198784059922310,\\
 E_0&=92.91165530254494369072369192395104219845246404143259\\
-&\phantom{{}=92.}46546451505413607622247605539241183186053785437646.
+&\qquad\,\,\,\,46546451505413607622247605539241183186053785437646.
 \end{aligned}
 ```
 
@@ -93,8 +93,8 @@ $|c-c_0|\le10^{-55}$ such that the configuration $X=X(a,b,c)$ has the following 
    $S^2$ satisfies $E(Y)\ge E(X)$, with equality if and only if $Y$ arises from $X$ by an
    orthogonal transformation and a relabelling of the points.
 2. The symmetry group of $X$ is the rotation group $T$ of the tetrahedron: the twelve rotations
-   $R_{\varepsilon,k}$ map the set $\lbrace x_1,\ldots,x_{16}\rbrace$ onto itself, and they are
-   the only orthogonal transformations of $\mathbb{R}^3$ with this property.
+   $R_{s,k}$ map the set $\lbrace x_1,\ldots,x_{16}\rbrace$ onto itself, and they are the only
+   orthogonal transformations of $\mathbb{R}^3$ with this property.
 3. The convex hull of $X$ is a polyhedron with 16 vertices, 42 edges and 28 triangular faces. Its
    faces are the triangles with the corners $x_i,x_j,x_k$ for the 28 triples $(i,j,k)$ below, and
    its edges are the 42 sides of these triangles. Precisely: if a plane has all points of $X$ on
@@ -135,9 +135,9 @@ theorem thomson_16_points :
 ```
 
 The second and the third property are the following definitions of the same file. In the first
-two `signs` is the list of the four vectors of signs, `rotation s k` is the rotation
-$R_{\varepsilon,k}$ with the `s`-th vector of signs, and `IsSymmetry f Z` says that `f` maps the
-set of the points of `Z` onto itself. In the other two `edges` and `triangles` are the lists of
+two `signs` is the list of the four vectors of signs, `rotation s k` is the rotation $R_{s,k}$
+for the vector `signs s` of this list, and `IsSymmetry f Z` says that `f` maps the set of the
+points of `Z` onto itself. In the other two `edges` and `triangles` are the lists of
 the 42 pairs and of the 28 triples, and `inner ℝ u p` is the inner product. Lean numbers the
 points from 0 to 15 and the coordinates from 0 to 2.
 

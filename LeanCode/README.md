@@ -61,7 +61,7 @@ The comments of the files use the following names.
 | `N13/Analytic`, `N13/Local`, `N13.Enum.LP` | The files of the analytic part and of the local constants of the theorem for 13 points, from which those for 16 points were made. They are published in the repository [Thomson-13-Points](https://github.com/lukasliehr/Thomson-13-Points). |
 | `Circ` | The files of [N11/ParallelResearch1/Circ](N11/ParallelResearch1/Circ), which are published also in the repository [Thomson-11-Points](https://github.com/lukasliehr/Thomson-11-Points). |
 | the candidate, the reference configuration | The configuration `X(a₀, b₀, c₀)` of the statement, and the configuration with dyadic coordinates near it at which the local constants are computed. |
-| the inner box, the tube | The box $K$ of inner products around the candidate and the neighbourhood $\mathcal{N}$ of [AnalyticArguments](../AnalyticArguments), Section 2. |
+| the inner box, the tube | The box $K$ of inner products around the candidate, and the neighbourhood of the candidate in which the local analysis applies (`N16.InTube`); see [AnalyticArguments](../AnalyticArguments), Section 2. |
 | contact, link, star | Two points are in contact if their inner product is at least `3/10`. The link of a point is the graph of the contacts among its neighbours, and its star is the point with its neighbours. |
 | generated modules | The modules of [Certificates](../Certificates). |
 | `scripts/…` and other programs | The programs that computed the certificates and wrote the modules of [Certificates](../Certificates). They are not part of this repository, and nothing in the verification depends on them. |
