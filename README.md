@@ -135,11 +135,11 @@ theorem thomson_16_points :
 ```
 
 The second and the third property are the following definitions of the same file. In the first
-ones `signs` is the list of the four vectors of signs, `rotation s k` is the rotation
+two `signs` is the list of the four vectors of signs, `rotation s k` is the rotation
 $R_{\varepsilon,k}$ with the `s`-th vector of signs, and `IsSymmetry f Z` says that `f` maps the
-set of the points of `Z` onto itself. In the others `edges` and `triangles` are the lists of the
-42 pairs and of the 28 triples, and `inner ℝ u p` is the inner product. Lean numbers the points
-from 0 to 15 and the coordinates from 0 to 2.
+set of the points of `Z` onto itself. In the other two `edges` and `triangles` are the lists of
+the 42 pairs and of the 28 triples, and `inner ℝ u p` is the inner product. Lean numbers the
+points from 0 to 15 and the coordinates from 0 to 2.
 
 ```lean
 def rotation (s : Fin 4) (k : Fin 3) (p : Point) : Point :=
@@ -247,6 +247,6 @@ the `.lake` directory about 38 GB.
 ## Verifying the result without Lean
 
 The folder [Certificates/Reference](Certificates/Reference) contains a second computer-assisted
-proof of the theorem, with programs in Python and C++ that verify it in exact arithmetic and do
-not use Lean. It is independent of the Lean modules, and the Lean proof does not use it. See
+proof of the theorem, with programs in Python and C++ that verify its certificates and do not use
+Lean. It is independent of the Lean modules, and the Lean proof does not use it. See
 [Certificates/README.md](Certificates/README.md).

@@ -74,9 +74,9 @@ and, on Linux, the comparison by `cd Certificates && sha256sum --quiet -c MANIFE
 ## The proof that does not use Lean
 
 [Reference](Reference) is a copy of the verification package of a second computer-assisted proof of the
-theorem, without changes. Its programs, in Python and C++, verify their own certificates in exact
-arithmetic; they use another enumeration of the contact graphs than the Lean proof. The Lean modules do
-not read this folder, and the Lean proof does not depend on it. The file
+theorem, without changes. Its programs, in Python and C++, verify their own certificates; they use
+another enumeration of the contact graphs than the Lean proof. The Lean modules do not read this
+folder, and the Lean proof does not depend on it. The file
 [Reference/smaller/PROOF.md](Reference/smaller/PROOF.md) contains the argument, and
 [Reference/smaller/README.md](Reference/smaller/README.md) describes the files and the verification
 (`bash smaller/verify.sh 8` in the folder `Reference`, with Python 3.13, python-flint, gmpy2 and g++).
