@@ -1,5 +1,5 @@
 {
-  "challenge_module": "Challenge",
+  "challenge_module": "Showcase",
   "solution_module": "Showcase_WithProofs",
   "theorem_names": [
     "Thomson16.thomson_16_points"
@@ -12,12 +12,17 @@
     "Thomson16.IsUniqueMinimizer",
     "Thomson16.X",
     "Thomson16.signs",
-    "Thomson16.HasTetrahedralGroup",
+    "Thomson16.rotation",
+    "Thomson16.IsSymmetry",
+    "Thomson16.HasSymmetryGroupT",
+    "Thomson16.edges",
+    "Thomson16.triangles",
+    "Thomson16.IsFace",
+    "Thomson16.IsPolyhedron",
     "Thomson16.a₀",
     "Thomson16.b₀",
     "Thomson16.c₀",
-    "Thomson16.E₀",
-    "Thomson16.Solution"
+    "Thomson16.E₀"
   ],
   "permitted_axioms": [
     "propext",
